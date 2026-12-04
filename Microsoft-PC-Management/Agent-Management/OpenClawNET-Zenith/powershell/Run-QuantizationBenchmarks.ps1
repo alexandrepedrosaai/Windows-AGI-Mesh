@@ -1,0 +1,1 @@
+[CmdletBinding()]param([string]$Output='./artifacts/benchmarks')$ErrorActionPreference='Stop';New-Item -ItemType Directory -Force $Output|Out-Null;dotnet run -c Release --project ./benchmarks/OpenClaw.Quantization.Benchmarks -- --artifacts $Output
