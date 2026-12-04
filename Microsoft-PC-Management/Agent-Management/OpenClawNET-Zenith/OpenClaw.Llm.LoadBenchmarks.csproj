@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType></PropertyGroup><ItemGroup><ProjectReference Include="../../src/OpenClaw.Llm.Extended/OpenClaw.Llm.Extended.csproj" /></ItemGroup></Project>
