@@ -1,0 +1,9 @@
+{
+  "source_files": 500,
+  "domains": 50,
+  "subfiles_per_domain": 10,
+  "source_lines": 500000,
+  "requested_structure": "50 domains x 10 files",
+  "extension": ".qs",
+  "note": "Q# uses .qs, not .q#"
+}
