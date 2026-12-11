@@ -1,3 +1,5 @@
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/880d61b6-f898-4080-9612-0afb8a569ded" />
+
 [README.md](https://github.com/user-attachments/files/36185226/README.md)
 
 # Transplanted Mesh Q# Benchmark
