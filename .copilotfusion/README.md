@@ -1,3 +1,4 @@
+<img width="1536" height="1024" alt="jpeg" src="https://github.com/user-attachments/assets/a99da801-42e2-42df-bea8-f5a12bc12870" />
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/880d61b6-f898-4080-9612-0afb8a569ded" />
 
 [README.md](https://github.com/user-attachments/files/36185226/README.md)
