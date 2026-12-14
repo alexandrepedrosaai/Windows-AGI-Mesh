@@ -1,0 +1,2 @@
+src/** linguist-generated=true
+*.safetensors filter=lfs diff=lfs merge=lfs -text

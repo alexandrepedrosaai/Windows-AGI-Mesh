@@ -1,0 +1,5 @@
+*.safetensors
+private/
+secrets/
+artifacts/
+build/
