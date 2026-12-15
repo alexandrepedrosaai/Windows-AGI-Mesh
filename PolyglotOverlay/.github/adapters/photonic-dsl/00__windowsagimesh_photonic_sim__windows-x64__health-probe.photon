@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:windows-x64:health-probe:00
+# capability: health-probe
+# runtime: windowsagimesh-photonic-sim
+# platform: windows-x64
+# status: simulated
+mesh adapter_0_health_probe {
+  capability = "health-probe";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "windows-x64";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

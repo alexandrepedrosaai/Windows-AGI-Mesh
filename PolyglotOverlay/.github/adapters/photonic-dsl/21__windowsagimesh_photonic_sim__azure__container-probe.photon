@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:azure:container-probe:21
+# capability: container-probe
+# runtime: windowsagimesh-photonic-sim
+# platform: azure
+# status: simulated
+mesh adapter_21_container_probe {
+  capability = "container-probe";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "azure";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}
