@@ -1,0 +1,26 @@
+{
+  "id": "riscv",
+  "extension": ".s",
+  "runtimes": [
+    "gas-riscv64"
+  ],
+  "status": "experimental-compile-target",
+  "priority": {
+    "strategicFit": 20,
+    "runtimeDemand": 11,
+    "platformReach": 8,
+    "performanceValue": 15,
+    "securityMaturity": 7,
+    "toolchainStability": 5,
+    "maintainability": 6,
+    "repositoryEvidence": 5,
+    "total": 77,
+    "priority": "P1",
+    "validationTarget": "L5"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "agimeshriscv.s",
+    "WSL RISC-V toolchain"
+  ]
+}

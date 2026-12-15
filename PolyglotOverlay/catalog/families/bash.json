@@ -1,0 +1,26 @@
+{
+  "id": "bash",
+  "extension": ".sh",
+  "runtimes": [
+    "bash"
+  ],
+  "status": "buildable-reference",
+  "priority": {
+    "strategicFit": 20,
+    "runtimeDemand": 11,
+    "platformReach": 15,
+    "performanceValue": 8,
+    "securityMaturity": 10,
+    "toolchainStability": 10,
+    "maintainability": 10,
+    "repositoryEvidence": 5,
+    "total": 89,
+    "priority": "P0",
+    "validationTarget": "L6"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "entrypoint.sh",
+    "WSL/scripts/*.sh"
+  ]
+}

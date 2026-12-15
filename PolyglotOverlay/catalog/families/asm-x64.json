@@ -1,0 +1,27 @@
+{
+  "id": "asm-x64",
+  "extension": ".asm",
+  "runtimes": [
+    "nasm-elf64",
+    "masm"
+  ],
+  "status": "experimental-compile-target",
+  "priority": {
+    "strategicFit": 20,
+    "runtimeDemand": 11,
+    "platformReach": 8,
+    "performanceValue": 15,
+    "securityMaturity": 7,
+    "toolchainStability": 5,
+    "maintainability": 6,
+    "repositoryEvidence": 5,
+    "total": 77,
+    "priority": "P1",
+    "validationTarget": "L5"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "agimeshavx.asm",
+    "density_matrixx86_64.asm"
+  ]
+}
