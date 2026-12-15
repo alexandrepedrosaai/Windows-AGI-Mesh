@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "$id": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/polyglot-matrix/schemas/runtime.schema.json",
+  "required": [
+    "id",
+    "toolchain",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "toolchain": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "available",
+        "unavailable",
+        "experimental",
+        "simulated"
+      ]
+    }
+  }
+}
