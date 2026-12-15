@@ -1,0 +1,14 @@
+technology,target_lines,proportion,responsibility
+C#,135000,27%,compiler IR runtime scheduler services SDK
+C++,85000,17%,executor kernels memory ROCm interop
+C,30000,6%,ABI portable runtime auxiliary driver interfaces
+Q#,50000,10%,algorithms libraries resource estimation quantum interop
+OpenQASM,35000,7%,circuits conformance import export examples
+Zenith-QMesh-MZM,60000,12%,workloads topology transformation rules standard library
+PowerShell,30000,6%,installation diagnostics and Windows orchestration
+XAML-WinUI3,25000,5%,shell dashboards graph and telemetry views
+Bash-WSL,20000,4%,bootstrap workers containers Linux integration
+YAML-JSON-Schema,15000,3%,CI manifests contracts schemas configuration
+HLSL-Assembly,10000,2%,specialized kernels and architecture paths
+Grammar-Executable-Docs,5000,1%,EBNF normative examples executable specifications
+TOTAL,500000,100%,authorial reviewed lines excluding generated vendored and build outputs
