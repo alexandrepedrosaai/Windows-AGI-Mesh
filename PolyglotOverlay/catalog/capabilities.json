@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "1.0.0",
+  "capabilities": [
+    {
+      "id": "health-probe",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "schema-validate",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "task-dispatch",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "workflow-route",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "telemetry-emit",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "benchmark-score",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "model-route",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "vector-reduce",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "matrix-tile",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "memory-checkpoint",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "artifact-hash",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "provenance-record",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "runtime-start",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "runtime-stop",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "capability-list",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "workload-validate",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "agent-plan",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "agent-review",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "quantum-simulate",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "photonic-simulate",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "gpu-dispatch",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "container-probe",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "wsl-probe",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "azure-target",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "edge-inference",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "security-policy",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "sbom-record",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "conformance-report",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "failure-fallback",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    },
+    {
+      "id": "deterministic-selftest",
+      "contract": "integer input -> deterministic integer output or equivalent declarative evidence",
+      "safety": "no external side effects in reference adapter"
+    }
+  ]
+}

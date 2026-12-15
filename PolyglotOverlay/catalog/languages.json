@@ -1,0 +1,971 @@
+{
+  "schemaVersion": "1.0.0",
+  "families": [
+    {
+      "id": "csharp",
+      "extension": ".cs",
+      "runtimes": [
+        "dotnet-managed",
+        "dotnet-native-aot"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "AG-UI/src/csharp",
+        "Windows-AGI-Mesh/Windows-AGI-Mesh.sln"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 15,
+        "platformReach": 15,
+        "performanceValue": 8,
+        "securityMaturity": 10,
+        "toolchainStability": 10,
+        "maintainability": 10,
+        "repositoryEvidence": 5,
+        "total": 93,
+        "priority": "P0",
+        "validationTarget": "L6"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "cpp",
+      "extension": ".cpp",
+      "runtimes": [
+        "msvc",
+        "clang",
+        "gcc"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "Windows native integration",
+        "DirectML-style native host"
+      ],
+      "priority": {
+        "strategicFit": 16,
+        "runtimeDemand": 15,
+        "platformReach": 15,
+        "performanceValue": 15,
+        "securityMaturity": 7,
+        "toolchainStability": 10,
+        "maintainability": 6,
+        "repositoryEvidence": 1,
+        "total": 85,
+        "priority": "P0",
+        "validationTarget": "L6"
+      },
+      "environmentValidation": {
+        "attempted": true,
+        "passed": true,
+        "results": [
+          {
+            "command": "/usr/bin/g++ /mnt/data/Windows-AGI-Mesh-Polyglot-Overlay/adapters/cpp/00__msvc__windows-x64__health-probe.cpp -std=c++17 -o /tmp/tmp_szu88xo/a",
+            "exitCode": 0,
+            "stdout": "",
+            "stderr": ""
+          },
+          {
+            "command": "/tmp/tmp_szu88xo/a",
+            "exitCode": 0,
+            "stdout": "{\"family\":\"cpp\",\"capability\":\"health-probe\",\"status\":\"buildable-reference\"}",
+            "stderr": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "c",
+      "extension": ".c",
+      "runtimes": [
+        "msvc-c",
+        "clang-c",
+        "gcc-c"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "AG-UI/src/c",
+        "WSL/src/c"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 15,
+        "platformReach": 15,
+        "performanceValue": 15,
+        "securityMaturity": 7,
+        "toolchainStability": 10,
+        "maintainability": 6,
+        "repositoryEvidence": 5,
+        "total": 93,
+        "priority": "P0",
+        "validationTarget": "L6"
+      },
+      "environmentValidation": {
+        "attempted": true,
+        "passed": true,
+        "results": [
+          {
+            "command": "/usr/bin/gcc /mnt/data/Windows-AGI-Mesh-Polyglot-Overlay/adapters/c/00__msvc_c__windows-x64__health-probe.c -o /tmp/tmp2085kl0f/a",
+            "exitCode": 0,
+            "stdout": "",
+            "stderr": ""
+          },
+          {
+            "command": "/tmp/tmp2085kl0f/a",
+            "exitCode": 0,
+            "stdout": "{\"family\":\"c\",\"capability\":\"health-probe\",\"status\":\"buildable-reference\"}",
+            "stderr": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "rust",
+      "extension": ".rs",
+      "runtimes": [
+        "rust-stable-msvc",
+        "rust-stable-gnu"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "WSL/src/rust",
+        "root Rust model files"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 15,
+        "platformReach": 15,
+        "performanceValue": 15,
+        "securityMaturity": 10,
+        "toolchainStability": 10,
+        "maintainability": 6,
+        "repositoryEvidence": 5,
+        "total": 96,
+        "priority": "P0",
+        "validationTarget": "L6"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "python",
+      "extension": ".py",
+      "runtimes": [
+        "cpython-3"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "WSL/benchmark",
+        "PhotonicAcceleration/agents"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 15,
+        "platformReach": 15,
+        "performanceValue": 8,
+        "securityMaturity": 10,
+        "toolchainStability": 10,
+        "maintainability": 10,
+        "repositoryEvidence": 5,
+        "total": 93,
+        "priority": "P0",
+        "validationTarget": "L6"
+      },
+      "environmentValidation": {
+        "attempted": true,
+        "passed": true,
+        "evidence": "30 files py_compile in run_selftests.py"
+      }
+    },
+    {
+      "id": "qsharp",
+      "extension": ".qs",
+      "runtimes": [
+        "qdk-local-simulator",
+        "qir-base"
+      ],
+      "defaultStatus": "simulated",
+      "repositoryEvidence": [
+        "AGIMesh.QSharp",
+        "benchmarks/AGI_Mesh_Web.qs",
+        "PhotonicAcceleration"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 11,
+        "platformReach": 8,
+        "performanceValue": 8,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 5,
+        "total": 70,
+        "priority": "P1",
+        "validationTarget": "L5"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "hlsl",
+      "extension": ".hlsl",
+      "runtimes": [
+        "dxc-dxil",
+        "directml-graph"
+      ],
+      "defaultStatus": "experimental-compile-target",
+      "repositoryEvidence": [
+        "agi_mesh.hlsl"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 11,
+        "platformReach": 8,
+        "performanceValue": 15,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 5,
+        "total": 77,
+        "priority": "P1",
+        "validationTarget": "L5"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "cuda",
+      "extension": ".cu",
+      "runtimes": [
+        "nvcc",
+        "ptx"
+      ],
+      "defaultStatus": "experimental-compile-target",
+      "repositoryEvidence": [
+        "agimeshptx.ptx",
+        "WSL CUDA stack"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 11,
+        "platformReach": 8,
+        "performanceValue": 15,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 5,
+        "total": 77,
+        "priority": "P1",
+        "validationTarget": "L5"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "sycl",
+      "extension": ".cpp",
+      "runtimes": [
+        "oneapi-dpcpp"
+      ],
+      "defaultStatus": "experimental-compile-target",
+      "repositoryEvidence": [
+        "WSL Intel oneAPI stack"
+      ],
+      "priority": {
+        "strategicFit": 16,
+        "runtimeDemand": 6,
+        "platformReach": 8,
+        "performanceValue": 15,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 1,
+        "total": 64,
+        "priority": "P2",
+        "validationTarget": "L4"
+      },
+      "environmentValidation": {
+        "attempted": true,
+        "passed": true,
+        "results": [
+          {
+            "command": "/usr/bin/g++ /mnt/data/Windows-AGI-Mesh-Polyglot-Overlay/adapters/sycl/00__oneapi_dpcpp__windows-x64__health-probe.cpp -std=c++17 -o /tmp/tmp2df_m59d/a",
+            "exitCode": 0,
+            "stdout": "",
+            "stderr": ""
+          },
+          {
+            "command": "/tmp/tmp2df_m59d/a",
+            "exitCode": 0,
+            "stdout": "{\"family\":\"sycl\",\"capability\":\"health-probe\",\"status\":\"experimental-compile-target\"}",
+            "stderr": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "go",
+      "extension": ".go",
+      "runtimes": [
+        "go-stable"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "Go.Windows.go",
+        "SLSA Go releaser workflow"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 15,
+        "platformReach": 15,
+        "performanceValue": 8,
+        "securityMaturity": 10,
+        "toolchainStability": 10,
+        "maintainability": 10,
+        "repositoryEvidence": 5,
+        "total": 93,
+        "priority": "P0",
+        "validationTarget": "L6"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "typescript",
+      "extension": ".ts",
+      "runtimes": [
+        "node",
+        "browser"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "tsconfig.json",
+        "vitest.config.ts"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 15,
+        "platformReach": 15,
+        "performanceValue": 8,
+        "securityMaturity": 7,
+        "toolchainStability": 10,
+        "maintainability": 10,
+        "repositoryEvidence": 5,
+        "total": 90,
+        "priority": "P0",
+        "validationTarget": "L6"
+      },
+      "environmentValidation": {
+        "attempted": true,
+        "passed": true,
+        "results": [
+          {
+            "command": "/opt/nvm/versions/node/v24.22.1/bin/node /tmp/tmpo75_f8g2/a.js",
+            "exitCode": 0,
+            "stdout": "{\"family\":\"typescript\",\"capability\":\"health-probe\",\"status\":\"buildable-reference\",\"value\":2}",
+            "stderr": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "wasm",
+      "extension": ".wat",
+      "runtimes": [
+        "wasi",
+        "browser-wasm"
+      ],
+      "defaultStatus": "experimental-compile-target",
+      "repositoryEvidence": [
+        "agi_mesh.wat",
+        "WSL/src/wasm"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 11,
+        "platformReach": 15,
+        "performanceValue": 8,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 5,
+        "total": 77,
+        "priority": "P1",
+        "validationTarget": "L5"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "java",
+      "extension": ".java",
+      "runtimes": [
+        "openjdk"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "polyglot extension target"
+      ],
+      "priority": {
+        "strategicFit": 10,
+        "runtimeDemand": 6,
+        "platformReach": 8,
+        "performanceValue": 8,
+        "securityMaturity": 7,
+        "toolchainStability": 10,
+        "maintainability": 10,
+        "repositoryEvidence": 1,
+        "total": 60,
+        "priority": "P2",
+        "validationTarget": "L4"
+      },
+      "environmentValidation": {
+        "attempted": true,
+        "passed": false,
+        "results": [
+          {
+            "command": "/usr/bin/javac /tmp/tmp_df4nfdn/00__openjdk__windows-x64__health-probe.java",
+            "exitCode": 1,
+            "stdout": "",
+            "stderr": "/tmp/tmp_df4nfdn/00__openjdk__windows-x64__health-probe.java:7: error: illegal underscore\npublic final class 00__openjdk__windows-x64__health-probe { static int execute(int v) { return v+1; } public static void main(String[] a) { if(execute(1)!=2) throw new AssertionError(); System.out.println(\"{\\\"family\\\":\\\"java\\\",\\\"capability\\\":\\\"health-probe\\\",\\\"status\\\":\\\"buildable-reference\\\"}\"); } }\n                      ^\n1 error"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kotlin",
+      "extension": ".kt",
+      "runtimes": [
+        "kotlin-jvm"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "polyglot extension target"
+      ],
+      "priority": {
+        "strategicFit": 10,
+        "runtimeDemand": 6,
+        "platformReach": 8,
+        "performanceValue": 8,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 10,
+        "repositoryEvidence": 1,
+        "total": 55,
+        "priority": "P2",
+        "validationTarget": "L4"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "swift",
+      "extension": ".swift",
+      "runtimes": [
+        "swift-native"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "polyglot extension target"
+      ],
+      "priority": {
+        "strategicFit": 10,
+        "runtimeDemand": 6,
+        "platformReach": 8,
+        "performanceValue": 8,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 1,
+        "total": 51,
+        "priority": "P2",
+        "validationTarget": "L4"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "julia",
+      "extension": ".jl",
+      "runtimes": [
+        "julia"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "scientific-compute extension target"
+      ],
+      "priority": {
+        "strategicFit": 10,
+        "runtimeDemand": 6,
+        "platformReach": 8,
+        "performanceValue": 8,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 1,
+        "total": 51,
+        "priority": "P2",
+        "validationTarget": "L4"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "fortran",
+      "extension": ".f90",
+      "runtimes": [
+        "gfortran"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "HPC extension target"
+      ],
+      "priority": {
+        "strategicFit": 10,
+        "runtimeDemand": 6,
+        "platformReach": 8,
+        "performanceValue": 8,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 1,
+        "total": 51,
+        "priority": "P2",
+        "validationTarget": "L4"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "asm-x64",
+      "extension": ".asm",
+      "runtimes": [
+        "nasm-elf64",
+        "masm"
+      ],
+      "defaultStatus": "experimental-compile-target",
+      "repositoryEvidence": [
+        "agimeshavx.asm",
+        "density_matrixx86_64.asm"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 11,
+        "platformReach": 8,
+        "performanceValue": 15,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 5,
+        "total": 77,
+        "priority": "P1",
+        "validationTarget": "L5"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "asm-arm64",
+      "extension": ".s",
+      "runtimes": [
+        "gas-aarch64"
+      ],
+      "defaultStatus": "experimental-compile-target",
+      "repositoryEvidence": [
+        "agimesharm64.s",
+        "majorana_phase_shift_aarch64.S"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 11,
+        "platformReach": 8,
+        "performanceValue": 15,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 5,
+        "total": 77,
+        "priority": "P1",
+        "validationTarget": "L5"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "riscv",
+      "extension": ".s",
+      "runtimes": [
+        "gas-riscv64"
+      ],
+      "defaultStatus": "experimental-compile-target",
+      "repositoryEvidence": [
+        "agimeshriscv.s",
+        "WSL RISC-V toolchain"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 11,
+        "platformReach": 8,
+        "performanceValue": 15,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 5,
+        "total": 77,
+        "priority": "P1",
+        "validationTarget": "L5"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "verilog",
+      "extension": ".v",
+      "runtimes": [
+        "iverilog"
+      ],
+      "defaultStatus": "experimental-compile-target",
+      "repositoryEvidence": [
+        "WSL FPGA HDL target"
+      ],
+      "priority": {
+        "strategicFit": 16,
+        "runtimeDemand": 6,
+        "platformReach": 8,
+        "performanceValue": 15,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 1,
+        "total": 64,
+        "priority": "P2",
+        "validationTarget": "L4"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "vhdl",
+      "extension": ".vhd",
+      "runtimes": [
+        "ghdl"
+      ],
+      "defaultStatus": "experimental-compile-target",
+      "repositoryEvidence": [
+        "WSL FPGA HDL target"
+      ],
+      "priority": {
+        "strategicFit": 16,
+        "runtimeDemand": 6,
+        "platformReach": 8,
+        "performanceValue": 15,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 1,
+        "total": 64,
+        "priority": "P2",
+        "validationTarget": "L4"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "powershell",
+      "extension": ".ps1",
+      "runtimes": [
+        "pwsh-7",
+        "windows-powershell"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "WSL/scripts/*.ps1",
+        "repository automation"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 11,
+        "platformReach": 15,
+        "performanceValue": 8,
+        "securityMaturity": 10,
+        "toolchainStability": 5,
+        "maintainability": 10,
+        "repositoryEvidence": 5,
+        "total": 84,
+        "priority": "P1",
+        "validationTarget": "L5"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "bash",
+      "extension": ".sh",
+      "runtimes": [
+        "bash"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "entrypoint.sh",
+        "WSL/scripts/*.sh"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 11,
+        "platformReach": 15,
+        "performanceValue": 8,
+        "securityMaturity": 10,
+        "toolchainStability": 10,
+        "maintainability": 10,
+        "repositoryEvidence": 5,
+        "total": 89,
+        "priority": "P0",
+        "validationTarget": "L6"
+      },
+      "environmentValidation": {
+        "attempted": true,
+        "passed": true,
+        "results": [
+          {
+            "command": "/usr/bin/bash -n /mnt/data/Windows-AGI-Mesh-Polyglot-Overlay/adapters/bash/00__bash__windows-x64__health-probe.sh",
+            "exitCode": 0,
+            "stdout": "",
+            "stderr": ""
+          },
+          {
+            "command": "/usr/bin/bash /mnt/data/Windows-AGI-Mesh-Polyglot-Overlay/adapters/bash/00__bash__windows-x64__health-probe.sh",
+            "exitCode": 0,
+            "stdout": "{\"family\":\"bash\",\"capability\":\"health-probe\",\"status\":\"buildable-reference\"}",
+            "stderr": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "sql",
+      "extension": ".sql",
+      "runtimes": [
+        "sqlite",
+        "tsql-contract"
+      ],
+      "defaultStatus": "buildable-reference",
+      "repositoryEvidence": [
+        "benchmark and API data contracts"
+      ],
+      "priority": {
+        "strategicFit": 16,
+        "runtimeDemand": 6,
+        "platformReach": 8,
+        "performanceValue": 8,
+        "securityMaturity": 7,
+        "toolchainStability": 10,
+        "maintainability": 6,
+        "repositoryEvidence": 1,
+        "total": 62,
+        "priority": "P2",
+        "validationTarget": "L4"
+      },
+      "environmentValidation": {
+        "attempted": true,
+        "passed": true,
+        "evidence": "30 files executed in SQLite memory database"
+      }
+    },
+    {
+      "id": "bicep",
+      "extension": ".bicep",
+      "runtimes": [
+        "bicep-cli"
+      ],
+      "defaultStatus": "experimental-compile-target",
+      "repositoryEvidence": [
+        "WSL/Azure/main.bicep"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 11,
+        "platformReach": 8,
+        "performanceValue": 8,
+        "securityMaturity": 10,
+        "toolchainStability": 5,
+        "maintainability": 10,
+        "repositoryEvidence": 5,
+        "total": 77,
+        "priority": "P1",
+        "validationTarget": "L5"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "terraform",
+      "extension": ".tf",
+      "runtimes": [
+        "terraform-cli"
+      ],
+      "defaultStatus": "experimental-compile-target",
+      "repositoryEvidence": [
+        "packages infrastructure patterns"
+      ],
+      "priority": {
+        "strategicFit": 16,
+        "runtimeDemand": 6,
+        "platformReach": 8,
+        "performanceValue": 8,
+        "securityMaturity": 10,
+        "toolchainStability": 5,
+        "maintainability": 10,
+        "repositoryEvidence": 1,
+        "total": 64,
+        "priority": "P2",
+        "validationTarget": "L4"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "lean",
+      "extension": ".lean",
+      "runtimes": [
+        "lean4"
+      ],
+      "defaultStatus": "experimental-compile-target",
+      "repositoryEvidence": [
+        "formal verification extension target"
+      ],
+      "priority": {
+        "strategicFit": 10,
+        "runtimeDemand": 6,
+        "platformReach": 8,
+        "performanceValue": 8,
+        "securityMaturity": 10,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 1,
+        "total": 54,
+        "priority": "P2",
+        "validationTarget": "L4"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "tlaplus",
+      "extension": ".tla",
+      "runtimes": [
+        "tla2tools"
+      ],
+      "defaultStatus": "declarative",
+      "repositoryEvidence": [
+        "formal workflow specification target"
+      ],
+      "priority": {
+        "strategicFit": 10,
+        "runtimeDemand": 6,
+        "platformReach": 8,
+        "performanceValue": 8,
+        "securityMaturity": 10,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 1,
+        "total": 54,
+        "priority": "P2",
+        "validationTarget": "L4"
+      },
+      "environmentValidation": {
+        "attempted": false,
+        "passed": false,
+        "reason": "toolchain unavailable or target intentionally declarative/simulated"
+      }
+    },
+    {
+      "id": "photonic-dsl",
+      "extension": ".photon",
+      "runtimes": [
+        "windowsagimesh-photonic-sim"
+      ],
+      "defaultStatus": "simulated",
+      "repositoryEvidence": [
+        "Windows-AGI-Mesh-Quantum/src/PhotonicAcceleration"
+      ],
+      "priority": {
+        "strategicFit": 20,
+        "runtimeDemand": 11,
+        "platformReach": 8,
+        "performanceValue": 15,
+        "securityMaturity": 7,
+        "toolchainStability": 5,
+        "maintainability": 6,
+        "repositoryEvidence": 5,
+        "total": 77,
+        "priority": "P1",
+        "validationTarget": "L5"
+      },
+      "environmentValidation": {
+        "attempted": true,
+        "passed": true,
+        "evidence": "30 files parsed by bounded structural parser"
+      }
+    }
+  ]
+}
