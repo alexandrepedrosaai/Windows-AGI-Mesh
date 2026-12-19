@@ -1,0 +1,2 @@
+using OpenClaw.Llm.Abstractions; namespace OpenClaw.Llm.Extended;
+public sealed class LlmPipeline(IEnumerable<ILlmBackend> backends){private readonly ILlmBackend[] _backends=backends.ToArray();public ValueTask<InferenceResult> InferAsync(InferenceRequest request,string preferred,CancellationToken ct){var backend=_backends.FirstOrDefault(x=>x.IsAvailable&&string.Equals(x.Name,preferred,StringComparison.OrdinalIgnoreCase))??_backends.FirstOrDefault(x=>x.IsAvailable)??throw new InvalidOperationException("Nenhum backend disponível.");return backend.InferAsync(request,ct);}}

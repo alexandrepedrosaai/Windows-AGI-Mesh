@@ -1,0 +1,643 @@
+{
+  "name": "Zenith Fusion 50B Public Reference Pipeline",
+  "language": "English",
+  "targetParameters": 50000000000,
+  "embeddedMemoryTargetParameters": 2000000000,
+  "trainedCheckpointIncluded": false,
+  "sourceFiles": 105,
+  "sourceLines": 3000000,
+  "visibility": "public-reference",
+  "productionImplementation": "external",
+  "files": [
+    {
+      "path": "src/csharp/000_ModelCore.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "ModelCore"
+    },
+    {
+      "path": "src/csharp/001_Attention.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "Attention"
+    },
+    {
+      "path": "src/csharp/002_Convolution.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "Convolution"
+    },
+    {
+      "path": "src/csharp/003_LearnedMemory.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "LearnedMemory"
+    },
+    {
+      "path": "src/csharp/004_AbstractReasoning.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "AbstractReasoning"
+    },
+    {
+      "path": "src/csharp/005_FusionRouter.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "FusionRouter"
+    },
+    {
+      "path": "src/csharp/006_Autopilot.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "Autopilot"
+    },
+    {
+      "path": "src/csharp/007_WindowsZenith.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "WindowsZenith"
+    },
+    {
+      "path": "src/csharp/008_HardwarePlacement.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "HardwarePlacement"
+    },
+    {
+      "path": "src/csharp/009_FpgaContext.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "FpgaContext"
+    },
+    {
+      "path": "src/csharp/010_QuantumAdiabatic.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "QuantumAdiabatic"
+    },
+    {
+      "path": "src/csharp/011_Security.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "Security"
+    },
+    {
+      "path": "src/csharp/012_Verification.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "Verification"
+    },
+    {
+      "path": "src/csharp/013_ModelCore.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "ModelCore"
+    },
+    {
+      "path": "src/csharp/014_Attention.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "Attention"
+    },
+    {
+      "path": "src/csharp/015_Convolution.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "Convolution"
+    },
+    {
+      "path": "src/csharp/016_LearnedMemory.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "LearnedMemory"
+    },
+    {
+      "path": "src/csharp/017_AbstractReasoning.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "AbstractReasoning"
+    },
+    {
+      "path": "src/csharp/018_FusionRouter.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "FusionRouter"
+    },
+    {
+      "path": "src/csharp/019_Autopilot.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "Autopilot"
+    },
+    {
+      "path": "src/csharp/020_WindowsZenith.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "WindowsZenith"
+    },
+    {
+      "path": "src/csharp/021_HardwarePlacement.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "HardwarePlacement"
+    },
+    {
+      "path": "src/csharp/022_FpgaContext.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "FpgaContext"
+    },
+    {
+      "path": "src/csharp/023_QuantumAdiabatic.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "QuantumAdiabatic"
+    },
+    {
+      "path": "src/csharp/024_Security.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "Security"
+    },
+    {
+      "path": "src/csharp/025_Verification.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "Verification"
+    },
+    {
+      "path": "src/csharp/026_ModelCore.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "ModelCore"
+    },
+    {
+      "path": "src/csharp/027_Attention.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "Attention"
+    },
+    {
+      "path": "src/csharp/028_Convolution.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "Convolution"
+    },
+    {
+      "path": "src/csharp/029_LearnedMemory.cs",
+      "language": "csharp",
+      "lines": 30000,
+      "domain": "LearnedMemory"
+    },
+    {
+      "path": "src/cpp/000_ModelCore.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "ModelCore"
+    },
+    {
+      "path": "src/cpp/001_Attention.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "Attention"
+    },
+    {
+      "path": "src/cpp/002_Convolution.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "Convolution"
+    },
+    {
+      "path": "src/cpp/003_LearnedMemory.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "LearnedMemory"
+    },
+    {
+      "path": "src/cpp/004_AbstractReasoning.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "AbstractReasoning"
+    },
+    {
+      "path": "src/cpp/005_FusionRouter.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "FusionRouter"
+    },
+    {
+      "path": "src/cpp/006_Autopilot.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "Autopilot"
+    },
+    {
+      "path": "src/cpp/007_WindowsZenith.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "WindowsZenith"
+    },
+    {
+      "path": "src/cpp/008_HardwarePlacement.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "HardwarePlacement"
+    },
+    {
+      "path": "src/cpp/009_FpgaContext.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "FpgaContext"
+    },
+    {
+      "path": "src/cpp/010_QuantumAdiabatic.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "QuantumAdiabatic"
+    },
+    {
+      "path": "src/cpp/011_Security.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "Security"
+    },
+    {
+      "path": "src/cpp/012_Verification.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "Verification"
+    },
+    {
+      "path": "src/cpp/013_ModelCore.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "ModelCore"
+    },
+    {
+      "path": "src/cpp/014_Attention.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "Attention"
+    },
+    {
+      "path": "src/cpp/015_Convolution.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "Convolution"
+    },
+    {
+      "path": "src/cpp/016_LearnedMemory.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "LearnedMemory"
+    },
+    {
+      "path": "src/cpp/017_AbstractReasoning.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "AbstractReasoning"
+    },
+    {
+      "path": "src/cpp/018_FusionRouter.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "FusionRouter"
+    },
+    {
+      "path": "src/cpp/019_Autopilot.cpp",
+      "language": "cpp",
+      "lines": 30000,
+      "domain": "Autopilot"
+    },
+    {
+      "path": "src/rust/000_ModelCore.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "ModelCore"
+    },
+    {
+      "path": "src/rust/001_Attention.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "Attention"
+    },
+    {
+      "path": "src/rust/002_Convolution.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "Convolution"
+    },
+    {
+      "path": "src/rust/003_LearnedMemory.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "LearnedMemory"
+    },
+    {
+      "path": "src/rust/004_AbstractReasoning.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "AbstractReasoning"
+    },
+    {
+      "path": "src/rust/005_FusionRouter.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "FusionRouter"
+    },
+    {
+      "path": "src/rust/006_Autopilot.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "Autopilot"
+    },
+    {
+      "path": "src/rust/007_WindowsZenith.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "WindowsZenith"
+    },
+    {
+      "path": "src/rust/008_HardwarePlacement.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "HardwarePlacement"
+    },
+    {
+      "path": "src/rust/009_FpgaContext.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "FpgaContext"
+    },
+    {
+      "path": "src/rust/010_QuantumAdiabatic.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "QuantumAdiabatic"
+    },
+    {
+      "path": "src/rust/011_Security.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "Security"
+    },
+    {
+      "path": "src/rust/012_Verification.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "Verification"
+    },
+    {
+      "path": "src/rust/013_ModelCore.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "ModelCore"
+    },
+    {
+      "path": "src/rust/014_Attention.rs",
+      "language": "rust",
+      "lines": 30000,
+      "domain": "Attention"
+    },
+    {
+      "path": "src/qsharp/000_ModelCore.qs",
+      "language": "qsharp",
+      "lines": 30000,
+      "domain": "ModelCore"
+    },
+    {
+      "path": "src/qsharp/001_Attention.qs",
+      "language": "qsharp",
+      "lines": 30000,
+      "domain": "Attention"
+    },
+    {
+      "path": "src/qsharp/002_Convolution.qs",
+      "language": "qsharp",
+      "lines": 30000,
+      "domain": "Convolution"
+    },
+    {
+      "path": "src/qsharp/003_LearnedMemory.qs",
+      "language": "qsharp",
+      "lines": 30000,
+      "domain": "LearnedMemory"
+    },
+    {
+      "path": "src/qsharp/004_AbstractReasoning.qs",
+      "language": "qsharp",
+      "lines": 30000,
+      "domain": "AbstractReasoning"
+    },
+    {
+      "path": "src/qsharp/005_FusionRouter.qs",
+      "language": "qsharp",
+      "lines": 30000,
+      "domain": "FusionRouter"
+    },
+    {
+      "path": "src/qsharp/006_Autopilot.qs",
+      "language": "qsharp",
+      "lines": 30000,
+      "domain": "Autopilot"
+    },
+    {
+      "path": "src/qsharp/007_WindowsZenith.qs",
+      "language": "qsharp",
+      "lines": 30000,
+      "domain": "WindowsZenith"
+    },
+    {
+      "path": "src/qsharp/008_HardwarePlacement.qs",
+      "language": "qsharp",
+      "lines": 30000,
+      "domain": "HardwarePlacement"
+    },
+    {
+      "path": "src/qsharp/009_FpgaContext.qs",
+      "language": "qsharp",
+      "lines": 30000,
+      "domain": "FpgaContext"
+    },
+    {
+      "path": "src/arm64/000_ModelCore.S",
+      "language": "arm64",
+      "lines": 25000,
+      "domain": "ModelCore"
+    },
+    {
+      "path": "src/arm64/001_Attention.S",
+      "language": "arm64",
+      "lines": 25000,
+      "domain": "Attention"
+    },
+    {
+      "path": "src/arm64/002_Convolution.S",
+      "language": "arm64",
+      "lines": 25000,
+      "domain": "Convolution"
+    },
+    {
+      "path": "src/arm64/003_LearnedMemory.S",
+      "language": "arm64",
+      "lines": 25000,
+      "domain": "LearnedMemory"
+    },
+    {
+      "path": "src/arm64/004_AbstractReasoning.S",
+      "language": "arm64",
+      "lines": 25000,
+      "domain": "AbstractReasoning"
+    },
+    {
+      "path": "src/arm64/005_FusionRouter.S",
+      "language": "arm64",
+      "lines": 25000,
+      "domain": "FusionRouter"
+    },
+    {
+      "path": "src/arm64/006_Autopilot.S",
+      "language": "arm64",
+      "lines": 25000,
+      "domain": "Autopilot"
+    },
+    {
+      "path": "src/arm64/007_WindowsZenith.S",
+      "language": "arm64",
+      "lines": 25000,
+      "domain": "WindowsZenith"
+    },
+    {
+      "path": "src/arm64/008_HardwarePlacement.S",
+      "language": "arm64",
+      "lines": 25000,
+      "domain": "HardwarePlacement"
+    },
+    {
+      "path": "src/arm64/009_FpgaContext.S",
+      "language": "arm64",
+      "lines": 25000,
+      "domain": "FpgaContext"
+    },
+    {
+      "path": "src/powershell/000_ModelCore.ps1",
+      "language": "powershell",
+      "lines": 25000,
+      "domain": "ModelCore"
+    },
+    {
+      "path": "src/powershell/001_Attention.ps1",
+      "language": "powershell",
+      "lines": 25000,
+      "domain": "Attention"
+    },
+    {
+      "path": "src/powershell/002_Convolution.ps1",
+      "language": "powershell",
+      "lines": 25000,
+      "domain": "Convolution"
+    },
+    {
+      "path": "src/powershell/003_LearnedMemory.ps1",
+      "language": "powershell",
+      "lines": 25000,
+      "domain": "LearnedMemory"
+    },
+    {
+      "path": "src/powershell/004_AbstractReasoning.ps1",
+      "language": "powershell",
+      "lines": 25000,
+      "domain": "AbstractReasoning"
+    },
+    {
+      "path": "src/powershell/005_FusionRouter.ps1",
+      "language": "powershell",
+      "lines": 25000,
+      "domain": "FusionRouter"
+    },
+    {
+      "path": "src/powershell/006_Autopilot.ps1",
+      "language": "powershell",
+      "lines": 25000,
+      "domain": "Autopilot"
+    },
+    {
+      "path": "src/powershell/007_WindowsZenith.ps1",
+      "language": "powershell",
+      "lines": 25000,
+      "domain": "WindowsZenith"
+    },
+    {
+      "path": "src/typescript/000_ModelCore.ts",
+      "language": "typescript",
+      "lines": 25000,
+      "domain": "ModelCore"
+    },
+    {
+      "path": "src/typescript/001_Attention.ts",
+      "language": "typescript",
+      "lines": 25000,
+      "domain": "Attention"
+    },
+    {
+      "path": "src/typescript/002_Convolution.ts",
+      "language": "typescript",
+      "lines": 25000,
+      "domain": "Convolution"
+    },
+    {
+      "path": "src/typescript/003_LearnedMemory.ts",
+      "language": "typescript",
+      "lines": 25000,
+      "domain": "LearnedMemory"
+    },
+    {
+      "path": "src/typescript/004_AbstractReasoning.ts",
+      "language": "typescript",
+      "lines": 25000,
+      "domain": "AbstractReasoning"
+    },
+    {
+      "path": "src/typescript/005_FusionRouter.ts",
+      "language": "typescript",
+      "lines": 25000,
+      "domain": "FusionRouter"
+    },
+    {
+      "path": "src/typescript/006_Autopilot.ts",
+      "language": "typescript",
+      "lines": 25000,
+      "domain": "Autopilot"
+    },
+    {
+      "path": "src/typescript/007_WindowsZenith.ts",
+      "language": "typescript",
+      "lines": 25000,
+      "domain": "WindowsZenith"
+    },
+    {
+      "path": "src/cmake/000_ModelCore.cmake",
+      "language": "cmake",
+      "lines": 25000,
+      "domain": "ModelCore"
+    },
+    {
+      "path": "src/cmake/001_Attention.cmake",
+      "language": "cmake",
+      "lines": 25000,
+      "domain": "Attention"
+    },
+    {
+      "path": "src/cmake/002_Convolution.cmake",
+      "language": "cmake",
+      "lines": 25000,
+      "domain": "Convolution"
+    },
+    {
+      "path": "src/cmake/003_LearnedMemory.cmake",
+      "language": "cmake",
+      "lines": 25000,
+      "domain": "LearnedMemory"
+    }
+  ]
+}

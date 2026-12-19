@@ -1,0 +1,1 @@
+[CmdletBinding()]param([ValidateSet('Debug','Release')][string]$Configuration='Release')$ErrorActionPreference='Stop';dotnet restore ./OpenClawNet.sln;dotnet build ./OpenClawNet.sln -c $Configuration --no-restore;dotnet test ./OpenClawNet.sln -c $Configuration --no-build

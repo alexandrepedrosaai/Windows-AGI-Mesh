@@ -1,0 +1,1 @@
+[CmdletBinding()]param([ValidateSet('cpu-dotnet','amd-ryzen-halo-cpu','azure-maia-300-remote')][string]$Backend='cpu-dotnet',[int]$MaxNewTokens=32,[int]$Seed=42)$env:OPENCLAW_LLM_BACKEND=$Backend;dotnet run -c Release --project ./src/OpenClaw.Cli -- llm infer --max-new-tokens $MaxNewTokens --seed $Seed

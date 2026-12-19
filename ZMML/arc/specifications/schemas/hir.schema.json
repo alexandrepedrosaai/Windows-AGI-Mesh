@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://windows-agi-mesh.example/schemas/zenith/hir/0.1",
+  "title": "Zenith Canonical HIR 0.1",
+  "type": "object",
+  "required": ["irVersion", "moduleId", "sourceDigest", "workloads"],
+  "properties": {
+    "irVersion": { "const": "0.1" },
+    "moduleId": { "type": "string", "minLength": 1 },
+    "sourceDigest": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+    "workloads": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/workload" }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "workload": {
+      "type": "object",
+      "required": ["id", "intent", "contract", "effects", "variantSets"],
+      "properties": {
+        "id": { "type": "string" },
+        "intent": { "type": "object", "required": ["task"], "properties": { "task": { "type": "string" } }, "additionalProperties": true },
+        "contract": { "type": "object" },
+        "effects": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "models": { "type": "array", "items": { "type": "object" } },
+        "quantumRegions": { "type": "array", "items": { "type": "object" } },
+        "variantSets": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": false
+    }
+  }
+}

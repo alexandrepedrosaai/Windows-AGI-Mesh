@@ -1,0 +1,558 @@
+------------ 05/07/2025 19:52:12 ------------
+StorageDiagnosticWrapper Error: 0 : [05/07/2025 19:52:12] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 2284, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 199]
+------------ 01/08/2025 18:36:53 ------------
+StorageDiagnosticWrapper Error: 0 : [01/08/2025 18:36:53] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 12336, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 199]
+------------ 01/09/2025 18:53:04 ------------
+StorageDiagnosticWrapper Error: 0 : [01/09/2025 18:53:04] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 6416, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 199]
+------------ 01/10/2025 19:06:27 ------------
+StorageDiagnosticWrapper Error: 0 : [01/10/2025 19:06:27] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 14532, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 199]
+------------ 15/10/2025 19:01:32 ------------
+DockDiagnosticWrapper Error: 0 : [15/10/2025 19:01:32] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 14696, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [15/10/2025 19:01:32] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 14696, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [15/10/2025 19:01:32] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 14696, GetDockConfiguration,  Line: 1679]
+DisplayDiagsWrapper Error: 0 : [15/10/2025 19:01:33] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 14696, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+VideoDiagnosticWrapper Information: 0 : [15/10/2025 19:01:50] Video Card : Intel(R) UHD Graphics 620
+Instance ID: PCI\VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02\3&11583659&0&10
+Device ID: VideoController1
+Vendor ID : 0x8086 Device ID: 0x3ea0
+PCI Location : 0:2:0
+Adapter Display ID :
+    \\?\display#boe07c6#4&19606edd&0&uid265988#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+ [TID: 9492, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 169]
+VideoDiagnosticWrapper Information: 0 : [15/10/2025 19:01:50] Available For Testing :YES [TID: 9492, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 170]
+------------ 22/10/2025 18:17:53 ------------
+DisplayDiagsWrapper Error: 0 : [22/10/2025 18:17:53] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 8576, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+DisplayDiagsWrapper Error: 0 : [29/10/2025 15:52:42] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 5800, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+ngName : DockMarketingName :  returnValue : 1 [TID: 8576, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [22/10/2025 18:17:57] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 8576, GetDockConfiguration,  Line: 1679]
+DockDiagnosticWrapper Error: 0 : [29/10/2025 15:52:41] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 5800, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [29/10/2025 15:52:42] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 5800, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [29/10/2025 15:52:42] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 5800, GetDockConfiguration,  Line: 1679]
+witchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+ [TID: 9768, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 169]
+VideoDiagnosticWrapper Information: 0 : [22/10/2025 18:18:05] Available For Testing :YES [TID: 9768, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 170]
+------------ 03/11/2025 19:11:59 ------------
+DockDiagnosticWrapper Error: 0 : [03/11/2025 19:11:59] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 13152, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [03/11/2025 19:12:00] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 13152, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [03/11/2025 19:12:00] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 13152, GetDockConfiguration,  Line: 1679]
+DockDiagnosticWrapper Error: 0 : [05/11/2025 15:57:00] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 8000, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [05/11/2025 15:57:00] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 8000, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [05/11/2025 15:57:00] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 8000, GetDockConfiguration,  Line: 1679]
+TID: 8000, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+4&19606edd&0&uid265988#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+ [TID: 10992, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 169]
+VideoDiagnosticWrapper Information: 0 : [03/11/2025 19:12:17] Available For Testing :YES [TID: 10992, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 170]
+PciDiagnosticWrapper Information: 0 : [03/11/2025 19:12:35] PCI Diagnostic TestID = 2 Device ID = PCIE:0 [TID: 12256, PcieDiag::DiagWrapper::RunTest,  Line: 97]
+MemoryDiagnosticWrapper Information: 0 : [03/11/2025 19:12:35] MemoryDiagnostic TestID = 1 DeviceID = MEMORY:0 [TID: 11640, MemoryDiag::DiagWrapper::RunTest,  Line: 96]
+MemoryDiagnosticWrapper Information: 0 : [03/11/2025 19:13:42] NumaNode : 1 [TID: 11640, MemoryDiag::DiagWrapper::RunTest,  Line: 237]
+MemoryDiagnosticWrapper Information: 0 : [03/11/2025 19:13:42] MemoryAvailable: 241106790StorageDiagnosticWrapper Error: 0 : [03/11/2025 19:14:53] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 8880, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 211]
+StorageDiagnosticWrapper Information: 0 : [03/11/2025 19:14:53] StorageDiagnostic TestID = 2 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 8880, StorageDiag::DiagWrapper::RunSubTest,  Line: 536]
+StorageDiagnosticWrapper Information: 0 : [03/11/2025 19:14:53] StorageDiagnostic TestID = 3 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 8880, StorageDiag::DiagWrapper::RunSubTest,  Line: 536]
+------------ 12/11/2025 18:23:03 ------------
+DockDiagnosticWrapper Error: 0 : [12/11/2025 18:23:03] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 8836, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [12/11/2025 18:23:04] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 8836, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [12/11/2025 18:23:04] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 8836, GetDockConfiguration,  Line: 1679]
+DisplayDiagsWrapper Error: 0 : [12/11/2025 18:23:06] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 8836, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+VideoDiagnosticWrapper Information: 0 : [12/11/2025 18:23:15] Video Card : Intel(R) UHD Graphics 620
+Instance ID: PCI\VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02\3&11583659&0&10
+Device ID: VideoController1
+Vendor ID : 0x8086 Device ID: 0x3ea0
+PCI Location : 0:2:0
+Adapter Display ID :
+    \\?\display#boe07c6#4&19606edd&0&uid265988#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+ [TID: 9684, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 169]
+VideoDiagnosticWrapper Information: 0 : [12/11/2025 18:23:15] Available For Testing :YES [TID: 9684, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 170]
+------------ 19/11/2025 17:03:49 ------------
+DockDiagnosticWrapper Error: 0 : [19/11/2025 17:03:49] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 11664, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [19/11/2025 17:03:50] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 11664, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [19/11/2025 17:03:50] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 11664, GetDockConfiguration,  Line: 1679]
+DisplayDiagsWrapper Error: 0 : [19/11/2025 17:03:50] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 11664, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+VideoDiagnosticWrapper Information: 0 : [19/11/2025 17:04:02] Video Card : Intel(R) UHD Graphics 620
+Instance ID: PCI\VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02\3&11583659&0&10
+Device ID: VideoController1
+Vendor ID : 0x8086 Device ID: 0x3ea0
+PCI Location : 0:2:0
+Adapter Display ID :
+    \\?\display#boe07c6#4&19606edd&0&uid265988#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+ [TID: 12364, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 169]
+VideoDiagnosticWrapper Information: 0 : [19/11/2025 17:04:02] Available For Testing :YES [TID: 12364, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 170]
+------------ 26/11/2025 16:06:59 ------------
+DisplayDiagsWrapper Error: 0 : [26/11/2025 16:06:59] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 6612, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+DisplayDiagsWrapper Error: 0 : [01/12/2025 17:03:10] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 9300, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+DisplayDiagsWrapper Error: 0 : [03/12/2025 15:50:58] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 12052, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+iagnosticWrapper Error: 0 : [01/12/2025 17:03:10] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 9300, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [01/12/2025 17:03:10] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 9300, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [01/12/2025 17:03:10] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 9300, GetDockConfiguration,  Line: 1679]
+DockDiagnosticWrapper Error: 0 : [03/12/2025 15:51:01] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 12052, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [03/12/2025 15:51:01] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 12052, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [03/12/2025 15:51:01] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 12052, GetDockConfiguration,  Line: 1679]
+]
+MemoryDiagnosticWrapper Information: 0 : [01/12/2025 17:04:29] MemoryAvailable: 2311984640 [TID: 12212, MemoryDiag::DiagWrapper::RunTest,  Line: 244]
+MemoryDiagnosticWrapper Information: 0 : [01/12/2025 17:04:29] TotalProcesses: 8 [TID: 12212, MemorStorageDiagnosticWrapper Error: 0 : [01/12/2025 17:05:31] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 2524, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 211]
+StorageDiagnosticWrapper Information: 0 : [01/12/2025 17:05:31] StorageDiagnostic TestID = 2 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 2524, StorageDiag::DiagWrapper::RunSubTest,  Line: 536]
+StorageDiagnosticWrapper Information: 0 : [01/12/2025 17:05:32] StorageDiagnostic TestID = 3 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 2524, StorageDiag::DiagWrapper::RunSubTest,  Line: 536]
+------------ 26/12/2025 18:19:59 ------------
+DockDiagnosticWrapper Error: 0 : [26/12/2025 18:19:59] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 6548, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [26/12/2025 18:20:00] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 6548, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [26/12/2025 18:20:00] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 6548, GetDockConfiguration,  Line: 1679]
+DisplayDiagsWrapper Error: 0 : [26/12/2025 18:20:00] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 6548, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+VideoDiagnosticWrapper Information: 0 : [26/12/2025 18:20:33] Video Card : Intel(R) UHD Graphics 620
+Instance ID: PCI\VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02\3&11583659&0&10
+Device ID: VideoController1
+Vendor ID : 0x8086 Device ID: 0x3ea0
+PCI Location : 0:2:0
+Adapter Display ID :
+    \\?\display#boe07c6#4&19606edd&0&uid265988#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+ [TID: 17100, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 169]
+VideoDiagnosticWrapper Information: 0 : [26/12/2025 18:20:33] Available For Testing :YES [TID: 17100, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 170]
+------------ 02/01/2026 18:32:13 ------------
+DisplayDiagsWrapper Error: 0 : [02/01/2026 18:32:13] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 15656, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+DisplayDiagsWrapper Error: 0 : [02/01/2026 19:02:29] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 14136, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+DisplayDiagsWrapper Error: 0 : [12/01/2026 18:23:53] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 13144, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+DisplayDiagsWrapper Error: 0 : [22/01/2026 18:56:34] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 12236, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+DisplayDiagsWrapper Error: 0 : [29/01/2026 20:04:36] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 3732, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+DisplayDiagsWrapper Error: 0 : [04/02/2026 20:02:20] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 16752, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+DisplayDiagsWPciDiagnosticWrapper Information: 0 : [04/02/2026 21:02:18] PCI Diagnostic TestID = 2 Device ID = PCIE:0 [TID: 11624, PcieDiag::DiagWrapper::RunTest,  Line: 97]
+itor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 17556, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+nfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 12236, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [22/01/2026 18:56:33] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 12236, GetDockConfiguration,  Line: 1679]
+DockDiagnosticWrapper Error: 0 : [29/01/2026 20:04:33] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 3732, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [29/01/2026 20:04:34] GMemoryDiagnosticWrapper Information: 0 : [04/02/2026 21:02:41] MemoryDiagnostic TestID = 1 DeviceID = MEMORY:0 [TID: 7768, MemoryDiag::DiagWrapper::RunTest,  Line: 96]
+MemoryDiagnosticWrapper Information: 0 : [04/02/2026 21:03:44] NumaNode : 1 [TID: 7768, MemoryDiag::DiagWrapper::RunTest,  LiStorageDiagnosticWrapper Error: 0 : [04/02/2026 21:04:28] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 18164, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 211]
+StorageDiagnosticWrapper Information: 0 : [04/02/2026 21:04:28] StorageDiagnostic TestID = 2 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 18164, StorageDiag::DiagWrapper::RunSubTest,  Line: 536]
+StorageDiagnosticWrapper Information: 0 : [04/02/2026 21:04:28] StorageDiagnostic TestID = 3 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 18164, StorageDiag::DiagWrapper::RunSubTest,  Line: 536]
+ue : 1 [TID: 17556, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [04/02/2026 21:02:05] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 17556, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [04/02/2026 21:02:05] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 17556, GetDockConfiguration,  Line: 1679]
+------------ 13/02/2026 17:10:41 ------------
+DockDiagnosticWrapper Error: 0 : [13/02/2026 17:10:41] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 7992, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [13/02/2026 17:10:41] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 7992, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [13/02/2026 17:10:41] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 7992, GetDockConfiguration,  Line: 1679]
+DisplayDiagsWrapper Error: 0 : [13/02/2026 17:10:42] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 7992, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+VideoDiagnosticWrapper Information: 0 : [13/02/2026 17:10:55] Video Card : Intel(R) UHD Graphics 620
+Instance ID: PCI\VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02\3&11583659&0&10
+Device ID: VideoController1
+Vendor ID : 0x8086 Device ID: 0x3ea0
+PCI Location : 0:2:0
+Adapter Display ID :
+    \\?\display#boe07c6#4&19606edd&0&uid265988#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+ [TID: 7992, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 169]
+VideoDiagnosticWrapper Information: 0 : [13/02/2026 17:10:55] Available For Testing :YES [TID: 7992, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 170]
+------------ 18/02/2026 16:15:32 ------------
+DisplayDiagsWrapper Error: 0 : [18/02/2026 16:15:32] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 8468, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+DockDiagnosticWrapper Error: 0 : [18/02/2026 16:15:34] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 8468, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [18/02/2026 16:15:35] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 8468, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [18/02/2026 16:15:35] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 8468, GetDockConfiguration,  Line: 1679]
+VideoDiagnosticWrapper Information: 0 : [18/02/2026 16:15:44] Video Card : Intel(R) UHD Graphics 620
+Instance ID: PCI\VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02\3&11583659&0&10
+Device ID: VideoController1
+Vendor ID : 0x8086 Device ID: 0x3ea0
+PCI Location : 0:2:0
+Adapter Display ID :
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+ [TID: 10608, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 169]
+VideoDiagnosticWrapper Information: 0 : [18/02/2026 16:15:44] Available For Testing :YES [TID: 10608, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 170]
+------------ 25/02/2026 15:43:28 ------------
+DockDiagnosticWrapper Error: 0 : [25/02/2026 15:43:28] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 8888, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [25/02/2026 15:43:28] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 8888, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [25/02/2026 15:43:28] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 8888, GetDockConfiguration,  Line: 1679]
+DockDiagnosticWrapper Error: 0 : [01/03/2026 16:20:56] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 10324, GetDockConfiguration,  Line: 1655]
+DockDiagnosticWrapper Error: 0 : [01/03/2026 16:20:57] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 10324, GetDockConfiguration,  Line: 1664]
+DockDiagnosticWrapper Error: 0 : [01/03/2026 16:20:57] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 10324, GetDockConfiguration,  Line: 1679]
+dEnumeration,  Line: 169]
+VideoDiagnosticWrapper Information: 0 : [25/02/2026 15:43:48] Available For Testing :YES [TID: 8888, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 170]
+DisplayDiagsWrapper Error: 0 : [01/03/2026 16:21:12] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 10324, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 515]
+MemoryDiagnosticWrapper Information: 0 : [01/03/2026 16:21:24] MemoryDiagnostic TestID = 1 DeviceID = MEMORY:0 [TID: 10324, MemoryDiag::DiagWrapper::RunTest,  Line: 96]
+MemoryDiagnosticWrapper Information: 0 : [01/03/2026 16:22:30] NumaNode : 1 [TID: 10324, MemoryDiag::DiagWrapper::RunTest,  Line: 237]
+MemoryDiagnosticWrapper Information: 0 : [01/03/2026 16:22:30] MemoryAvailable: 2635429888 [TID: 10324, MemoryDiag::DiagWrapper::RunTest,  Line: 244]
+MemoryDiagnosticWrapper Information: 0 : [01/03/2026 16:22:30] TotalProcesses: 8 [TID: 10324, MemoryDStorageDiagnosticWrapper Error: 0 : [01/03/2026 16:23:32] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 15344, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 211]
+StorageDiagnosticWrapper Information: 0 : [01/03/2026 16:23:32] StorageDiagnostic TestID = 2 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 15344, StorageDiag::DiagWrapper::RunSubTest,  Line: 536]
+StorageDiagnosticWrapper Information: 0 : [01/03/2026 16:23:32] StorageDiagnostic TestID = 3 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 15344, StorageDiag::DiagWrapper::RunSubTest,  Line: 536]
+------------ 09/03/2026 20:34:54 ------------
+DockDiagnosticWrapper Error: 0 : [09/03/2026 20:34:54] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 6040, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [09/03/2026 20:34:55] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 6040, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [09/03/2026 20:34:55] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 6040, GetDockConfiguration,  Line: 1680]
+DockDiagnosticWrapper Error: 0 : [13/03/2026 19:18:21] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 12920, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [13/03/2026 19:18:21] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnVDisplayDiagsWrapper Error: 0 : [13/03/2026 19:18:24] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID:DockDiagnosticWrapper Error: 0 : [23/03/2026 20:26:41] GetDockConfiguration->DisplayDiagsWrapper Error: 0 : [23/03/2026 20:26:46] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 11176, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+DisplayDiagsWrapper Error: 0 : [25/03/2026 19:14:19] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 8748, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [25/03/2026 19:14:17] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 8088, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [25/03/2026 19:14:17] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 8088, GetDockConfiguration,  Line: 1680]
+------------ 05/04/2026 12:39:12 ------------
+DockDiagnosticWrapper Error: 0 : [05/04/2026 12:39:12] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 17124, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [05/04/2026 12:39:12] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 17124, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [05/04/2026 12:39:12] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 17124, GetDockConfiguration,  Line: 1680]
+DockDiagnosticWrapper Error: 0 : [05/04/2026 13:08:54] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 9588, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [05/04/2026 13:08:55] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValDisplayDiagsWrapper Error: 0 : [05/04/2026 13:08:56] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [DockDiagnosticWrapper Error: 0 : [10/04/2026 19:42:01] GetDockConfiguration->cfGeDisplayDiagsWrapper Error: 0 : [10/04/2026 19:42:03] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 17204, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+DisplayDiagsWrapper Error: 0 : [19/04/2026 20:11:40] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 12228, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+ 1656]
+DockDiagnosticWrapper Error: 0 : [19/04/2026 20:10:55] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 5252, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [19/04/2026 20:10:55] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 5252, GetDockConfiguration,  Line: 1680]
+g::DiagWrapper::RunTest,  Line: 238]
+MemoryDiagnosticWrapper Information: 0 : [05/04/2026 12:41:25] MemoryAvailable: 2248877568 [TID: 9068, MemoryDiag::DiagWrapper::RunTest,  Line: 245]
+MemoryDiagnosticWrapper Information: 0 : [05/04/2026 12:41:25] TotalProcesses: 8 [TID: 9068, MemoryDiag::DiagWrapper::StorageDiagnosticWrapper Error: 0 : [05/04/2026 12:42:32] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 17072, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 211]
+StorageDiagnosticWrapper Information: 0 : [05/04/2026 12:42:32] StorageDiagnostic TestID = 2 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 17072, StorageDiag::DiagWrapper::RunSubTest,  Line: 537]
+StorageDiagnosticWrapper Information: 0 : [05/04/2026 12:42:33] StorageDiagnostic TestID = 3 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 17072, StorageDiag::DiagWrapper::RunSubTest,  Line: 537]
+------------ 22/04/2026 18:00:49 ------------
+DockDiagnosticWrapper Error: 0 : [22/04/2026 18:00:49] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 14428, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [22/04/2026 18:00:49] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 14428, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [22/04/2026 18:00:49] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 14428, GetDockConfiguration,  Line: 1680]
+DockDiagnosticWrapper Error: 0 : [29/04/2026 18:09:49] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 15324, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [29/04/2026 18:09:50] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnVaDisplayDiagsWrapper Error: 0 : [29/04/2026 18:09:52] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 15324, DisplayDiagEvents::DisplayDiaDockDiagnosticWrapper Error: 0 : [01/05/2DisplayDiagsWrapper Error: 0 : [01/05/2026 18:23:44] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 4248, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+DisplayDiagsWrapper Error: 0 : [06/05/2026 17:44:45] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 16140, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+6 17:44:44] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 8524, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [06/05/2026 17:44:44] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 8524, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [06/05/2026 17:44:44] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 8524, GetDockConfiguration,  Line: 1680]
+ceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 12856, StorageDiag::DiagWrapper::RunSubTest,  Line: 537]
+StorageDiagnosticWrapper Error: 0 : [01/05/2026 18:26:37] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 12856, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 211]
+StorageDiagnosticWrapper Information: 0 : [01/05/2026 18:26:37] StorageDiagnostic TestID = 2 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 12856, StorageDiag::DiagWrapper::RunSubTest,  Line: 537]
+StorageDiagnosticWrapper Information: 0 : [01/05/2026 18:26:37] StorageDiagnostic TestID = 3 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 12856, StorageDiag::DiagWrapper::RunSubTest,  Line: 537]
+------------ 13/05/2026 15:58:43 ------------
+DockDiagnosticWrapper Error: 0 : [13/05/2026 15:58:43] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 11056, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [13/05/2026 15:58:43] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 11056, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [13/05/2026 15:58:43] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 11056, GetDockConfiguration,  Line: 1680]
+DockDiagnosticWrapper Error: 0 : [20/05/2026 16:08:37] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 10232, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [20/05/2026 16:08:38] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnVaDisplayDiagsWrapper Error: 0 : [20/05/2026 16:08:39] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 14696, DisplayDiagEvents::DisplayDiaDockDiagnosticWrapper Error: 0 : [27/05/2DisplayDiagsWrapper Error: 0 : [27/05/2026 17:39:47] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 12880, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+DisplayDiagsWrapper Error: 0 : [01/06/2026 17:58:26] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 3200, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+DisplayDiagsWrapper Error: 0 : [03/06/2026 16:10:56] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 13708, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+1 [TID: 3200, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [01/06/2026 17:58:12] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 3200, GetDockConfiguration,  Line: 1680]
+DockDiagnosticWrapper Error: 0 : [03/06/2026 16:10:55] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 13708, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [03/06/2026 16:10:56] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 13708, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [03/06/2026 16:10:56] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 13708, GetDockConfiguration,  Line: 1680]
+7:59:46] MemoryAvailable: 2188648448StorageDiagnosticWrapper Error: 0 : [01/06/2026 18:00:59] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 3200, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 211]
+StorageDiagnosticWrapper Information: 0 : [01/06/2026 18:00:59] StorageDiagnostic TestID = 2 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 3200, StorageDiag::DiagWrapper::RunSubTest,  Line: 537]
+StorageDiagnosticWrapper Information: 0 : [01/06/2026 18:00:59] StorageDiagnostic TestID = 3 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 3200, StorageDiag::DiagWrapper::RunSubTest,  Line: 537]
+------------ 10/06/2026 16:25:00 ------------
+DockDiagnosticWrapper Error: 0 : [10/06/2026 16:25:00] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 12472, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [10/06/2026 16:25:01] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 12472, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [10/06/2026 16:25:01] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 12472, GetDockConfiguration,  Line: 1680]
+DockDiagnosticWrapper Error: 0 : [17/06/2026 15:45:02] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 12940, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [17/06/2026 15:45:03] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 12940, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [17/06/2026 15:45:03] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 12940, GetDockConfiguration,  Line: 1680]
+DockDiagnosticWrapper Error: 0 : [24/06/2026 17:34:01] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 11144, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [24/06/2026 17:34:02] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 11144, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [24/06/2026 17:34:02] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 11144, GetDockConfiguration,  Line: 1680]
+DockDiagnosticWrapper Error: 0 : [01/07/2026 17:52:19] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 15628, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [01/07/2026 17:52:20] GetDockConfiguration->cfGetDellDockMarketDisplayDiagsWrapper Error: 0 : [01/07/2026 17:52:23] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 16476, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]DoDisplayDiagsWrapper Error: 0 : [01/07/2026 18:21:47] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 16608, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+Name : DockMarketingName :  returnValue : 1 [TID: 16608, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [01/07/2026 18:21:46] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 16608, GetDockConfiguration,  Line: 1680]
+atus> [TID: 14388, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 211]
+StorageDiagnosticWrapper Information: 0 : [01/07/2026 17:55:08] StorageDiagnostic TestID = 2 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 14388, StorageDiag::DiagWrapper::RunSubTest,  Line: 537]
+StorageDiagnosticWrapper Information: 0 : [01/07/2026 17:55:09] StorageDiagnostic TestID = 3 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 14388, StorageDiag::DiagWrapper::RunSubTest,  Line: 537]
+------------ 08/07/2026 18:52:22 ------------
+DockDiagnosticWrapper Error: 0 : [08/07/2026 18:52:22] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 3968, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [08/07/2026 18:52:23] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 3968, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [08/07/2026 18:52:23] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 3968, GetDockConfiguration,  Line: 1680]
+DisplayDiagsWrapper Error: 0 : [08/07/2026 18:52:25] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 3968, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+VideoDiagnosticWrapper Information: 0 : [08/07/2026 18:52:34] 
+Video Card : Intel(R) UHD Graphics 620
+Instance ID: PCI\VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02\3&11583659&0&10
+Interface Path: \\?\PCI#VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02#3&11583659&0&10#{1ca05180-a699-450a-9a0c-de4fbe3ddd89}
+LUID : 0:f205
+Device ID: VideoController1
+Vendor ID : 0x8086 Device ID: 0x3ea0
+PCI Location : 0:2:0
+Adapter Display ID :
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+Support DirectX Ray Tracing : false
+ [TID: 2992, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 170]
+VideoDiagnosticWrapper Information: 0 : [08/07/2026 18:52:34] Available For Testing :YES [TID: 2992, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 171]
+------------ 16/07/2026 11:35:34 ------------
+DockDiagnosticWrapper Error: 0 : [16/07/2026 11:35:34] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 4044, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [16/07/2026 11:35:35] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 4044, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [16/07/2026 11:35:35] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 4044, GetDockConfiguration,  Line: 1680]
+DisplayDiagsWrapper Error: 0 : [16/07/2026 11:35:37] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 4044, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+VideoDiagnosticWrapper Information: 0 : [16/07/2026 11:35:53] 
+Video Card : Intel(R) UHD Graphics 620
+Instance ID: PCI\VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02\3&11583659&0&10
+Interface Path: \\?\PCI#VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02#3&11583659&0&10#{1ca05180-a699-450a-9a0c-de4fbe3ddd89}
+LUID : 0:f2e4
+Device ID: VideoController1
+Vendor ID : 0x8086 Device ID: 0x3ea0
+PCI Location : 0:2:0
+Adapter Display ID :
+    \\?\display#boe07c6#4&19606edd&0&uid265988#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+Support DirectX Ray Tracing : false
+ [TID: 12736, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 170]
+VideoDiagnosticWrapper Information: 0 : [16/07/2026 11:35:53] Available For Testing :YES [TID: 12736, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 171]
+------------ 22/07/2026 16:09:38 ------------
+DockDiagnosticWrapper Error: 0 : [22/07/2026 16:09:38] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 12564, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [22/07/2026 16:09:38] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 12564, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [22/07/2026 16:09:38] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 12564, GetDockConfiguration,  Line: 1680]
+DockDiagnosticWrapper Error: 0 : [29/07/2026 17:46:46] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 3652, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [29/07/2026 17:46:46] GetDockConfiguration->cfGetDellDockMarketiDisplayDiagsWrapper Error: 0 : [29/07/2026 17:46:48] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 11328, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 5DockDDisplayDiagsWrapper Error: 0 : [01/08/2026 16:52:36] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 13392, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+DisplayDiagsWrapper Error: 0 : [05/08/2026 15:50:23] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 2416, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+gnosticWrapper Error: 0 : [05/08/2026 15:50:22] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 8860, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [05/08/2026 15:50:22] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 8860, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [05/08/2026 15:50:22] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 8860, GetDockConfiguration,  Line: 1680]
+ [TID: 15548, MemoryDiag::DiagWrapper::RunTest,  Line: 245]
+MemoryDiagnosticWrapper Information: 0 : [01/08/2026 16:53:57] TotalProcesses: 8 [TID: 15548, MemoryDiag::DiagWrappStorageDiagnosticWrapper Error: 0 : [01/08/2026 16:54:59] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 9044, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 211]
+StorageDiagnosticWrapper Information: 0 : [01/08/2026 16:54:59] StorageDiagnostic TestID = 2 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 9044, StorageDiag::DiagWrapper::RunSubTest,  Line: 537]
+StorageDiagnosticWrapper Information: 0 : [01/08/2026 16:55:00] StorageDiagnostic TestID = 3 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 9044, StorageDiag::DiagWrapper::RunSubTest,  Line: 537]
+------------ 12/08/2026 19:11:56 ------------
+DockDiagnosticWrapper Error: 0 : [12/08/2026 19:11:56] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 14080, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [12/08/2026 19:11:57] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 14080, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [12/08/2026 19:11:57] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 14080, GetDockConfiguration,  Line: 1680]
+DisplayDiagsWrapper Error: 0 : [12/08/2026 19:12:03] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 14080, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+VideoDiagnosticWrapper Information: 0 : [12/08/2026 19:12:28] 
+Video Card : Intel(R) UHD Graphics 620
+Instance ID: PCI\VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02\3&11583659&0&10
+Interface Path: \\?\PCI#VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02#3&11583659&0&10#{1ca05180-a699-450a-9a0c-de4fbe3ddd89}
+LUID : 0:f150
+Device ID: VideoController1
+Vendor ID : 0x8086 Device ID: 0x3ea0
+PCI Location : 0:2:0
+Adapter Display ID :
+    \\?\display#boe07c6#4&19606edd&0&uid265988#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+Support DirectX Ray Tracing : false
+ [TID: 14080, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 170]
+VideoDiagnosticWrapper Information: 0 : [12/08/2026 19:12:28] Available For Testing :YES [TID: 14080, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 171]
+------------ 20/08/2026 23:04:53 ------------
+DockDiagnosticWrapper Error: 0 : [20/08/2026 23:04:53] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 3912, GetDockConfiguration,  Line: 1656]
+DockDiagnosticWrapper Error: 0 : [20/08/2026 23:04:54] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 3912, GetDockConfiguration,  Line: 1665]
+DockDiagnosticWrapper Error: 0 : [20/08/2026 23:04:54] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 3912, GetDockConfiguration,  Line: 1680]
+DisplayDiagsWrapper Error: 0 : [20/08/2026 23:05:05] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 3912, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 524]
+VideoDiagnosticWrapper Information: 0 : [20/08/2026 23:05:37] 
+Video Card : Intel(R) UHD Graphics 620
+Instance ID: PCI\VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02\3&11583659&0&10
+Interface Path: \\?\PCI#VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02#3&11583659&0&10#{1ca05180-a699-450a-9a0c-de4fbe3ddd89}
+LUID : 0:f00a
+Device ID: VideoController1
+Vendor ID : 0x8086 Device ID: 0x3ea0
+PCI Location : 0:2:0
+Adapter Display ID :
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+Support DirectX Ray Tracing : false
+ [TID: 5516, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 170]
+VideoDiagnosticWrapper Information: 0 : [20/08/2026 23:05:37] Available For Testing :YES [TID: 5516, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 171]
+------------ 26/08/2026 16:35:26 ------------
+DockDiagnosticWrapper Error: 0 : [26/08/2026 16:35:26] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 7332, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [26/08/2026 16:35:28] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 7332, GetDockConfiguration,  Line: 1643]
+DockDiagnosticWrapper Error: 0 : [26/08/2026 16:35:28] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 7332, GetDockConfiguration,  Line: 1652]
+DockDiagnosticWrapper Error: 0 : [26/08/2026 16:35:28] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 7332, GetDockConfiguration,  Line: 1667]
+DockDiagnosticWrapper Error: 0 : [01/09/2026 16:32:38] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 18424, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [01/09/2026 16:32:39] GetDockConfiguration->cfGetDellDockTaDisplayDiagsWrapper Error: 0 : [01/09/2026 16:32:49] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 4868, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 609]
+DisplayDiagsWrapper Error: 0 : [02/09/2026 16:39:13] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 15724, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 609]
+ 12716, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [02/09/2026 16:39:11] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 12716, GetDockConfiguration,  Line: 1643]
+DockDiagnosticWrapper Error: 0 : [02/09/2026 16:39:12] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 12716, GetDockConfiguration,  Line: 1652]
+DockDiagnosticWrapper Error: 0 : [02/09/2026 16:39:12] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 12716, GetDockConfiguration,  Line: 1667]
+ [01/09/2026 16:33:25] StorageDiagnostic TestID = 0 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 11164, StorageDiag::DiagWrapper::RunSubTest,  Line: 562]
+StorageDiagnosticWrapper Error: 0 : [01/09/2026 16:35:28] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 11164, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 236]
+StorageDiagnosticWrapper Information: 0 : [01/09/2026 16:35:28] StorageDiagnostic TestID = 2 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 11164, StorageDiag::DiagWrapper::RunSubTest,  Line: 562]
+StorageDiagnosticWrapper Information: 0 : [01/09/2026 16:35:28] StorageDiagnostic TestID = 3 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 11164, StorageDiag::DiagWrapper::RunSubTest,  Line: 562]
+------------ 21/09/2026 02:53:41 ------------
+DockDiagnosticWrapper Error: 0 : [21/09/2026 02:53:41] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 11816, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [21/09/2026 02:53:42] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 11816, GetDockConfiguration,  Line: 1643]
+DockDiagnosticWrapper Error: 0 : [21/09/2026 02:53:43] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 11816, GetDockConfiguration,  Line: 1652]
+DockDiagnosticWrapper Error: 0 : [21/09/2026 02:53:43] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 11816, GetDockConfiguration,  Line: 1667]
+DockDiagnosticWrapper Error: 0 : [24/09/2026 22:46:36] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 15088, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [24/09/2026 22:46:38] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 15DisplayDiagsWrapper Error: 0 : [24/09/2026 22:46:40] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 2840, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 609]
+iguration : TagString Empty  MarketingName Empty [TID: 15088, GetDockConfiguration,  Line: 1667]
+Display ID :
+    \\?\display#boe07c6#4&19606edd&0&uid265988#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+Support DirectX Ray Tracing : false
+ [TID: 4596, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 165]
+VideoDiagnosticWrapper Information: 0 : [21/09/2026 02:53:59] Available For Testing :YES [TID: 4596, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 166]
+------------ 30/09/2026 15:50:06 ------------
+DockDiagnosticWrapper Error: 0 : [30/09/2026 15:50:06] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 12912, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [30/09/2026 18:51:39] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 12912, GetDockConfiguration,  Line: 1643]
+DockDiagnosticWrapper Error: 0 : [30/09/2026 18:51:40] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 12912, GetDockConfiguration,  Line: 1652]
+DockDiagnosticWrapper Error: 0 : [30/09/2026 18:51:40] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 12912, GetDockConfiguration,  Line: 1667]
+DockDiagnosticWrapper Error: 0 : [01/10/2026 16:29:53] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 8272, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [01/10/2026 16:29:55] GetDockConfiguration->cfGetDellDockTag DisplayDiagsWrapper Error: 0 : [01/10/2026 16:29:57] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 8272, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 609]
+DisplayDiagsWrapper Error: 0 : [07/10/2026 15:53:04] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 8076, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 609]
+ockType : ÿ returnValue : 1 [TID: 15380, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [07/10/2026 15:53:03] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 15380, GetDockConfiguration,  Line: 1643]
+DockDiagnosticWrapper Error: 0 : [07/10/2026 15:53:04] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 15380, GetDockConfiguration,  Line: 1652]
+DockDiagnosticWrapper Error: 0 : [07/10/2026 15:53:04] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 15380, GetDockConfiguration,  Line: 1667]
+01/10/2026 16:30:37] NumaNode : 1 [TID: 13488, MemoryDiag::DiagWrapper::RunTest,  Line: 231]
+MemoryDiagnosticWrapper Information: 0 : [01/10/2026 16:30:37] MemoryAvailable: 2579677184 [TID: 13488, MemoryDiag::DiagWrapper::RunTest,  Line: 238]
+MemoryDiagnosticWrapper Information: 0 : [01/10/2026 16:30:37] TotalProcesses: 8 [TID: 13488, MemoryDiag::DiagWrappeStorageDiagnosticWrapper Error: 0 : [01/10/2026 16:32:19] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 7564, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 236]
+StorageDiagnosticWrapper Information: 0 : [01/10/2026 16:32:19] StorageDiagnostic TestID = 2 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 7564, StorageDiag::DiagWrapper::RunSubTest,  Line: 562]
+StorageDiagnosticWrapper Information: 0 : [01/10/2026 16:32:19] StorageDiagnostic TestID = 3 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 7564, StorageDiag::DiagWrapper::RunSubTest,  Line: 562]
+------------ 11/11/2026 10:32:38 ------------
+DockDiagnosticWrapper Error: 0 : [11/11/2026 10:32:38] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 15720, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [11/11/2026 10:32:40] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 15720, GetDockConfiguration,  Line: 1643]
+DockDiagnosticWrapper Error: 0 : [11/11/2026 10:32:40] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 15720, GetDockConfiguration,  Line: 1652]
+DockDiagnosticWrapper Error: 0 : [11/11/2026 10:32:40] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 15720, GetDockConfiguration,  Line: 1667]
+DockDiagnosticWrapper Error: 0 : [11/11/2026 11:31:47] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 15640, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [11/11/2026 11:31:49] GetDockConfiguration->cfGetDellDockTagDisplayDiagsWrapper Error: 0 : [11/11/2026 11:31:52] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 15640, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 609]
+DisplayDiagsWrapper Error: 0 : [11/11/2026 11:33:17] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 15232, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 609]
+DisplayDiagsWrapper Error: 0 : [11/11/2026 16:48:45] Creating the device list according to Session:0, Topology:1, MonitorCount:0, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys: [TID: 16956, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 609]
+pper Error: 0 : [11/11/2026 11:33:16] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 15232, GetDockConfiguration,  Line: 1652]
+DockDiagnosticWrapper Error: 0 : [11/11/2026 11:33:16] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 15232, GetDockConfiguration,  Line: 1667]
+DockDiagnosticWrapper Error: 0 : [11/11/2026 16:48:42] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 19464, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [11/11/2026 16:48:44] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 19464, GetDockConfiguration,  Line: 1643]
+DockDiagnosticWrapper Error: 0 : [11/11/2026 16:48:44] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 19464, GetDockConfiguration,  Line: 1652]
+DockDiagnosticWrapper Error: 0 : [11/11/2026 16:48:44] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 19464, GetDockConfiguration,  Line: 1667]
+------------ 20/11/2026 12:59:52 ------------
+DockDiagnosticWrapper Error: 0 : [20/11/2026 12:59:52] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 1740, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [20/11/2026 12:59:53] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 1740, GetDockConfiguration,  Line: 1643]
+DockDiagnosticWrapper Error: 0 : [20/11/2026 12:59:54] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 1740, GetDockConfiguration,  Line: 1652]
+DockDiagnosticWrapper Error: 0 : [20/11/2026 12:59:54] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 1740, GetDockConfiguration,  Line: 1667]
+DisplayDiagsWrapper Error: 0 : [20/11/2026 13:00:06] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 20420, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 609]
+VideoDiagnosticWrapper Information: 0 : [20/11/2026 13:00:38] 
+Video Card : Intel(R) UHD Graphics 620
+Instance ID: PCI\VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02\3&11583659&0&10
+Interface Path: \\?\PCI#VEN_8086&DEV_3EA0&SUBSYS_08BC1028&REV_02#3&11583659&0&10#{1ca05180-a699-450a-9a0c-de4fbe3ddd89}
+LUID : 0:ed18
+Device ID: VideoController1
+Vendor ID : 0x8086 Device ID: 0x3ea0
+PCI Location : 0:2:0
+Adapter Display ID :
+    \\?\display#boe07c6#4&19606edd&0&uid265988#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+Support DirectX Ray Tracing : false
+ [TID: 12760, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 165]
+VideoDiagnosticWrapper Information: 0 : [20/11/2026 13:00:38] Available For Testing :YES [TID: 12760, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 166]
+------------ 26/11/2026 16:14:20 ------------
+DockDiagnosticWrapper Error: 0 : [26/11/2026 16:14:20] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 14532, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [26/11/2026 16:14:22] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 14532, GetDockConfiguration,  Line: 1643]
+DockDiagnosticWrapper Error: 0 : [26/11/2026 16:14:22] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 14532, GetDockConfiguration,  Line: 1652]
+DockDiagnosticWrapper Error: 0 : [26/11/2026 16:14:22] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 14532, GetDockConfiguration,  Line: 1667]
+DockDiagnosticWrapper Error: 0 : [26/11/2026 16:14:55] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 14544, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [26/11/2026 16:14:56] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 14DisplayDiagsWrapper Error: 0 : [26/11/2026 16:14:57] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 14544, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 609]
+guration : TagString Empty  MarketingName Empty [TID: 14544, GetDockConfiguration,  Line: 1667]
+Display ID :
+    \\?\display#boe07c6#4&19606edd&0&uid265988#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+Support DirectX Ray Tracing : false
+ [TID: 14540, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 165]
+VideoDiagnosticWrapper Information: 0 : [26/11/2026 16:14:44] Available For Testing :YES [TID: 14540, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 166]
+------------ 04/12/2026 02:31:43 ------------
+DockDiagnosticWrapper Error: 0 : [04/12/2026 02:31:43] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 19392, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [04/12/2026 02:31:44] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 19392, GetDockConfiguration,  Line: 1643]
+DockDiagnosticWrapper Error: 0 : [04/12/2026 02:31:45] GetDockConfiguration->cfGetDellDockMarketingName : DockMarketingName :  returnValue : 1 [TID: 19392, GetDockConfiguration,  Line: 1652]
+DockDiagnosticWrapper Error: 0 : [04/12/2026 02:31:45] ERROR! GetDockConfiguration : TagString Empty  MarketingName Empty [TID: 19392, GetDockConfiguration,  Line: 1667]
+DockDiagnosticWrapper Error: 0 : [04/12/2026 03:32:22] GetDockConfiguration->cfGetDellDockType : DockType : ÿ returnValue : 1 [TID: 18512, GetDockConfiguration,  Line: 1634]
+DockDiagnosticWrapper Error: 0 : [04/12/2026 03:32:24] GetDockConfiguration->cfGetDellDockTag : DockTag :  returnValue : 1 [TID: 18DisplayDiagsWrapper Error: 0 : [04/12/2026 03:32:25] Creating the device list according to Session:0, Topology:1, MonitorCount:1, DeviceCount:0, IntegratedMonitor:BOE07C6, Monitor Keys:MONITOR\BOE07C6\4&19606edd&0&UID265988 [TID: 12040, DisplayDiagEvents::DisplayDiagWrapper::GetConfiguration,  Line: 609]
+guration : TagString Empty  MarketingName Empty [TID: 18512, GetDockConfiguration,  Line: 1667]
+Display ID :
+    \\?\display#boe07c6#4&19606edd&0&uid265988#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7}
+Display Instance Path :
+    SWD\DRIVERENUM\CUI&4&19606EDD&0
+    SWD\DRIVERENUM\IGCC&4&19606EDD&0
+    DISPLAY\BOE07C6\4&19606EDD&0&UID265988
+GPU Class : Integrated
+Switchable graphics : false
+Platform Type : Laptop
+Support Variable Refresh Rate : false
+Support DirectX Ray Tracing : false
+ [TID: 15392, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 165]
+VideoDiagnosticWrapper Information: 0 : [04/12/2026 02:31:59] Available For Testing :YES [TID: 15392, Diagnostic::TestEvent::VideoCardEnumeration,  Line: 166]
+PciDiagnosticWrapper Information: 0 : [04/12/2026 02:32:05] Starting PCI Diagnostic Test. Test ID: 2, Device ID: PCIE:0 [TID: 15392, PcieDiag::DiagWrapper::RunTest,  Line: 220]
+MemoryDiagnosticWrapper Information: 0 : [04/12/2026 02:33:06] MemoryDiagnostic TestID = 1 DeviceID = MEMORY:0 [TID: 19816, MemoryDiag::DiagWrapper::RunTest,  Line: 92]
+MemoryDiagnosticWrapper Error: 0 : [04/12/2026 02:33:37] Error: File open failed for memory_results.xml. Last error code: 0.Result: TestError.Please check the file and try again. [TID: 19816, Diagnostic::TestEvent::Run,  LineStorageDiagnosticWrapper Error: 0 : [04/12/2026 02:35:20] ResultsPacket = <DeviceName>HDD0</DeviceName><DeviceStatus>Pass</DeviceStatus> [TID: 1564, StorageDiag::DiagWrapper::ParseDiskTestResult,  Line: 236]
+StorageDiagnosticWrapper Information: 0 : [04/12/2026 02:35:20] StorageDiagnostic TestID = 2 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 1564, StorageDiag::DiagWrapper::RunSubTest,  Line: 562]
+StorageDiagnosticWrapper Information: 0 : [04/12/2026 02:35:20] StorageDiagnostic TestID = 3 DeviceID = SCSI\DISK&VEN_TOSHIBA&PROD_MQ01ACF050\4&15ED608D&0&000000 [TID: 1564, StorageDiag::DiagWrapper::RunSubTest,  Line: 562]

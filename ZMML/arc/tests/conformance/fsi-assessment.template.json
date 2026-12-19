@@ -1,0 +1,16 @@
+{
+  "subject": { "name": "", "versionOrCommit": "", "profile": "" },
+  "assessors": [],
+  "axes": {
+    "semantics": { "weight": 0.16, "criteria": [0,0,0,0,0], "evidence": [] },
+    "typesEffects": { "weight": 0.14, "criteria": [0,0,0,0,0], "evidence": [] },
+    "irLowering": { "weight": 0.14, "criteria": [0,0,0,0,0], "evidence": [] },
+    "backends": { "weight": 0.12, "criteria": [0,0,0,0,0], "evidence": [] },
+    "runtime": { "weight": 0.12, "criteria": [0,0,0,0,0], "evidence": [] },
+    "verification": { "weight": 0.10, "criteria": [0,0,0,0,0], "evidence": [] },
+    "portability": { "weight": 0.08, "criteria": [0,0,0,0,0], "evidence": [] },
+    "operations": { "weight": 0.08, "criteria": [0,0,0,0,0], "evidence": [] },
+    "ecosystem": { "weight": 0.06, "criteria": [0,0,0,0,0], "evidence": [] }
+  },
+  "notes": "Each criterion is 0..4. Axis score = 25 * mean(criteria)."
+}

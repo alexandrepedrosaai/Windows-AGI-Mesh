@@ -1,0 +1,32 @@
+(* MZM v0.1 — transformation rules, not a circuit language. *)
+program       = "mzm", version, ";", { import }, { metamorph } ;
+import        = "import", string, ";" ;
+metamorph     = "metamorph", identifier,
+                "from", type_ref, "into", type_ref,
+                "when", expression,
+                preserves, requires, cost, [ rollback ] ;
+preserves     = "preserves", "{", { preservation }, "}" ;
+preservation  = ("privacy" | "artifact" | "output" | path),
+                [path], relation, expression, ";" ;
+requires      = "requires", "{", { obligation }, "}" ;
+obligation    = ("proof" | "test" | "monitor" | "approval"), path,
+                [ comparator, expression ], ";" ;
+cost          = "cost", "{", { update }, "}" ;
+update        = path, ("+=" | "-=" | "="), expression, ";" ;
+rollback      = "rollback", "{", { command }, "}" ;
+command       = identifier, [ expression ], ";" ;
+expression    = primary, { ("and" | "or" | "+" | "-" | "*"), primary } ;
+primary       = path | literal | call | "(", expression, ")" ;
+call          = path, "(", [ expression, { ",", expression } ], ")" ;
+relation      = "exactly" | "within" | "refines" ;
+comparator    = "==" | "!=" | "<" | "<=" | ">" | ">=" ;
+path          = identifier, { ".", identifier } ;
+type_ref      = path ;
+literal       = string | number | duration | "true" | "false" ;
+version       = digit, { digit | "." } ;
+identifier    = letter, { letter | digit | "_" } ;
+string        = '"', { ? Unicode scalar except quote/newline ? }, '"' ;
+number        = digit, { digit }, [ ".", digit, { digit } ] ;
+duration      = number, ("ms" | "s" | "min") ;
+letter        = "A"…"Z" | "a"…"z" | "_" ;
+digit         = "0"…"9" ;

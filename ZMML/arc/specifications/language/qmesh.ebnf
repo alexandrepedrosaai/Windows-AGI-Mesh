@@ -1,0 +1,25 @@
+(* QMesh v0.3 proposal. Q# and OpenQASM remain separate source artifacts. *)
+program       = "qmesh", version, ";", { import }, mesh ;
+import        = "import", string, [ "as", identifier ], ";" ;
+mesh          = "mesh", identifier, "{", { mesh_item }, "}" ;
+mesh_item     = node | link | memory | agent | flow | quantum_region ;
+node          = "node", identifier, ":", type_ref, block ;
+link          = "link", path, "->", path, block ;
+memory        = "memory", identifier, ":", type_ref, block ;
+agent         = "agent", identifier, ":", type_ref, block ;
+flow          = "flow", identifier, block ;
+quantum_region= "quantum", identifier, block ;
+block         = "{", { property | operation }, "}" ;
+property      = identifier, "=", expression, ";" ;
+operation     = identifier, "(", [ expression, { ",", expression } ], ")", ";" ;
+expression    = literal | path | list ;
+list          = "[", [ expression, { ",", expression } ], "]" ;
+path          = identifier, { ".", identifier } ;
+type_ref      = path, [ "<", type_ref, { ",", type_ref }, ">" ] ;
+literal       = string | number | "true" | "false" ;
+version       = digit, { digit | "." } ;
+identifier    = letter, { letter | digit | "_" } ;
+string        = '"', { ? Unicode scalar except quote/newline ? }, '"' ;
+number        = digit, { digit }, [ ".", digit, { digit } ] ;
+letter        = "A"…"Z" | "a"…"z" | "_" ;
+digit         = "0"…"9" ;

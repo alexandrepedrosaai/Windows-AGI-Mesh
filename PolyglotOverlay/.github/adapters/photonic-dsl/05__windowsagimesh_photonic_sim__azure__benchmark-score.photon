@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:azure:benchmark-score:05
+# capability: benchmark-score
+# runtime: windowsagimesh-photonic-sim
+# platform: azure
+# status: simulated
+mesh adapter_5_benchmark_score {
+  capability = "benchmark-score";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "azure";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}
