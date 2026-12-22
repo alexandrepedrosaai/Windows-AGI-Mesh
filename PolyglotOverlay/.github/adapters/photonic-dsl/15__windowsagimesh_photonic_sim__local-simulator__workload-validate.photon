@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:local-simulator:workload-validate:15
+# capability: workload-validate
+# runtime: windowsagimesh-photonic-sim
+# platform: local-simulator
+# status: simulated
+mesh adapter_15_workload_validate {
+  capability = "workload-validate";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "local-simulator";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

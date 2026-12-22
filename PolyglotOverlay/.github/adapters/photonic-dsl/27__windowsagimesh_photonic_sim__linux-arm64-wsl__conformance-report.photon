@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:linux-arm64-wsl:conformance-report:27
+# capability: conformance-report
+# runtime: windowsagimesh-photonic-sim
+# platform: linux-arm64-wsl
+# status: simulated
+mesh adapter_27_conformance_report {
+  capability = "conformance-report";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "linux-arm64-wsl";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

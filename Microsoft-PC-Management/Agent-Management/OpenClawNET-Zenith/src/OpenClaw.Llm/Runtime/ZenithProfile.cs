@@ -1,0 +1,2 @@
+namespace OpenClaw.Llm.Runtime;
+public sealed record ZenithProfile(string NodeName,int WorkerCount,long MemoryBudgetBytes){public static ZenithProfile FromEnvironment()=>new(Environment.GetEnvironmentVariable("ZENITH_NODE")??"zenith-local",int.TryParse(Environment.GetEnvironmentVariable("ZENITH_WORKERS"),out var n)?n:Environment.ProcessorCount,long.TryParse(Environment.GetEnvironmentVariable("ZENITH_MEMORY_BYTES"),out var m)?m:GC.GetGCMemoryInfo().TotalAvailableMemoryBytes);}

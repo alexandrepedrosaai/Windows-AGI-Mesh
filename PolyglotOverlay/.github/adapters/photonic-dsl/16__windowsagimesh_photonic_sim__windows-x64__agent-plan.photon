@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:windows-x64:agent-plan:16
+# capability: agent-plan
+# runtime: windowsagimesh-photonic-sim
+# platform: windows-x64
+# status: simulated
+mesh adapter_16_agent_plan {
+  capability = "agent-plan";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "windows-x64";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

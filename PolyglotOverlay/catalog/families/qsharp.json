@@ -1,0 +1,28 @@
+{
+  "id": "qsharp",
+  "extension": ".qs",
+  "runtimes": [
+    "qdk-local-simulator",
+    "qir-base"
+  ],
+  "status": "simulated",
+  "priority": {
+    "strategicFit": 20,
+    "runtimeDemand": 11,
+    "platformReach": 8,
+    "performanceValue": 8,
+    "securityMaturity": 7,
+    "toolchainStability": 5,
+    "maintainability": 6,
+    "repositoryEvidence": 5,
+    "total": 70,
+    "priority": "P1",
+    "validationTarget": "L5"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "AGIMesh.QSharp",
+    "benchmarks/AGI_Mesh_Web.qs",
+    "PhotonicAcceleration"
+  ]
+}

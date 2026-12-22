@@ -1,0 +1,25 @@
+{
+  "id": "photonic-dsl",
+  "extension": ".photon",
+  "runtimes": [
+    "windowsagimesh-photonic-sim"
+  ],
+  "status": "simulated",
+  "priority": {
+    "strategicFit": 20,
+    "runtimeDemand": 11,
+    "platformReach": 8,
+    "performanceValue": 15,
+    "securityMaturity": 7,
+    "toolchainStability": 5,
+    "maintainability": 6,
+    "repositoryEvidence": 5,
+    "total": 77,
+    "priority": "P1",
+    "validationTarget": "L5"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "Windows-AGI-Mesh-Quantum/src/PhotonicAcceleration"
+  ]
+}

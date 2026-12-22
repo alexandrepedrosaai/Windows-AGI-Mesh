@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:windows-arm64:security-policy:25
+# capability: security-policy
+# runtime: windowsagimesh-photonic-sim
+# platform: windows-arm64
+# status: simulated
+mesh adapter_25_security_policy {
+  capability = "security-policy";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "windows-arm64";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

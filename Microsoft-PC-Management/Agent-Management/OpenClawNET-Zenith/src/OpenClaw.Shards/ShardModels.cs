@@ -1,0 +1,1 @@
+namespace OpenClaw.Shards; public sealed record ShardReplica(string ShardId,string Path,string Sha256); public sealed record ShardRecoveryResult(string ShardId,int HealthyReplicas,int RepairedReplicas);

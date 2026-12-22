@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "$id": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/polyglot-matrix/schemas/platform.schema.json",
+  "required": [
+    "id",
+    "os",
+    "architecture"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "os": {
+      "type": "string"
+    },
+    "architecture": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:azure:deterministic-selftest:29
+# capability: deterministic-selftest
+# runtime: windowsagimesh-photonic-sim
+# platform: azure
+# status: simulated
+mesh adapter_29_deterministic_selftest {
+  capability = "deterministic-selftest";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "azure";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

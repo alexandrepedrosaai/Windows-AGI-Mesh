@@ -1,0 +1,15 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "Windows-AGI-Mesh-Polyglot-Overlay",
+  "documentNamespace": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/polyglot-matrix/spdx/generated",
+  "creationInfo": {
+    "created": "2026-10-24T00:00:00Z",
+    "creators": [
+      "Tool: Researcher-generated-overlay"
+    ]
+  },
+  "packages": [],
+  "comment": "Placeholder inventory only. Replace with CI-generated resolved dependency SBOM before L5/L6 promotion."
+}

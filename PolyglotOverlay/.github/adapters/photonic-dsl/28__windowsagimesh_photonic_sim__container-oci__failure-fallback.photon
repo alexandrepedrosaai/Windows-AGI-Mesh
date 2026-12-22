@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:container-oci:failure-fallback:28
+# capability: failure-fallback
+# runtime: windowsagimesh-photonic-sim
+# platform: container-oci
+# status: simulated
+mesh adapter_28_failure_fallback {
+  capability = "failure-fallback";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "container-oci";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

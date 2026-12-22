@@ -1,0 +1,28 @@
+{
+  "id": "cpp",
+  "extension": ".cpp",
+  "runtimes": [
+    "msvc",
+    "clang",
+    "gcc"
+  ],
+  "status": "buildable-reference",
+  "priority": {
+    "strategicFit": 16,
+    "runtimeDemand": 15,
+    "platformReach": 15,
+    "performanceValue": 15,
+    "securityMaturity": 7,
+    "toolchainStability": 10,
+    "maintainability": 6,
+    "repositoryEvidence": 1,
+    "total": 85,
+    "priority": "P0",
+    "validationTarget": "L6"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "Windows native integration",
+    "DirectML-style native host"
+  ]
+}

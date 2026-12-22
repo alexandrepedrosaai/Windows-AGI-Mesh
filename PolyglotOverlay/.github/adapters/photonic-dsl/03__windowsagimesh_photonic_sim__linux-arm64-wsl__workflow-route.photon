@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:linux-arm64-wsl:workflow-route:03
+# capability: workflow-route
+# runtime: windowsagimesh-photonic-sim
+# platform: linux-arm64-wsl
+# status: simulated
+mesh adapter_3_workflow_route {
+  capability = "workflow-route";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "linux-arm64-wsl";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}
