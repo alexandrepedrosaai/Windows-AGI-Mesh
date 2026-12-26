@@ -99,9 +99,9 @@ jobs:
             echo ""
           } | tee "$LOG"
           dotnet run \
-            --project windows-agi-mesh/Windows-AGI-Mesh/WindowsAGIMesh.Benchmarks.csproj \
+            --project windows-agi-mesh/Windows-AGI-Mesh/WindowsAGIMesh.Cli/WindowsAGIMesh.Cli.csproj \
             --configuration Release \
-            -- "$SUITE" "$ITERATIONS" 2>&1 | tee -a "$LOG"
+            -- benchmark "$SUITE" "$ITERATIONS" 2>&1 | tee -a "$LOG"
 
       - name: Upload benchmark log
         if: always()
