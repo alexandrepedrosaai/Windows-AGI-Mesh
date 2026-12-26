@@ -1,0 +1,113 @@
+name: Windows AGI Mesh benchmark agent
+run-name: AGI Mesh performance benchmark (${{ inputs.suite }})
+
+on:
+  workflow_call:
+    inputs:
+      suite:
+        description: Benchmark suite to run.
+        required: false
+        type: string
+        default: all
+      iterations:
+        description: Iterations per benchmark (1 to 1000000).
+        required: false
+        type: number
+        default: 10000
+      mesh_ref:
+        description: Windows-AGI-Mesh ref to benchmark.
+        required: false
+        type: string
+        default: main
+  workflow_dispatch:
+    inputs:
+      suite:
+        description: Benchmark suite to run.
+        required: true
+        type: choice
+        default: all
+        options:
+          - all
+          - reasoning
+          - serialization
+      iterations:
+        description: Iterations per benchmark (1 to 1000000).
+        required: true
+        type: number
+        default: 10000
+      mesh_ref:
+        description: Windows-AGI-Mesh ref to benchmark.
+        required: true
+        type: string
+        default: main
+
+permissions:
+  contents: read
+
+jobs:
+  benchmark:
+    name: Run AGI Mesh performance benchmarks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout Windows-AGI-Mesh
+        uses: actions/checkout@v4
+        with:
+          repository: alexandrepedrosaai/Windows-AGI-Mesh
+          ref: ${{ inputs.mesh_ref }}
+          path: windows-agi-mesh
+          persist-credentials: false
+
+      - name: Set up .NET 9
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+
+      - name: Validate benchmark inputs
+        shell: bash
+        env:
+          SUITE: ${{ inputs.suite }}
+          ITERATIONS: ${{ inputs.iterations }}
+        run: |
+          set -euo pipefail
+          case "$SUITE" in
+            all|reasoning|serialization) ;;
+            *) echo "Unsupported suite: $SUITE" >&2; exit 2 ;;
+          esac
+          if [[ ! "$ITERATIONS" =~ ^[0-9]+$ ]] || (( ITERATIONS < 1 || ITERATIONS > 1000000 )); then
+            echo "iterations must be an integer from 1 to 1000000" >&2
+            exit 2
+          fi
+
+      - name: Run benchmark suite
+        shell: bash
+        env:
+          SUITE: ${{ inputs.suite }}
+          ITERATIONS: ${{ inputs.iterations }}
+          MESH_REF: ${{ inputs.mesh_ref }}
+        run: |
+          set -euo pipefail
+          LOG="$RUNNER_TEMP/agi-mesh-benchmark.log"
+          {
+            echo "Windows AGI Mesh performance benchmark"
+            echo "Repository: $GITHUB_REPOSITORY"
+            echo "Source ref: $MESH_REF"
+            echo "Suite: $SUITE"
+            echo "Iterations: $ITERATIONS"
+            echo "Runner: $RUNNER_OS / $RUNNER_ARCH"
+            echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo ""
+          } | tee "$LOG"
+          dotnet run \
+            --project windows-agi-mesh/Windows-AGI-Mesh/WindowsAGIMesh.Benchmarks.csproj \
+            --configuration Release \
+            -- "$SUITE" "$ITERATIONS" 2>&1 | tee -a "$LOG"
+
+      - name: Upload benchmark log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agi-mesh-benchmark-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/agi-mesh-benchmark.log
+          if-no-files-found: warn
+          retention-days: 14
