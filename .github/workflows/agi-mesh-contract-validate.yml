@@ -1,0 +1,77 @@
+name: Windows AGI Mesh contract validation
+run-name: Validate Mesh contracts for ${{ github.repository }}
+
+on:
+  workflow_call:
+    inputs:
+      mesh_ref:
+        description: Windows-AGI-Mesh commit to validate against.
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  validate-contracts:
+    name: Validate Node, Agent, Task, and Result fixtures
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout consumer fixtures
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository }}
+          ref: ${{ github.sha }}
+          path: consumer
+          persist-credentials: false
+
+      - name: Checkout Windows-AGI-Mesh
+        uses: actions/checkout@v4
+        with:
+          repository: alexandrepedrosaai/Windows-AGI-Mesh
+          ref: ${{ inputs.mesh_ref }}
+          path: source
+          persist-credentials: false
+
+      - name: Set up .NET 9
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+
+      - name: Validate consumer contract fixtures
+        shell: bash
+        env:
+          MESH_REF: ${{ inputs.mesh_ref }}
+        run: |
+          set -euo pipefail
+          CLI="source/Windows-AGI-Mesh/WindowsAGIMesh.Cli/WindowsAGIMesh.Cli.csproj"
+          LOG="$RUNNER_TEMP/agi-mesh-contract-validation.log"
+          {
+            echo "Windows AGI Mesh consumer contract gate"
+            echo "Consumer: $GITHUB_REPOSITORY@$GITHUB_SHA"
+            echo "Source ref: $MESH_REF"
+            echo ""
+          } | tee "$LOG"
+          for type in node agent task result; do
+            fixture="consumer/fixtures/${type}.json"
+            test -s "$fixture" || { echo "Missing fixture: $fixture" >&2; exit 2; }
+            dotnet run --project "$CLI" --configuration Release -- validate "$type" "$fixture" 2>&1 | tee -a "$LOG"
+          done
+          invalid_fixture="consumer/fixtures/invalid-agent-missing-role.json"
+          test -s "$invalid_fixture" || { echo "Missing negative fixture: $invalid_fixture" >&2; exit 2; }
+          if dotnet run --project "$CLI" --configuration Release -- validate agent "$invalid_fixture" 2>&1 | tee -a "$LOG"; then
+            echo "The validator accepted an intentionally invalid agent fixture." >&2
+            exit 1
+          else
+            echo "Expected rejection confirmed for invalid agent fixture." | tee -a "$LOG"
+          fi
+
+      - name: Upload validation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agi-mesh-contract-validation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/agi-mesh-contract-validation.log
+          if-no-files-found: warn
+          retention-days: 14
