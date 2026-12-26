@@ -1,0 +1,48 @@
+name: WSL benchmark orchestrator smoke validation
+on:
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Full 40-character commit SHA of Windows-AGI-Mesh to validate
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  smoke-test-orchestrator:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch pinned source revision
+        env:
+          SOURCE_REF: ${{ inputs.source_ref }}
+        run: |
+          [[ "$SOURCE_REF" =~ ^[0-9a-f]{40}$ ]] || { echo 'source_ref must be a full lowercase commit SHA'; exit 1; }
+          git init source
+          git -C source remote add origin https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git
+          git -C source fetch --depth=1 origin "$SOURCE_REF"
+          git -C source checkout --detach FETCH_HEAD
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install minimal local-metrics dependency
+        run: python -m pip install 'psutil>=5.9,<7'
+      - name: Compile and smoke-test task lifecycle without external services
+        run: |
+          python3 -m py_compile source/WSL/benchmark/Agents/Orchestrator.py
+          python3 - <<'PY'
+          import asyncio, importlib.util, sys
+          from pathlib import Path
+          path = Path('source/WSL/benchmark/Agents/Orchestrator.py')
+          spec = importlib.util.spec_from_file_location('wsl_orchestrator', path)
+          module = importlib.util.module_from_spec(spec)
+          sys.modules[spec.name] = module
+          spec.loader.exec_module(module)
+          class ProbeAgent(module.BaseAgent):
+              def __init__(self): super().__init__(module.AgentType.COORDINATOR, 'Probe', ['echo'])
+              async def execute(self, task): return {'echo': task.payload['value']}
+          task = module.Task.create('echo', module.AgentType.COORDINATOR, {'value':'ok'}, timeout_sec=3)
+          done = asyncio.run(ProbeAgent().run_task(task))
+          assert done.status == module.TaskStatus.COMPLETED, done.status
+          assert done.result == {'echo':'ok'}, done.result
+          print('Python syntax and simulated task lifecycle passed; no Ollama/Qdrant/Redis calls were made.')
+          PY
