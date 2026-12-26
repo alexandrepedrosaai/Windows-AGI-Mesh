@@ -1,0 +1,83 @@
+name: Transfer-Learning syntax validation suite
+
+on:
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Full 40-character upstream commit SHA to validate
+        required: true
+        type: string
+      validator_id:
+        description: Exactly one accepted syntax validator ID
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  validate-syntax:
+    name: Compile selected Python source
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Validate source revision and validator ID
+        shell: bash
+        env:
+          SOURCE_REF: ${{ inputs.source_ref }}
+          VALIDATOR_ID: ${{ inputs.validator_id }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$SOURCE_REF" =~ ^[[:xdigit:]]{40}$ ]]; then
+            echo "source_ref must be a full 40-character commit SHA" >&2
+            exit 2
+          fi
+          case "$VALIDATOR_ID" in
+            tl-autodl-architecture-registry|tl-autodl-architecture-search|tl-autodl-candidate-evaluator|tl-autodl-cnn-search|tl-autodl-embedding-search|tl-autodl-evolutionary-search|tl-autodl-federated-nas|tl-autodl-maia-benchmark|tl-autodl-neural-mutation|tl-autodl-reinforcement-search|tl-autodl-transformer-search|tl-automl-anchor-optimizer|tl-test-automl-syntax|tl-test-clustering-syntax|tl-test-transport-syntax)
+              ;;
+            *)
+              echo "Unsupported validator_id: $VALIDATOR_ID" >&2
+              exit 2
+              ;;
+          esac
+
+      - name: Check out pinned upstream source
+        uses: actions/checkout@v4
+        with:
+          repository: alexandrepedrosaai/Windows-AGI-Mesh
+          ref: ${{ inputs.source_ref }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      # Static syntax/bytecode compilation only; no import, search, training, or behavior is tested.
+      - name: Compile exactly the selected Python file
+        shell: bash
+        env:
+          VALIDATOR_ID: ${{ inputs.validator_id }}
+        run: |
+          set -euo pipefail
+          case "$VALIDATOR_ID" in
+            tl-autodl-architecture-registry) SOURCE_FILE='Transfer-Learning/python/autodl/architecture_registry.py' ;;
+            tl-autodl-architecture-search) SOURCE_FILE='Transfer-Learning/python/autodl/architecture_search.py' ;;
+            tl-autodl-candidate-evaluator) SOURCE_FILE='Transfer-Learning/python/autodl/candidate_evaluator.py' ;;
+            tl-autodl-cnn-search) SOURCE_FILE='Transfer-Learning/python/autodl/cnn_search.py' ;;
+            tl-autodl-embedding-search) SOURCE_FILE='Transfer-Learning/python/autodl/embedding_search.py' ;;
+            tl-autodl-evolutionary-search) SOURCE_FILE='Transfer-Learning/python/autodl/evolutionary_search.py' ;;
+            tl-autodl-federated-nas) SOURCE_FILE='Transfer-Learning/python/autodl/federated_nas.py' ;;
+            tl-autodl-maia-benchmark) SOURCE_FILE='Transfer-Learning/python/autodl/maia_benchmark.py' ;;
+            tl-autodl-neural-mutation) SOURCE_FILE='Transfer-Learning/python/autodl/neural_mutation.py' ;;
+            tl-autodl-reinforcement-search) SOURCE_FILE='Transfer-Learning/python/autodl/reinforcement_search.py' ;;
+            tl-autodl-transformer-search) SOURCE_FILE='Transfer-Learning/python/autodl/transformer_search.py' ;;
+            tl-automl-anchor-optimizer) SOURCE_FILE='Transfer-Learning/python/automl/anchor_optimizer.py' ;;
+            tl-test-automl-syntax) SOURCE_FILE='Transfer-Learning/tests/test_automl.py' ;;
+            tl-test-clustering-syntax) SOURCE_FILE='Transfer-Learning/tests/test_clustering.py' ;;
+            tl-test-transport-syntax) SOURCE_FILE='Transfer-Learning/tests/test_transport.py' ;;
+            *) echo "Unsupported validator_id: $VALIDATOR_ID" >&2; exit 2 ;;
+          esac
+          python -m py_compile "$SOURCE_FILE"
+          echo "Python syntax/bytecode compilation passed: $SOURCE_FILE"
