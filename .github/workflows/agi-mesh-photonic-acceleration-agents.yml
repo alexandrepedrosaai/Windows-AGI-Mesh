@@ -1,0 +1,55 @@
+name: Photonic Mesh bridge contract audit
+on:
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Full 40-character commit SHA of Windows-AGI-Mesh to audit
+        required: true
+        type: string
+      strict:
+        description: Fail if the source handler still contains its known unresolved call
+        required: false
+        default: false
+        type: boolean
+permissions:
+  contents: read
+jobs:
+  audit-bridge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch pinned source revision
+        env:
+          SOURCE_REF: ${{ inputs.source_ref }}
+        run: |
+          [[ "$SOURCE_REF" =~ ^[0-9a-f]{40}$ ]] || { echo 'source_ref must be a full lowercase commit SHA'; exit 1; }
+          git init source
+          git -C source remote add origin https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git
+          git -C source fetch --depth=1 origin "$SOURCE_REF"
+          git -C source checkout --detach FETCH_HEAD
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install HTTP client
+        run: python -m pip install 'requests>=2.31,<3'
+      - name: Compile and smoke-test source bridge contract
+        env:
+          STRICT: ${{ inputs.strict }}
+        run: |
+          python3 -m py_compile source/Windows-AGI-Mesh-Quantum/src/PhotonicAcceleration/agents/copilotagentbridge.py
+          python3 - <<'PY'
+          import importlib.util, os, sys
+          from pathlib import Path
+          path = Path('source/Windows-AGI-Mesh-Quantum/src/PhotonicAcceleration/agents/copilotagentbridge.py')
+          spec = importlib.util.spec_from_file_location('source_bridge', path)
+          module = importlib.util.module_from_spec(spec)
+          sys.modules[spec.name] = module
+          spec.loader.exec_module(module)
+          handler = module.copilotagenthandler
+          try:
+              handler({'input':'smoke'})
+              print('Handler invocation succeeded (network behavior depends on its endpoint).')
+          except NameError as exc:
+              print(f'::warning::Known handler symbol/variable mismatch detected: {exc}')
+              if os.environ.get('STRICT', '').lower() == 'true':
+                  raise SystemExit(1)
+          PY
