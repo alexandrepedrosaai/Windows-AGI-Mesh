@@ -1,0 +1,58 @@
+name: Quantum pipeline simulation validation
+
+on:
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Full 40-character upstream commit SHA to validate
+        required: true
+        type: string
+      validator_id:
+        description: Accepted validator ID
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  run-synthetic-pipeline:
+    name: Run synthetic pipeline demo
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Validate inputs
+        shell: bash
+        env:
+          SOURCE_REF: ${{ inputs.source_ref }}
+          VALIDATOR_ID: ${{ inputs.validator_id }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$SOURCE_REF" =~ ^[[:xdigit:]]{40}$ ]]; then
+            echo "source_ref must be a full 40-character commit SHA" >&2
+            exit 2
+          fi
+          if [[ "$VALIDATOR_ID" != "quantum-pipeline-simulation-demo" ]]; then
+            echo "Unsupported validator_id: $VALIDATOR_ID" >&2
+            exit 2
+          fi
+
+      - name: Check out pinned upstream source
+        uses: actions/checkout@v4
+        with:
+          repository: alexandrepedrosaai/Windows-AGI-Mesh
+          ref: ${{ inputs.source_ref }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install numerical dependency
+        run: python -m pip install 'numpy>=1.24,<3'
+
+      # This is a synthetic local simulation/demo, not an Azure Quantum or hardware integration test.
+      - name: Run pipeline demo and its embedded checks
+        run: python WINDOWS-AI-QUANTUM-AGENT/AZURE/sdk/AzureQuantumSDK.py
