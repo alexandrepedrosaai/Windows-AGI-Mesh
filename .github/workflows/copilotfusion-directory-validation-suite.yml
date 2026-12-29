@@ -1,0 +1,104 @@
+name: Copilot Fusion — validação estrutural básica
+
+on:
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Commit do Windows-AGI-Mesh que contém os diretórios .copilotfusion
+        required: true
+        type: string
+      validator_id:
+        description: Identificador do diretório Copilot Fusion a verificar
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  validate-directory:
+    name: Validate selected Copilot Fusion directory
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout pinned upstream source
+        uses: actions/checkout@v4
+        with:
+          repository: alexandrepedrosaai/Windows-AGI-Mesh
+          ref: ${{ inputs.source_ref }}
+          path: upstream
+          persist-credentials: false
+
+      - name: Check selected directory exists and is non-empty
+        shell: bash
+        env:
+          VALIDATOR_ID: ${{ inputs.validator_id }}
+        run: |
+          set -euo pipefail
+
+          case "$VALIDATOR_ID" in
+            copilotfusion-coordination)
+              SOURCE_DIR="upstream/.copilotfusion/src/00_Coordination"
+              ;;
+            copilotfusion-federation)
+              SOURCE_DIR="upstream/.copilotfusion/src/01_Federation"
+              ;;
+            copilotfusion-critique)
+              SOURCE_DIR="upstream/.copilotfusion/src/02_Critique"
+              ;;
+            copilotfusion-fusion-routing)
+              SOURCE_DIR="upstream/.copilotfusion/src/03_FusionRouting"
+              ;;
+            copilotfusion-cascade)
+              SOURCE_DIR="upstream/.copilotfusion/src/04_Cascade"
+              ;;
+            copilotfusion-single-pass)
+              SOURCE_DIR="upstream/.copilotfusion/src/05_SinglePass"
+              ;;
+            copilotfusion-identity)
+              SOURCE_DIR="upstream/.copilotfusion/src/06_Identity"
+              ;;
+            copilotfusion-policy)
+              SOURCE_DIR="upstream/.copilotfusion/src/07_Policy"
+              ;;
+            copilotfusion-topology)
+              SOURCE_DIR="upstream/.copilotfusion/src/08_Topology"
+              ;;
+            copilotfusion-replay)
+              SOURCE_DIR="upstream/.copilotfusion/src/09_Replay"
+              ;;
+            copilotfusion-cache)
+              SOURCE_DIR="upstream/.copilotfusion/src/10_Cache"
+              ;;
+            copilotfusion-persistence)
+              SOURCE_DIR="upstream/.copilotfusion/src/11_Persistence"
+              ;;
+            copilotfusion-telemetry)
+              SOURCE_DIR="upstream/.copilotfusion/src/12_Telemetry"
+              ;;
+            copilotfusion-audit)
+              SOURCE_DIR="upstream/.copilotfusion/src/13_Audit"
+              ;;
+            copilotfusion-safety)
+              SOURCE_DIR="upstream/.copilotfusion/src/14_Safety"
+              ;;
+            *)
+              echo "Unsupported validator_id: $VALIDATOR_ID" >&2
+              exit 2
+              ;;
+          esac
+
+          if [[ ! -d "$SOURCE_DIR" ]]; then
+            echo "Directory not found: $SOURCE_DIR" >&2
+            exit 1
+          fi
+
+          DIRECT_FILE_COUNT="$(find "$SOURCE_DIR" -maxdepth 1 -type f | wc -l | tr -d ' ')"
+
+          if [[ "$DIRECT_FILE_COUNT" -lt 1 ]]; then
+            echo "Directory contains no direct files: $SOURCE_DIR" >&2
+            exit 1
+          fi
+
+          echo "PASS: $SOURCE_DIR exists and contains $DIRECT_FILE_COUNT direct files."
+          echo "This workflow performs a structural check only; it does not test module behavior."
