@@ -1,0 +1,26 @@
+{
+  "id": "asm-arm64",
+  "extension": ".s",
+  "runtimes": [
+    "gas-aarch64"
+  ],
+  "status": "experimental-compile-target",
+  "priority": {
+    "strategicFit": 20,
+    "runtimeDemand": 11,
+    "platformReach": 8,
+    "performanceValue": 15,
+    "securityMaturity": 7,
+    "toolchainStability": 5,
+    "maintainability": 6,
+    "repositoryEvidence": 5,
+    "total": 77,
+    "priority": "P1",
+    "validationTarget": "L5"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "agimesharm64.s",
+    "majorana_phase_shift_aarch64.S"
+  ]
+}

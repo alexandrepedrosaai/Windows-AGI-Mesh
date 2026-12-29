@@ -1,0 +1,9 @@
+{
+  "rules": [
+    "Never infer hardware validation from compilation",
+    "Never publish benchmark values without raw evidence",
+    "Simulators must emit simulated status",
+    "P0/P1 require build, test, security, SBOM and benchmark evidence before L5/L6",
+    "Generated code must be attributable"
+  ]
+}

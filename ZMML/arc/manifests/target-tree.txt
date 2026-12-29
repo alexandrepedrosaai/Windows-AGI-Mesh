@@ -1,0 +1,78 @@
+Zenith-Metamorphic-Workloads/
+├── specifications/
+│   ├── language/
+│   │   ├── zenith/{grammar,semantics,diagnostics,examples}/
+│   │   ├── qmesh/{grammar,semantics,diagnostics,examples}/
+│   │   ├── mzm/{grammar,semantics,proof-system,examples}/
+│   │   └── formal-semantics/{types,effects,resources,refinement}/
+│   ├── schemas/{hir,mir,lir,capabilities,manifests,telemetry}/
+│   ├── capability-model/{cpu,gpu,npu,qpu,os,runtime}/
+│   └── conformance/{profiles,vectors,diagnostics,feature-matrix}/
+├── compiler/
+│   ├── Zenith.Syntax/
+│   ├── Zenith.Parser/
+│   ├── Zenith.Ast/
+│   ├── Zenith.Symbols/
+│   ├── Zenith.Types/
+│   ├── Zenith.Effects/
+│   ├── Zenith.Resources/
+│   ├── Zenith.Semantics/
+│   ├── Zenith.Diagnostics/
+│   ├── Zenith.Hir/
+│   ├── Zenith.Mir/
+│   ├── Zenith.Lir/
+│   ├── Zenith.Passes/
+│   │   ├── Canonicalization/
+│   │   ├── Placement/
+│   │   ├── Fusion/
+│   │   ├── Quantization/
+│   │   ├── MemoryPlanning/
+│   │   ├── QuantumExtraction/
+│   │   └── MetamorphicSelection/
+│   └── Zenith.Compiler.Cli/
+├── languages/
+│   ├── qmesh/{grammar,stdlib,compiler,lsp,formatter}/
+│   ├── mzm/{grammar,rules,verifier,optimizer}/
+│   ├── qsharp/{runtime,libraries,resource-estimation,interop}/
+│   └── openqasm/{parser,ast,importer,exporter,qmesh-lowering,conformance}/
+├── runtime/
+│   ├── Zenith.Runtime.Abstractions/
+│   ├── Zenith.Runtime.Host/
+│   ├── Zenith.Runtime.Scheduler/
+│   ├── Zenith.Runtime.Memory/
+│   ├── Zenith.Runtime.Fabric/
+│   ├── Zenith.Runtime.Security/
+│   ├── Zenith.Runtime.Diagnostics/
+│   ├── Zenith.Runtime.Checkpointing/
+│   ├── Zenith.Runtime.Provenance/
+│   ├── Zenith.Runtime.Agent/
+│   └── protocols/{windows-wsl,device,quantum}/
+├── accelerators/
+│   ├── amd-halo/{capabilities,cpu,rdna,xdna,rocm,memory,thermal,benchmarks}/
+│   ├── directml/
+│   ├── onnxruntime/
+│   ├── cpu/
+│   └── quantum/
+├── native/
+│   ├── zenith-core/
+│   ├── memory-planner/
+│   ├── tensor-kernels/
+│   ├── graph-executor/
+│   ├── device-discovery/
+│   ├── ipc/
+│   ├── hlsl/
+│   └── asm/
+├── windows/
+│   ├── services/
+│   ├── powershell/{Zenith.Mesh,Zenith.Workloads,Zenith.Devices,Zenith.Wsl,Zenith.Diagnostics}/
+│   ├── winui3/{Zenith.Desktop,Views,ViewModels,Controls,Graph,Telemetry}/
+│   ├── packaging/
+│   └── app-services/
+├── wsl/{bootstrap,workers,rocm,inference,containers,ipc,systemd}/
+├── workloads/{local-reasoning,coding-agent,multimodal,rag,image-generation,transfer-learning,quantum-assisted,autonomous-agents,benchmarks}/
+├── sdk/{dotnet,native,powershell,qsharp,openqasm,workload-authoring}/
+├── tests/{unit,parser,semantics,metamorphic,differential,conformance,integration,hardware,quantum,windows,wsl}/
+├── tools/{zenithc,qmeshc,mzmc,zenith-lsp,visualizer,package-manager,benchmark-runner}/
+└── .github/
+    ├── actions/{setup-zenith,build-dotnet,build-native,build-quantum,test-wsl,attest}/
+    └── workflows/{compiler-ci,runtime-ci,windows-ci,wsl-ci,qsharp-ci,openqasm-ci,halo-hardware-ci,conformance,security,release}.yml

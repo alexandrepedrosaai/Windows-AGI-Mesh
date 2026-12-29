@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "0.1",
+  "name": "Zenith-Metamorphic-Workloads",
+  "targetRepository": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh",
+  "analyzedCommit": "bf6a90e9260694011122613963263ce74bddef25",
+  "incubationPath": "Zenith-Metamorphic-Workloads",
+  "profiles": ["core", "metamorphic", "local-halo", "wsl-hybrid", "quantum-circuit", "qir", "operational"],
+  "nonClaims": [
+    "This package is not a 500000-line implementation.",
+    "This package does not assert universal AMD hardware capabilities.",
+    "The quantum route selector is an integration example, not evidence of inference acceleration.",
+    "QIR conformance requires an LLVM/QIR implementation and validator not included here."
+  ]
+}

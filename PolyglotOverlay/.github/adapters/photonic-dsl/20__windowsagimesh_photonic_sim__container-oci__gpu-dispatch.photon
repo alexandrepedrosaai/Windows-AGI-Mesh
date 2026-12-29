@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:container-oci:gpu-dispatch:20
+# capability: gpu-dispatch
+# runtime: windowsagimesh-photonic-sim
+# platform: container-oci
+# status: simulated
+mesh adapter_20_gpu_dispatch {
+  capability = "gpu-dispatch";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "container-oci";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "$id": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/polyglot-matrix/schemas/telemetry.schema.json",
+  "required": [
+    "adapterId",
+    "timestamp",
+    "status"
+  ],
+  "properties": {
+    "adapterId": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "type": "string"
+    },
+    "metrics": {
+      "type": "object"
+    }
+  }
+}

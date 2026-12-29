@@ -1,0 +1,28 @@
+{
+  "id": "c",
+  "extension": ".c",
+  "runtimes": [
+    "msvc-c",
+    "clang-c",
+    "gcc-c"
+  ],
+  "status": "buildable-reference",
+  "priority": {
+    "strategicFit": 20,
+    "runtimeDemand": 15,
+    "platformReach": 15,
+    "performanceValue": 15,
+    "securityMaturity": 7,
+    "toolchainStability": 10,
+    "maintainability": 6,
+    "repositoryEvidence": 5,
+    "total": 93,
+    "priority": "P0",
+    "validationTarget": "L6"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "AG-UI/src/c",
+    "WSL/src/c"
+  ]
+}

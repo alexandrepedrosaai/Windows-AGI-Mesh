@@ -1,0 +1,186 @@
+{
+  "family": "csharp",
+  "cases": [
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "health-probe",
+      "adapterIndex": 0
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "schema-validate",
+      "adapterIndex": 1
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "task-dispatch",
+      "adapterIndex": 2
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "workflow-route",
+      "adapterIndex": 3
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "telemetry-emit",
+      "adapterIndex": 4
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "benchmark-score",
+      "adapterIndex": 5
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "model-route",
+      "adapterIndex": 6
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "vector-reduce",
+      "adapterIndex": 7
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "matrix-tile",
+      "adapterIndex": 8
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "memory-checkpoint",
+      "adapterIndex": 9
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "artifact-hash",
+      "adapterIndex": 10
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "provenance-record",
+      "adapterIndex": 11
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "runtime-start",
+      "adapterIndex": 12
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "runtime-stop",
+      "adapterIndex": 13
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "capability-list",
+      "adapterIndex": 14
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "workload-validate",
+      "adapterIndex": 15
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "agent-plan",
+      "adapterIndex": 16
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "agent-review",
+      "adapterIndex": 17
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "quantum-simulate",
+      "adapterIndex": 18
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "photonic-simulate",
+      "adapterIndex": 19
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "gpu-dispatch",
+      "adapterIndex": 20
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "container-probe",
+      "adapterIndex": 21
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "wsl-probe",
+      "adapterIndex": 22
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "azure-target",
+      "adapterIndex": 23
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "edge-inference",
+      "adapterIndex": 24
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "security-policy",
+      "adapterIndex": 25
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "sbom-record",
+      "adapterIndex": 26
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "conformance-report",
+      "adapterIndex": 27
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "failure-fallback",
+      "adapterIndex": 28
+    },
+    {
+      "input": 1,
+      "expected": 2,
+      "capability": "deterministic-selftest",
+      "adapterIndex": 29
+    }
+  ],
+  "measurementStatus": "not-run"
+}

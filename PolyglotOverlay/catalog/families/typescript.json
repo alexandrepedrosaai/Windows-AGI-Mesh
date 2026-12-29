@@ -1,0 +1,27 @@
+{
+  "id": "typescript",
+  "extension": ".ts",
+  "runtimes": [
+    "node",
+    "browser"
+  ],
+  "status": "buildable-reference",
+  "priority": {
+    "strategicFit": 20,
+    "runtimeDemand": 15,
+    "platformReach": 15,
+    "performanceValue": 8,
+    "securityMaturity": 7,
+    "toolchainStability": 10,
+    "maintainability": 10,
+    "repositoryEvidence": 5,
+    "total": 90,
+    "priority": "P0",
+    "validationTarget": "L6"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "tsconfig.json",
+    "vitest.config.ts"
+  ]
+}

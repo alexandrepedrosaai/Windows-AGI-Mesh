@@ -1,0 +1,2 @@
+namespace OpenClaw.Llm.Extended;
+public sealed class ClusterModelArray<T>{private readonly T[][] _shards;public ClusterModelArray(IEnumerable<T[]> shards){_shards=shards.Select(x=>x.ToArray()).ToArray();if(_shards.Length==0)throw new ArgumentException("Sem shards.");}public int Length=>_shards.Sum(x=>x.Length);public T[] Materialize(){var result=new T[Length];int p=0;foreach(var s in _shards){s.CopyTo(result,p);p+=s.Length;}return result;}}

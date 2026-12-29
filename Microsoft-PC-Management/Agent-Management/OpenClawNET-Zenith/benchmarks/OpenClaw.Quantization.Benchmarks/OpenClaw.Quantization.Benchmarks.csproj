@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><OutputType>Exe</OutputType><ItemGroup><PackageReference Include="BenchmarkDotNet" Version="0.15.2"/><ProjectReference Include="../../src/OpenClaw.Llm/OpenClaw.Llm.csproj"/></ItemGroup></Project>

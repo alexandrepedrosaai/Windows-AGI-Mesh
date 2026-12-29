@@ -1,0 +1,103 @@
+name: Mixed Reality Link utility validation
+
+on:
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Full 40-character upstream commit SHA to validate
+        required: true
+        type: string
+      validator_id:
+        description: Exactly one accepted utility identifier
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  validate-utility:
+    name: Validate selected utility
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Validate requested source and utility
+        shell: bash
+        env:
+          SOURCE_REF: ${{ inputs.source_ref }}
+          VALIDATOR_ID: ${{ inputs.validator_id }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$SOURCE_REF" =~ ^[[:xdigit:]]{40}$ ]]; then
+            echo "source_ref must be a full 40-character commit SHA" >&2
+            exit 2
+          fi
+          case "$VALIDATOR_ID" in
+            local-job-simulation-guard)
+              ;;
+            *)
+              echo "Unsupported validator_id: $VALIDATOR_ID" >&2
+              echo "Accepted ID: local-job-simulation-guard" >&2
+              exit 2
+              ;;
+          esac
+
+      - name: Check out pinned upstream source
+        uses: actions/checkout@v4
+        with:
+          repository: alexandrepedrosaai/Windows-AGI-Mesh
+          ref: ${{ inputs.source_ref }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      # Static syntax/bytecode compilation only; this does not execute the module.
+      - name: Compile selected Python source
+        if: inputs.validator_id == 'local-job-simulation-guard'
+        shell: bash
+        run: python -m py_compile Mixed-Reality-Link/src/python/runtime.py
+
+      # Runtime smoke checks against the actual pinned source, not a repository-authored test suite.
+      # Importing this unusually large, padded module executes its generated assignments.
+      # These checks cover only the local simulator/remote guard and frozen Job behavior;
+      # they do not exercise inference, providers, or any real remote execution.
+      - name: Run local simulator smoke checks
+        if: inputs.validator_id == 'local-job-simulation-guard'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import importlib.util
+          import sys
+
+          path = "Mixed-Reality-Link/src/python/runtime.py"
+          spec = importlib.util.spec_from_file_location("runtime_candidate", path)
+          if spec is None or spec.loader is None:
+              raise AssertionError(f"Could not load module from {path}")
+          module = importlib.util.module_from_spec(spec)
+          sys.modules[spec.name] = module
+          spec.loader.exec_module(module)
+
+          assert module.submit(module.Job("example")) == "local-simulation:example"
+
+          try:
+              module.submit(module.Job("example", remote=True))
+          except RuntimeError as error:
+              assert str(error) == "Remote execution requires explicit configuration and approval"
+          else:
+              raise AssertionError("remote job was not rejected")
+
+          job = module.Job("x")
+          try:
+              job.payload = "y"
+          except (AttributeError, TypeError):
+              pass
+          else:
+              raise AssertionError("Job is mutable")
+
+          print("local simulator runtime smoke checks passed")
+          PY

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "$id": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/polyglot-matrix/schemas/evidence.schema.json",
+  "required": [
+    "adapterId",
+    "level",
+    "artifacts"
+  ],
+  "properties": {
+    "adapterId": {
+      "type": "string"
+    },
+    "level": {
+      "enum": [
+        "L0",
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5",
+        "L6"
+      ]
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

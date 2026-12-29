@@ -1,0 +1,33 @@
+{
+  "levels": {
+    "L0": [
+      "cataloged"
+    ],
+    "L1": [
+      "parse-or-lint"
+    ],
+    "L2": [
+      "reproducible-build"
+    ],
+    "L3": [
+      "unit-tests",
+      "coverage-evidence"
+    ],
+    "L4": [
+      "common-contract",
+      "cross-runtime-test"
+    ],
+    "L5": [
+      "benchmark",
+      "security-scan",
+      "sbom",
+      "provenance"
+    ],
+    "L6": [
+      "signed-release",
+      "operational-owner",
+      "slo",
+      "incident-runbook"
+    ]
+  }
+}

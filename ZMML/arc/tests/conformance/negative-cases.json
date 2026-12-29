@@ -1,0 +1,7 @@
+[
+  {"id":"ZEN-N001","language":"zenith","case":"unknown-unit","expect":"diagnostic","code":"ZEN-T201"},
+  {"id":"ZEN-N002","language":"mzm","case":"privacy-weakened-without-obligation","expect":"diagnostic","code":"ZEN-M301"},
+  {"id":"ZEN-N003","language":"qmesh","case":"quantum-region-without-fallback","expect":"diagnostic","code":"ZEN-Q401"},
+  {"id":"ZEN-N004","language":"lir","case":"effect-not-authorized","expect":"rejection","code":"ZEN-E501"},
+  {"id":"ZEN-N005","language":"runtime","case":"stale-capability-snapshot","expect":"rejection","code":"ZEN-R102"}
+]

@@ -1,0 +1,26 @@
+{
+  "id": "sql",
+  "extension": ".sql",
+  "runtimes": [
+    "sqlite",
+    "tsql-contract"
+  ],
+  "status": "buildable-reference",
+  "priority": {
+    "strategicFit": 16,
+    "runtimeDemand": 6,
+    "platformReach": 8,
+    "performanceValue": 8,
+    "securityMaturity": 7,
+    "toolchainStability": 10,
+    "maintainability": 6,
+    "repositoryEvidence": 1,
+    "total": 62,
+    "priority": "P2",
+    "validationTarget": "L4"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "benchmark and API data contracts"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "sycl",
+  "extension": ".cpp",
+  "runtimes": [
+    "oneapi-dpcpp"
+  ],
+  "status": "experimental-compile-target",
+  "priority": {
+    "strategicFit": 16,
+    "runtimeDemand": 6,
+    "platformReach": 8,
+    "performanceValue": 15,
+    "securityMaturity": 7,
+    "toolchainStability": 5,
+    "maintainability": 6,
+    "repositoryEvidence": 1,
+    "total": 64,
+    "priority": "P2",
+    "validationTarget": "L4"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "WSL Intel oneAPI stack"
+  ]
+}

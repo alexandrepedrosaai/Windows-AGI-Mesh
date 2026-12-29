@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:azure:runtime-stop:13
+# capability: runtime-stop
+# runtime: windowsagimesh-photonic-sim
+# platform: azure
+# status: simulated
+mesh adapter_13_runtime_stop {
+  capability = "runtime-stop";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "azure";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

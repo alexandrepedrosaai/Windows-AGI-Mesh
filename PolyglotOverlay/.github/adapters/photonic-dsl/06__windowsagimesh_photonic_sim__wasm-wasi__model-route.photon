@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:wasm-wasi:model-route:06
+# capability: model-route
+# runtime: windowsagimesh-photonic-sim
+# platform: wasm-wasi
+# status: simulated
+mesh adapter_6_model_route {
+  capability = "model-route";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "wasm-wasi";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

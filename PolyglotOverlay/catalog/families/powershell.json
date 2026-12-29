@@ -1,0 +1,27 @@
+{
+  "id": "powershell",
+  "extension": ".ps1",
+  "runtimes": [
+    "pwsh-7",
+    "windows-powershell"
+  ],
+  "status": "buildable-reference",
+  "priority": {
+    "strategicFit": 20,
+    "runtimeDemand": 11,
+    "platformReach": 15,
+    "performanceValue": 8,
+    "securityMaturity": 10,
+    "toolchainStability": 5,
+    "maintainability": 10,
+    "repositoryEvidence": 5,
+    "total": 84,
+    "priority": "P1",
+    "validationTarget": "L5"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "WSL/scripts/*.ps1",
+    "repository automation"
+  ]
+}

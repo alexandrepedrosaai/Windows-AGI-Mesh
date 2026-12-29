@@ -1,0 +1,40 @@
+(* Zenith Workload Language v0.1 — exploratory grammar. *)
+program        = "zenith", "workload", identifier, "version", string, "{", { declaration }, "}" ;
+declaration    = intent | model | capability | variant | metamorphose | quantum | expose ;
+intent         = "intent", "{", { assignment | constraint }, "}" ;
+model          = "model", identifier, "{", { assignment }, "}" ;
+capability     = "capability", identifier, "{", { constraint }, "}" ;
+variant        = "variant", identifier, "for", target, "{", { statement }, "}" ;
+metamorphose   = "metamorphose", "{", { branch }, otherwise, "}" ;
+branch         = "when", expression, "{", { statement }, "}" ;
+otherwise      = "otherwise", "{", { statement }, "}" ;
+quantum        = "quantum", identifier, "{", quantum_item, { quantum_item }, "}" ;
+quantum_item   = "backend", identifier, ";"
+               | "qmesh", artifact_ref, ";"
+               | "qsharp", artifact_ref, ";"
+               | "qasm", artifact_ref, ";" ;
+expose         = "expose", "winui", "{", { assignment }, "}" ;
+statement      = assignment | placement | lowering | split | invoke | emit ;
+placement      = "place", path, "->", target, ";" ;
+lowering       = "lower", path, "->", path, ";" ;
+split          = "split", path, "->", target, ";" ;
+invoke         = "invoke", target, string, ";" ;
+emit           = "emit", string, expression, ";" ;
+assignment     = path, "=", value, ";" ;
+constraint     = path, comparator, value, ";" ;
+expression     = predicate, { ("and" | "or"), predicate } ;
+predicate      = ["not"], path, comparator, value ;
+comparator     = "==" | "!=" | "<" | "<=" | ">" | ">=" | "in" ;
+target         = path ;
+artifact_ref   = "artifact", string, ["digest", string] ;
+path           = identifier, { ".", identifier } ;
+value          = string | number | duration | bytes | boolean | list | path ;
+list           = "[", [ value, { ",", value } ], "]" ;
+identifier     = letter, { letter | digit | "_" | "-" } ;
+string         = '"', { ? Unicode scalar except quote/newline ? }, '"' ;
+number         = digit, { digit }, [ ".", digit, { digit } ] ;
+duration       = number, ("ns" | "us" | "ms" | "s" | "min") ;
+bytes          = number, ("KiB" | "MiB" | "GiB" | "TiB") ;
+boolean        = "true" | "false" ;
+letter         = "A"…"Z" | "a"…"z" | "_" ;
+digit          = "0"…"9" ;

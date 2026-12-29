@@ -1,0 +1,2 @@
+using OpenClaw.Llm.Abstractions; using OpenClaw.Llm.Model; namespace OpenClaw.Llm.Runtime;
+public sealed class RyzenHaloBackend(ModelConfig config,ModelWeights weights):ILlmBackend { public string Name=>"amd-ryzen-halo-cpu"; public bool IsAvailable=>HardwareProfile.Detect().Avx2; public ValueTask<InferenceResult> InferAsync(InferenceRequest r,CancellationToken ct)=>new(new CpuTransformerBackend(config,weights,Name).InferAsync(r,ct).AsTask()); }

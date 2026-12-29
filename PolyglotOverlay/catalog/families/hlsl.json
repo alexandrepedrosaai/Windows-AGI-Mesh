@@ -1,0 +1,26 @@
+{
+  "id": "hlsl",
+  "extension": ".hlsl",
+  "runtimes": [
+    "dxc-dxil",
+    "directml-graph"
+  ],
+  "status": "experimental-compile-target",
+  "priority": {
+    "strategicFit": 20,
+    "runtimeDemand": 11,
+    "platformReach": 8,
+    "performanceValue": 15,
+    "securityMaturity": 7,
+    "toolchainStability": 5,
+    "maintainability": 6,
+    "repositoryEvidence": 5,
+    "total": 77,
+    "priority": "P1",
+    "validationTarget": "L5"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "agi_mesh.hlsl"
+  ]
+}

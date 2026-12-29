@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://windows-agi-mesh.example/schemas/zenith/mir/0.1",
+  "title": "Zenith Metamorphic MIR 0.1",
+  "type": "object",
+  "required": ["irVersion", "hirDigest", "variantSets"],
+  "properties": {
+    "irVersion": { "const": "0.1" },
+    "hirDigest": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+    "variantSets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "variants"],
+        "properties": {
+          "id": { "type": "string" },
+          "variants": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "guard", "regions", "effects", "cost", "obligations"],
+              "properties": {
+                "id": { "type": "string" },
+                "guard": { "type": "object" },
+                "regions": { "type": "array", "items": { "type": "object" } },
+                "effects": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+                "cost": { "type": "object" },
+                "obligations": { "type": "array", "items": { "type": "object" } },
+                "fallback": { "type": ["string", "null"] },
+                "cooldownMs": { "type": "integer", "minimum": 0 }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

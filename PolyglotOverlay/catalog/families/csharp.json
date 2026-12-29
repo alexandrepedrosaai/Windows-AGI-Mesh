@@ -1,0 +1,27 @@
+{
+  "id": "csharp",
+  "extension": ".cs",
+  "runtimes": [
+    "dotnet-managed",
+    "dotnet-native-aot"
+  ],
+  "status": "buildable-reference",
+  "priority": {
+    "strategicFit": 20,
+    "runtimeDemand": 15,
+    "platformReach": 15,
+    "performanceValue": 8,
+    "securityMaturity": 10,
+    "toolchainStability": 10,
+    "maintainability": 10,
+    "repositoryEvidence": 5,
+    "total": 93,
+    "priority": "P0",
+    "validationTarget": "L6"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "AG-UI/src/csharp",
+    "Windows-AGI-Mesh/Windows-AGI-Mesh.sln"
+  ]
+}

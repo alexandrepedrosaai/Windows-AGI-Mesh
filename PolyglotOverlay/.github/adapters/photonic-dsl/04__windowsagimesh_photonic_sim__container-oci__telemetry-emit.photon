@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:container-oci:telemetry-emit:04
+# capability: telemetry-emit
+# runtime: windowsagimesh-photonic-sim
+# platform: container-oci
+# status: simulated
+mesh adapter_4_telemetry_emit {
+  capability = "telemetry-emit";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "container-oci";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

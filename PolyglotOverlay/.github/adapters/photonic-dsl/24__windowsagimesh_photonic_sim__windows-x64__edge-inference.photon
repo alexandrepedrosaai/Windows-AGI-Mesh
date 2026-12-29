@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:windows-x64:edge-inference:24
+# capability: edge-inference
+# runtime: windowsagimesh-photonic-sim
+# platform: windows-x64
+# status: simulated
+mesh adapter_24_edge_inference {
+  capability = "edge-inference";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "windows-x64";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

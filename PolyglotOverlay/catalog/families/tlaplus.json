@@ -1,0 +1,25 @@
+{
+  "id": "tlaplus",
+  "extension": ".tla",
+  "runtimes": [
+    "tla2tools"
+  ],
+  "status": "declarative",
+  "priority": {
+    "strategicFit": 10,
+    "runtimeDemand": 6,
+    "platformReach": 8,
+    "performanceValue": 8,
+    "securityMaturity": 10,
+    "toolchainStability": 5,
+    "maintainability": 6,
+    "repositoryEvidence": 1,
+    "total": 54,
+    "priority": "P2",
+    "validationTarget": "L4"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "formal workflow specification target"
+  ]
+}

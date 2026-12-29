@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:linux-arm64-wsl:provenance-record:11
+# capability: provenance-record
+# runtime: windowsagimesh-photonic-sim
+# platform: linux-arm64-wsl
+# status: simulated
+mesh adapter_11_provenance_record {
+  capability = "provenance-record";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "linux-arm64-wsl";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

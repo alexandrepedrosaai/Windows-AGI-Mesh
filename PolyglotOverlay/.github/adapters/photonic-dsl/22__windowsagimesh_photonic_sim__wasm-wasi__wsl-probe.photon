@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:wasm-wasi:wsl-probe:22
+# capability: wsl-probe
+# runtime: windowsagimesh-photonic-sim
+# platform: wasm-wasi
+# status: simulated
+mesh adapter_22_wsl_probe {
+  capability = "wsl-probe";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "wasm-wasi";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

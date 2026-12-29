@@ -1,0 +1,14 @@
+# Generated Windows-AGI-Mesh polyglot adapter
+# adapter: photonic-dsl:windowsagimesh-photonic-sim:linux-x64-wsl:quantum-simulate:18
+# capability: quantum-simulate
+# runtime: windowsagimesh-photonic-sim
+# platform: linux-x64-wsl
+# status: simulated
+mesh adapter_18_quantum_simulate {
+  capability = "quantum-simulate";
+  runtime = "windowsagimesh-photonic-sim";
+  platform = "linux-x64-wsl";
+  status = "simulated";
+  stages = [encode, route, reduce, validate];
+  security = [bounded-input, deterministic-fallback, telemetry];
+}

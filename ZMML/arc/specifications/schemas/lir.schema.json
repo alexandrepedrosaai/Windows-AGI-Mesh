@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://windows-agi-mesh.example/schemas/zenith/lir/0.1",
+  "title": "Zenith Execution LIR 0.1",
+  "type": "object",
+  "required": ["irVersion", "mirDigest", "capabilitySnapshotDigest", "operations"],
+  "properties": {
+    "irVersion": { "const": "0.1" },
+    "mirDigest": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+    "capabilitySnapshotDigest": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+    "operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "opcode", "target", "inputs", "outputs", "effects"],
+        "properties": {
+          "id": { "type": "string" },
+          "opcode": { "type": "string" },
+          "target": { "type": "string" },
+          "inputs": { "type": "array", "items": { "type": "string" } },
+          "outputs": { "type": "array", "items": { "type": "string" } },
+          "effects": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+          "attributes": { "type": "object" },
+          "source": { "type": "object" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

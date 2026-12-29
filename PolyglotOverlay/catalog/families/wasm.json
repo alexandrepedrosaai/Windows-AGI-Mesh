@@ -1,0 +1,27 @@
+{
+  "id": "wasm",
+  "extension": ".wat",
+  "runtimes": [
+    "wasi",
+    "browser-wasm"
+  ],
+  "status": "experimental-compile-target",
+  "priority": {
+    "strategicFit": 20,
+    "runtimeDemand": 11,
+    "platformReach": 15,
+    "performanceValue": 8,
+    "securityMaturity": 7,
+    "toolchainStability": 5,
+    "maintainability": 6,
+    "repositoryEvidence": 5,
+    "total": 77,
+    "priority": "P1",
+    "validationTarget": "L5"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "agi_mesh.wat",
+    "WSL/src/wasm"
+  ]
+}

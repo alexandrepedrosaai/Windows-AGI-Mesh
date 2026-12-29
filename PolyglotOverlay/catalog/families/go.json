@@ -1,0 +1,26 @@
+{
+  "id": "go",
+  "extension": ".go",
+  "runtimes": [
+    "go-stable"
+  ],
+  "status": "buildable-reference",
+  "priority": {
+    "strategicFit": 20,
+    "runtimeDemand": 15,
+    "platformReach": 15,
+    "performanceValue": 8,
+    "securityMaturity": 10,
+    "toolchainStability": 10,
+    "maintainability": 10,
+    "repositoryEvidence": 5,
+    "total": 93,
+    "priority": "P0",
+    "validationTarget": "L6"
+  },
+  "adapterCount": 30,
+  "evidence": [
+    "Go.Windows.go",
+    "SLSA Go releaser workflow"
+  ]
+}
