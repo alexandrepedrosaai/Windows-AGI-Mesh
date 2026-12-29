@@ -1,0 +1,34 @@
+name: AG-UI agent profile catalog validation
+on:
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Full 40-character commit SHA of Windows-AGI-Mesh to validate
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  validate-profile-catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch pinned source revision
+        env:
+          SOURCE_REF: ${{ inputs.source_ref }}
+        run: |
+          [[ "$SOURCE_REF" =~ ^[0-9a-f]{40}$ ]] || { echo 'source_ref must be a full lowercase commit SHA'; exit 1; }
+          git init source
+          git -C source remote add origin https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git
+          git -C source fetch --depth=1 origin "$SOURCE_REF"
+          git -C source checkout --detach FETCH_HEAD
+      - name: Validate planner, coder and reviewer profiles
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          root = Path('source/AG-UI/agents')
+          for role in ('planner', 'coder', 'reviewer'):
+              path = root / role / 'skill.md'
+              if not path.is_file() or len(path.read_text(encoding='utf-8').strip()) < 40:
+                  raise SystemExit(f'missing or empty profile: {role}')
+          print('Validated the three Markdown role profiles; no agent runtime is implied.')
+          PY

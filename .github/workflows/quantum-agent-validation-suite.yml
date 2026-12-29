@@ -1,0 +1,99 @@
+name: Quantum agent syntax validation suite
+
+on:
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Full 40-character upstream commit SHA to validate
+        required: true
+        type: string
+      validator_id:
+        description: One accepted utility validator ID
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  validate-selected-utility:
+    name: Validate selected quantum utility
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Validate inputs
+        shell: bash
+        env:
+          SOURCE_REF: ${{ inputs.source_ref }}
+          VALIDATOR_ID: ${{ inputs.validator_id }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$SOURCE_REF" =~ ^[[:xdigit:]]{40}$ ]]; then
+            echo "source_ref must be a full 40-character commit SHA" >&2
+            exit 2
+          fi
+          case "$VALIDATOR_ID" in
+            quantum-pipeline-simulation-demo|quantum-photonic-core-syntax|quantum-qpu-calibration-syntax|quantum-algorithms-core-syntax|quantum-optimization-syntax|quantum-error-correction-syntax|quantum-cryptography-syntax|quantum-bonsai-agent-mesh-syntax|quantum-agent-orchestrator-syntax|quantum-sensors-syntax|quantum-hybrid-workflows-syntax|quantum-error-mitigation-syntax|quantum-hyperparameter-optimization-syntax|quantum-meta-learning-syntax|quantum-nas-syntax|quantum-neural-convolution-syntax)
+              ;;
+            *)
+              echo "Unsupported validator_id: $VALIDATOR_ID" >&2
+              exit 2
+              ;;
+          esac
+
+      - name: Check out pinned upstream source
+        uses: actions/checkout@v4
+        with:
+          repository: alexandrepedrosaai/Windows-AGI-Mesh
+          ref: ${{ inputs.source_ref }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run selected syntax/demo validation
+        shell: bash
+        env:
+          VALIDATOR_ID: ${{ inputs.validator_id }}
+          RUNNER_TEMP: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          if [[ "$VALIDATOR_ID" == "quantum-pipeline-simulation-demo" ]]; then
+            python -m pip install 'numpy>=1.24,<3'
+            python WINDOWS-AI-QUANTUM-AGENT/AZURE/sdk/AzureQuantumSDK.py
+            exit 0
+          fi
+
+          case "$VALIDATOR_ID" in
+            quantum-photonic-core-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/HARDWERE/PHOTONIC/Photonic.Core.qs' ;;
+            quantum-qpu-calibration-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/HARDWERE/CALIBRATION/QPUCalibration.qs' ;;
+            quantum-algorithms-core-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/ALGORITHMS/core/QuantumAlgorithmsCore.qs' ;;
+            quantum-optimization-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/ALGORITHMS/optimization/QuantumOptimization.qs' ;;
+            quantum-error-correction-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/ALGORITHMS/error_correction/ErrorCorrection.qs' ;;
+            quantum-cryptography-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/ALGORITHMS/cryptography/QuantumCrypto.qs' ;;
+            quantum-bonsai-agent-mesh-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/AGENTS/bonsai/BonsaiAgentMesh.qs' ;;
+            quantum-agent-orchestrator-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/AGENTS/orchestrator/AgentOrchestrator.qs' ;;
+            quantum-sensors-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/AGENTS/sensors/QuantumSensors.qs' ;;
+            quantum-hybrid-workflows-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/AZURE/hybrid/HybridWorkflows.qs' ;;
+            quantum-error-mitigation-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/AZURE/mitigation/ErrorMitigation.qs' ;;
+            quantum-hyperparameter-optimization-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/AutoML/hpo/HyperparameterOpt.qs' ;;
+            quantum-meta-learning-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/AutoML/meta/MetaLearning.qs' ;;
+            quantum-nas-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/AutoML/nas/QuantumNAS.qs' ;;
+            quantum-neural-convolution-syntax) SOURCE_FILE='WINDOWS-AI-QUANTUM-AGENT/NEURAL/convolution/NeuralConvolution.qs' ;;
+            *) echo "Unsupported validator_id: $VALIDATOR_ID" >&2; exit 2 ;;
+          esac
+
+          python -m pip install --upgrade qdk
+          project="$RUNNER_TEMP/qsharp-syntax-$VALIDATOR_ID"
+          mkdir -p "$project/src"
+          cp "$SOURCE_FILE" "$project/src/Source.qs"
+          printf '{}\n' > "$project/qsharp.json"
+          PROJECT_ROOT="$project" python - <<'PY'
+          import os
+          from qdk import qsharp
+          qsharp.init(project_root=os.environ['PROJECT_ROOT'])
+          print('QDK loaded the selected Q# project; this is syntax/build validation only, not quantum execution.')
+          PY

@@ -1,0 +1,48 @@
+name: Windows AI Quantum prototype audit
+on:
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Full 40-character commit SHA of Windows-AGI-Mesh to audit
+        required: true
+        type: string
+      strict:
+        description: Fail if the current known unresolved identifiers sec/op are found
+        required: false
+        default: false
+        type: boolean
+permissions:
+  contents: read
+jobs:
+  audit-qsharp-prototypes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch pinned source revision
+        env:
+          SOURCE_REF: ${{ inputs.source_ref }}
+        run: |
+          [[ "$SOURCE_REF" =~ ^[0-9a-f]{40}$ ]] || { echo 'source_ref must be a full lowercase commit SHA'; exit 1; }
+          git init source
+          git -C source remote add origin https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git
+          git -C source fetch --depth=1 origin "$SOURCE_REF"
+          git -C source checkout --detach FETCH_HEAD
+      - name: Audit selected prototype sources
+        env:
+          STRICT: ${{ inputs.strict }}
+        run: |
+          python3 - <<'PY'
+          import os, re
+          from pathlib import Path
+          root = Path('source/WINDOWS-AI-QUANTUM-AGENT/AGENTS')
+          paths = [root/'bonsai/BonsaiAgentMesh.qs', root/'orchestrator/AgentOrchestrator.qs', root/'sensors/QuantumSensors.qs']
+          missing = [str(p) for p in paths if not p.is_file()]
+          if missing:
+              raise SystemExit('missing prototype files: ' + ', '.join(missing))
+          text = paths[1].read_text(encoding='utf-8')
+          findings = [name for name in ('sec', 'op') if f'IntAsDouble({name})' in text and not re.search(rf'\b(?:let|mutable)\s+{name}\s*=', text)]
+          for name in findings:
+              print(f'::warning::Orchestrator uses {name} without a visible declaration; Q# compilation is not certified.')
+          print(f'Found all 3 prototype files; unresolved-name findings: {findings or "none"}.')
+          if findings and os.environ.get('STRICT', '').lower() == 'true':
+              raise SystemExit(1)
+          PY

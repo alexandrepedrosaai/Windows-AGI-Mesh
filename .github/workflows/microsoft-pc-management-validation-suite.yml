@@ -1,0 +1,215 @@
+name: Microsoft PC Management Validation Suite
+
+on:
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Full 40-character commit SHA of Windows-AGI-Mesh to validate
+        required: true
+        type: string
+      validator_id:
+        description: One validator ID, or all to run the complete suite
+        required: false
+        default: all
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  validate-inputs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate immutable source revision and validator ID
+        shell: bash
+        env:
+          SOURCE_REF: ${{ inputs.source_ref }}
+          VALIDATOR_ID: ${{ inputs.validator_id }}
+        run: |
+          set -euo pipefail
+          [[ "$SOURCE_REF" =~ ^[0-9a-f]{40}$ ]] || {
+            echo "::error::source_ref must be a full lowercase 40-character commit SHA"
+            exit 1
+          }
+          case "$VALIDATOR_ID" in
+            all|cpu-inference-determinism|jsonl-metric-record|kv-options-invalid-limits|generation-metrics-calculation|generation-metrics-zero-duration|onnx-streaming-metrics|onnx-cancellation|token-pipeline-eos|token-pipeline-cancellation|shard-corruption-repair|shard-cancellation|ryzen-halo-isa-strict|topk-sampler-throughput|ps-build-wrapper-syntax|ps-inference-wrapper-syntax|ps-quantization-wrapper-syntax|ps-deploy-script-syntax|ps-ryzen-benchmark-wrapper-syntax|ps-token-benchmark-wrapper-syntax|ps-ryzen-performance-script-syntax)
+              ;;
+            *)
+              echo "::error::Unknown validator_id: $VALIDATOR_ID"
+              exit 1
+              ;;
+          esac
+
+  validators:
+    needs: validate-inputs
+    if: ${{ inputs.validator_id == 'all' || inputs.validator_id == matrix.validator_id }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        validator_id:
+          - cpu-inference-determinism
+          - jsonl-metric-record
+          - kv-options-invalid-limits
+          - generation-metrics-calculation
+          - generation-metrics-zero-duration
+          - onnx-streaming-metrics
+          - onnx-cancellation
+          - token-pipeline-eos
+          - token-pipeline-cancellation
+          - shard-corruption-repair
+          - shard-cancellation
+          - ryzen-halo-isa-strict
+          - topk-sampler-throughput
+          - ps-build-wrapper-syntax
+          - ps-inference-wrapper-syntax
+          - ps-quantization-wrapper-syntax
+          - ps-deploy-script-syntax
+          - ps-ryzen-benchmark-wrapper-syntax
+          - ps-token-benchmark-wrapper-syntax
+          - ps-ryzen-performance-script-syntax
+    env:
+      VALIDATOR_ID: ${{ matrix.validator_id }}
+    steps:
+      - name: Fetch the pinned Windows-AGI-Mesh revision
+        uses: actions/checkout@v4
+        with:
+          repository: alexandrepedrosaai/Windows-AGI-Mesh
+          ref: ${{ inputs.source_ref }}
+          path: source
+          persist-credentials: false
+
+      - name: Set up .NET SDK 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Run selected Microsoft PC Management validator
+        shell: bash
+        run: |
+          set -euo pipefail
+          ROOT="source/Microsoft-PC-Management/Agent-Management/OpenClawNET-Zenith"
+          cd "$ROOT"
+
+          LLM_TESTS="tests/OpenClaw.LLM.Tests/OpenClaw.Llm.Tests.csproj"
+          SHARD_TESTS="tests/OpenClaw.Shards.Tests/OpenClaw.Shards.Tests.csproj"
+          RYZEN_TESTS="tests/OpenClaw.RyzenHalo.PerformanceTests/OpenClaw.RyzenHalo.PerformanceTests.csproj"
+          SCRIPT_PATH=""
+
+          case "$VALIDATOR_ID" in
+            cpu-inference-determinism)
+              dotnet test "$LLM_TESTS" --configuration Release --filter 'FullyQualifiedName~CpuInferenceIsDeterministic'
+              exit
+              ;;
+            jsonl-metric-record)
+              dotnet test "$LLM_TESTS" --configuration Release --filter 'FullyQualifiedName~RecordAsync_WritesOneValidJsonObjectPerLine'
+              exit
+              ;;
+            kv-options-invalid-limits)
+              dotnet test "$LLM_TESTS" --configuration Release --filter 'FullyQualifiedName~CachedGenerationOptions_RejectsInvalidLimits'
+              exit
+              ;;
+            generation-metrics-calculation)
+              dotnet test "$LLM_TESTS" --configuration Release --filter 'FullyQualifiedName~GenerationMetrics_ComputesDecodeRateAndManagedDelta'
+              exit
+              ;;
+            generation-metrics-zero-duration)
+              dotnet test "$LLM_TESTS" --configuration Release --filter 'FullyQualifiedName~GenerationMetrics_ZeroDecodeDuration_HasFiniteZeroRate'
+              exit
+              ;;
+            onnx-streaming-metrics)
+              python3 - <<'PY'
+              from pathlib import Path
+              source = Path("src/OpenClaw.Llm.Onnx/OnnxGenAiKvCacheGenerator.cs").read_text(encoding="utf-8")
+              test = Path("tests/OpenClaw.LLM.Tests/OnnxGenAiKvCacheIntegrationTests.cs").read_text(encoding="utf-8")
+              assert "LastMetrics" in source and "GenerateAsync" in source
+              assert "GenerateAsync_WithRealModel_StreamsAndPublishesMetrics" in test
+              print("Source/test contract exists. No ONNX model was supplied, so this does not run inference.")
+              PY
+              exit
+              ;;
+            onnx-cancellation)
+              python3 - <<'PY'
+              from pathlib import Path
+              source = Path("src/OpenClaw.Llm.Onnx/OnnxGenAiKvCacheGenerator.cs").read_text(encoding="utf-8")
+              test = Path("tests/OpenClaw.LLM.Tests/OnnxGenAiKvCacheIntegrationTests.cs").read_text(encoding="utf-8")
+              assert "CancellationToken" in source
+              assert "GenerateAsync_WithRealModel_ObservesCancellation" in test
+              print("Cancellation source/test contract exists. No ONNX model was supplied, so runtime cancellation is not exercised.")
+              PY
+              exit
+              ;;
+            token-pipeline-eos)
+              dotnet test "$LLM_TESTS" --configuration Release --filter 'FullyQualifiedName~StreamsOneTokenAtATimeUntilEos'
+              exit
+              ;;
+            token-pipeline-cancellation)
+              dotnet test "$LLM_TESTS" --configuration Release --filter 'FullyQualifiedName~HonorsCancellation'
+              exit
+              ;;
+            shard-corruption-repair)
+              dotnet test "$SHARD_TESTS" --configuration Release --filter 'FullyQualifiedName~ConcurrentCallsRepairSingleCorruptReplica'
+              exit
+              ;;
+            shard-cancellation)
+              dotnet test "$SHARD_TESTS" --configuration Release --filter 'FullyQualifiedName~CancellationWhileWaitingIsObserved'
+              exit
+              ;;
+            ryzen-halo-isa-strict)
+              if ! grep -qw avx512f /proc/cpuinfo || [ "$(nproc)" -lt 16 ]; then
+                echo "::notice::Runner lacks the documented AVX-512F/16-CPU requirements; strict Ryzen Halo hardware validation was not run."
+                exit 0
+              fi
+              OPENCLAW_RYZEN_HALO_STRICT=1 dotnet test "$RYZEN_TESTS" --configuration Release --filter 'FullyQualifiedName~CpuExposesExpectedVectorPathWhenStrictModeEnabled'
+              exit
+              ;;
+            topk-sampler-throughput)
+              OPENCLAW_MIN_SAMPLER_OPS=1 dotnet test "$RYZEN_TESTS" --configuration Release --filter 'FullyQualifiedName~TopKSamplerMeetsConfiguredThroughputFloor'
+              exit
+              ;;
+            ps-build-wrapper-syntax)
+              SCRIPT_PATH="powershell/Build-And-Test.ps1"
+              ;;
+            ps-inference-wrapper-syntax)
+              SCRIPT_PATH="powershell/Invoke-LlmInference.ps1"
+              ;;
+            ps-quantization-wrapper-syntax)
+              SCRIPT_PATH="powershell/Run-QuantizationBenchmarks.ps1"
+              ;;
+            ps-deploy-script-syntax)
+              SCRIPT_PATH="powershell/Deployment/Deploy-Zenith.ps1"
+              ;;
+            ps-ryzen-benchmark-wrapper-syntax)
+              SCRIPT_PATH="powershell/Inference/Invoke-RyzenHaloBenchmarks.ps1"
+              ;;
+            ps-token-benchmark-wrapper-syntax)
+              SCRIPT_PATH="powershell/Inference/Invoke-TokenGenerationBenchmarks.ps1"
+              ;;
+            ps-ryzen-performance-script-syntax)
+              SCRIPT_PATH="powershell/Inference/Test-RyzenHaloPerformance.ps1"
+              ;;
+            *)
+              echo "::error::No validator implementation for $VALIDATOR_ID"
+              exit 1
+              ;;
+          esac
+
+          export SCRIPT_PATH="$PWD/$SCRIPT_PATH"
+          command -v pwsh >/dev/null || {
+            echo "::error::PowerShell 7 (pwsh) is required for this validator"
+            exit 1
+          }
+          pwsh -NoLogo -NoProfile -Command '
+            $tokens = $null
+            $errors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile(
+              $env:SCRIPT_PATH,
+              [ref]$tokens,
+              [ref]$errors
+            ) | Out-Null
+            if ($errors.Count -gt 0) {
+              $errors | ForEach-Object { Write-Error $_.Message }
+              exit 1
+            }
+            Write-Output "PowerShell syntax check passed."
+          '

@@ -3,7 +3,7 @@
 
 [README.md](https://github.com/user-attachments/files/36185226/README.md)
 
-# Transplanted Mesh Q# Benchmark
+# Transplanted Mesh Q# Benchmark 
 
 This is a synthetic, English-language benchmark corpus. Its story treats a coordinating Copilot entity, a federated model mesh, and a hypothetical GPT-6 transport layer as fictional system requirements, not verified product facts.
 

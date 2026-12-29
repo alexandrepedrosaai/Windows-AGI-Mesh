@@ -1,0 +1,39 @@
+name: AGIMesh Q# agent contract validation
+on:
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Full 40-character commit SHA of Windows-AGI-Mesh to validate
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  validate-qsharp-contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch pinned source revision
+        env:
+          SOURCE_REF: ${{ inputs.source_ref }}
+        run: |
+          [[ "$SOURCE_REF" =~ ^[0-9a-f]{40}$ ]] || { echo 'source_ref must be a full lowercase commit SHA'; exit 1; }
+          git init source
+          git -C source remote add origin https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git
+          git -C source fetch --depth=1 origin "$SOURCE_REF"
+          git -C source checkout --detach FETCH_HEAD
+      - name: Check readiness, RAG compatibility and source set
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          root = Path('source/AGIMesh.QSharp/Agents')
+          readiness = (root / 'AgentReadiness.qs').read_text(encoding='utf-8')
+          rag = (root / 'RagCompatibility.qs').read_text(encoding='utf-8')
+          if 'reasoning >= 70.0' not in readiness or 'memory >= 70.0' not in readiness:
+              raise SystemExit('readiness contract changed or missing')
+          if 'return indexed' not in rag or 'and searchable' not in rag:
+              raise SystemExit('RAG compatibility must require indexed AND searchable')
+          files = list(root.glob('*.qs'))
+          if len(files) != 6:
+              raise SystemExit(f'expected 6 Q# source files, found {len(files)}')
+          print('Static contract checks passed; Q# compilation is not performed by this workflow.')
+          PY
