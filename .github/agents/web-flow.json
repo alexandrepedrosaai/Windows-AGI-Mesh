@@ -1,0 +1,2462 @@
+[
+  {
+    "sha": "797d19f43d102209b4a4409535e5d1bc229c5aec",
+    "node_id": "C_kwDOU9aOINoAKDc5N2QxOWY0M2QxMDIyMDliNGE0NDA5NTM1ZTVkMWJjMjI5YzVhZWM",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T05:32:27Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-26T05:32:27Z"
+      },
+      "message": "Add Microsoft PC Management Validation Suite workflow",
+      "tree": {
+        "sha": "a3aed0622cc1f9f82b1fea7b85e8a3250de2fad6",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/a3aed0622cc1f9f82b1fea7b85e8a3250de2fad6"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/797d19f43d102209b4a4409535e5d1bc229c5aec",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrL1FrCRC1aQ7uu5UhlAAAxjMQAJt6Y06qP4HXr0iaZD6MZ5Aa\niA4A9qpYv098KA3iEZpUKlVeYJMSt7BDgPrEbiTo7Ji0HOljNjsMNHBDh7JtCty9\nyMmcPnjTdsl5mb0jvSWGs/bskO0+jgo9kHhTmUCKv0HSnRpYu1uugCWIA29apAse\nlpq4XHB15w2dfFBB2lob4pnSpg1S4pjHEY3BY0dO9FYS9auBL1farpXjWDtBzb+T\nSzlfNj2tbch5gxUfAeqiXC5UQUFw8k+IoNvgmmyv/qe/XYJrNYvLTmj26rzU97mm\n7aWSxNxgtj8ZkIjBPfDfv1o9Uzv8T8cgW5OwgmoG4c7JrB5s9P7o43lWIPSpvgdf\n3hAx5BqBhSxteRSxUiHuqdNuiVrr71P6U5XJwicShYI0KCovsy6OGfFWLgjelQnP\naklbJgAE/IVSHqEaAIgMCU0XTvttP3qC5twnZXyXHgl/mN2x/uqa4Es32DYBYmGr\nL4I8m/CkTkwl4NXTdYAjiev9mYPF1R9+ymzxY85Ge3MDdEtPBq86GJJiB4Hkgsiy\nixvINPZ8mUcncpSOeVSnbwTBxEwAZPGjfLqffy/lu5XohZ6ZCVd36Ku+gsS79iKH\n6eWOwRWSYHy7bVfTnQa+fSVvAS7ze+yJj+Ehvy+KTK59smSWORvNPgZqSVE2dEYr\n8faXA//pxiXzLVXrWHRp\n=YaRw\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree a3aed0622cc1f9f82b1fea7b85e8a3250de2fad6\nparent cb3b78d8dd1b6e6be84e1d4e223b462428de1b38\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1798263147 -0300\ncommitter GitHub <noreply@github.com> 1798263147 -0300\n\nAdd Microsoft PC Management Validation Suite workflow",
+        "verified_at": "2026-12-26T05:32:28Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/797d19f43d102209b4a4409535e5d1bc229c5aec",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/797d19f43d102209b4a4409535e5d1bc229c5aec",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/797d19f43d102209b4a4409535e5d1bc229c5aec/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "cb3b78d8dd1b6e6be84e1d4e223b462428de1b38",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/cb3b78d8dd1b6e6be84e1d4e223b462428de1b38",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/cb3b78d8dd1b6e6be84e1d4e223b462428de1b38"
+      }
+    ]
+  },
+  {
+    "sha": "cb3b78d8dd1b6e6be84e1d4e223b462428de1b38",
+    "node_id": "C_kwDOU9aOINoAKGNiM2I3OGQ4ZGQxYjZlNmJlODRlMWQ0ZTIyM2I0NjI0MjhkZTFiMzg",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T05:08:14Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-26T05:08:14Z"
+      },
+      "message": "Add workflow for Photonic Mesh bridge contract audit",
+      "tree": {
+        "sha": "55b1738b16c5b0f633d46a8650e1e45ac1bd1d34",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/55b1738b16c5b0f633d46a8650e1e45ac1bd1d34"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/cb3b78d8dd1b6e6be84e1d4e223b462428de1b38",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrL0u+CRC1aQ7uu5UhlAAAgKkQAI08LkgJKWGkJkpBZksr3Lju\ncU+oBQVd0dguSbbgycAEmVgd00B4QJNr3kyBHmv5ZEmuw0OgV2OsY/MHnRVQdiZc\neH6fV4jaqjqa+E3p7+f2rAZabfdgTH9+9/KNYnek9FnSQ8MWxGComZOREhzUKybd\nGvv3Rg6DlBHHVDebMwnXkD+OZ065vkNdJ9c24XcErC92Y9d1ouuCnVx/6Xd+hbqx\nK4QDFLHrYkbuEXLlWHWlZ8waYV0unqk900qgxFQVqnvfs53eoWdWArLxZ6TIdmpc\nwQGrXnusAnuY4XzrcO4rb/JHaqh3mgd7D//y7BNBzh+rMK2P3XuCXeIFJksRs7RY\nwg7MQZhOmt+b2RYo18jaT1Z4zDDELzFDooZjbmQ4TaeF0kGPj8cm+0+XtOpyv+iK\nFZuuShgnkWFkCoaqRQBI9i5K+yGdcIavU9D6cZ1BzMK6tq/KJjM1dLGQ+6aisnZh\nzitW0sqLyQDt7KkYKZPgVeyu0SiX7mr8UEMJ3JuD2LsHMKsiYnthRip7gnG3w4mP\nMKUQY3xNSaHW2jxWuzR4G6WggrmW3vldP5HoQJ7W/dviGnQjqd4Q3UwJqJbjdEXt\nWsZdBGiNWwZYbwa53a/IQ7sk+5/FeFh8ywnMoiNNWJdK54EyNjkbTQcpSmz5r+QU\nFLuWoIRHs24fYxIb/uDn\n=Bsgv\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 55b1738b16c5b0f633d46a8650e1e45ac1bd1d34\nparent 8585817c1f87f12290d597054be6f192f4162efa\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1798261694 -0300\ncommitter GitHub <noreply@github.com> 1798261694 -0300\n\nAdd workflow for Photonic Mesh bridge contract audit",
+        "verified_at": "2026-12-26T05:08:15Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/cb3b78d8dd1b6e6be84e1d4e223b462428de1b38",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/cb3b78d8dd1b6e6be84e1d4e223b462428de1b38",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/cb3b78d8dd1b6e6be84e1d4e223b462428de1b38/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "8585817c1f87f12290d597054be6f192f4162efa",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/8585817c1f87f12290d597054be6f192f4162efa",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/8585817c1f87f12290d597054be6f192f4162efa"
+      }
+    ]
+  },
+  {
+    "sha": "8585817c1f87f12290d597054be6f192f4162efa",
+    "node_id": "C_kwDOU9aOINoAKDg1ODU4MTdjMWY4N2YxMjI5MGQ1OTcwNTRiZTZmMTkyZjQxNjJlZmE",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T05:07:26Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-26T05:07:26Z"
+      },
+      "message": "Add WSL benchmark orchestrator smoke validation workflow",
+      "tree": {
+        "sha": "8c34dbcef1b075dda5b22de74221b7d60ea69ab1",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/8c34dbcef1b075dda5b22de74221b7d60ea69ab1"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/8585817c1f87f12290d597054be6f192f4162efa",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrL0uOCRC1aQ7uu5UhlAAAg4AQAGvW8kIfomf9XQEW6EHnwOlV\nlfvaqnKPRhmVxKSNC1HdMKGoDkiQl9gSaM/jOBuuOHb6xGUMD0v9VSzH3v8FYWGt\nJYNuxFbUjD1qYSYUrrgqEzJHQHCEqGqMmQgSKskoxdixPA+ZHvy/DWeO+ZuA97EK\nqW9RlzmF8up7M5+Xn6Xg8UCmqcaX90GtR/acIZKBIWgmhjUeQd+9l3RrivGdZluA\nsuzb2t7l8vW9w3AtVAJpqhfno27+VDszna75IhN+v135rKa70BA1TpYyapjxem7Y\nskXKo84Ap2VsYnr6HDSb1ucl2sdPL2MUDW1QDqlOQu3wjLZ5uG69bIGylEAb1opZ\n1CzjFLD02HVnj2bXF+/oRfAv65GsVXBhXb5JkCquLDkCSTQ5q56YjUdSHQcGIys8\nKL+ezUmnE921wqLRFDWtpqCGVS5z5xZuW7kuybI89A6axDmmJX9z7PGmmGnRtUDv\nv9vur1VJyWZ2ncXhfD5m/sIqZ8zc1HOGPfsxm9Q9j1xMQd8AjqZc6rfS97F5T3Pt\nN5Ru7EmEf+eVfcO1xjlWqD874wq5PG+FgDU4PUFlDNo99eIowM3QYtQomhAkcrID\nTklkpsdXEgIgPHxnDWAlFJ+v6ay1D3rwpK3E9sTfVo4zP9iiPiXgPABc1GtMH8g/\n7LuJluPvHmxHmE5tYt8i\n=Pjib\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 8c34dbcef1b075dda5b22de74221b7d60ea69ab1\nparent f610d076ef54ce999623afa5c0ad8f6cffa31a6b\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1798261646 -0300\ncommitter GitHub <noreply@github.com> 1798261646 -0300\n\nAdd WSL benchmark orchestrator smoke validation workflow",
+        "verified_at": "2026-12-26T05:07:27Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/8585817c1f87f12290d597054be6f192f4162efa",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/8585817c1f87f12290d597054be6f192f4162efa",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/8585817c1f87f12290d597054be6f192f4162efa/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f610d076ef54ce999623afa5c0ad8f6cffa31a6b",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/f610d076ef54ce999623afa5c0ad8f6cffa31a6b",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/f610d076ef54ce999623afa5c0ad8f6cffa31a6b"
+      }
+    ]
+  },
+  {
+    "sha": "f610d076ef54ce999623afa5c0ad8f6cffa31a6b",
+    "node_id": "C_kwDOU9aOINoAKGY2MTBkMDc2ZWY1NGNlOTk5NjIzYWZhNWMwYWQ4ZjZjZmZhMzFhNmI",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T05:05:51Z"
+      },
+      "committer": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T05:06:28Z"
+      },
+      "message": "Add workflow for auditing Photonic Mesh bridge contract",
+      "tree": {
+        "sha": "da351891d8b6c0ea1746983a42c12ebfd4a8e574",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/da351891d8b6c0ea1746983a42c12ebfd4a8e574"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/f610d076ef54ce999623afa5c0ad8f6cffa31a6b",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/f610d076ef54ce999623afa5c0ad8f6cffa31a6b",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/f610d076ef54ce999623afa5c0ad8f6cffa31a6b",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/f610d076ef54ce999623afa5c0ad8f6cffa31a6b/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b2d83a9a814c9b50a7655ec8e0268cc225b26770",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/b2d83a9a814c9b50a7655ec8e0268cc225b26770",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/b2d83a9a814c9b50a7655ec8e0268cc225b26770"
+      }
+    ]
+  },
+  {
+    "sha": "b2d83a9a814c9b50a7655ec8e0268cc225b26770",
+    "node_id": "C_kwDOU9aOINoAKGIyZDgzYTlhODE0YzliNTBhNzY1NWVjOGUwMjY4Y2MyMjViMjY3NzA",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T04:55:49Z"
+      },
+      "committer": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T04:56:09Z"
+      },
+      "message": "Add Windows AI Quantum prototype audit workflow",
+      "tree": {
+        "sha": "782069282de1c637b42ffa341d05cbbba02b4215",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/782069282de1c637b42ffa341d05cbbba02b4215"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/b2d83a9a814c9b50a7655ec8e0268cc225b26770",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/b2d83a9a814c9b50a7655ec8e0268cc225b26770",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/b2d83a9a814c9b50a7655ec8e0268cc225b26770",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/b2d83a9a814c9b50a7655ec8e0268cc225b26770/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "ed40d88abdbd10fe7f59304698c1a1ddcb3be60c",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/ed40d88abdbd10fe7f59304698c1a1ddcb3be60c",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/ed40d88abdbd10fe7f59304698c1a1ddcb3be60c"
+      }
+    ]
+  },
+  {
+    "sha": "ed40d88abdbd10fe7f59304698c1a1ddcb3be60c",
+    "node_id": "C_kwDOU9aOINoAKGVkNDBkODhhYmRiZDEwZmU3ZjU5MzA0Njk4YzFhMWRkY2IzYmU2MGM",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T04:54:19Z"
+      },
+      "committer": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T04:54:46Z"
+      },
+      "message": "Add AGIMesh Q# agent contract validation workflow",
+      "tree": {
+        "sha": "bdcc4a173436335dd2f5b9a98457d5104588d863",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/bdcc4a173436335dd2f5b9a98457d5104588d863"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/ed40d88abdbd10fe7f59304698c1a1ddcb3be60c",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/ed40d88abdbd10fe7f59304698c1a1ddcb3be60c",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/ed40d88abdbd10fe7f59304698c1a1ddcb3be60c",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/ed40d88abdbd10fe7f59304698c1a1ddcb3be60c/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "01ca4d31bc1f523161b4bff37a534f046d7ec649",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/01ca4d31bc1f523161b4bff37a534f046d7ec649",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/01ca4d31bc1f523161b4bff37a534f046d7ec649"
+      }
+    ]
+  },
+  {
+    "sha": "01ca4d31bc1f523161b4bff37a534f046d7ec649",
+    "node_id": "C_kwDOU9aOINoAKDAxY2E0ZDMxYmMxZjUyMzE2MWI0YmZmMzdhNTM0ZjA0NmQ3ZWM2NDk",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T04:53:28Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-26T04:53:28Z"
+      },
+      "message": "Add AG-UI agent profile catalog validation workflow",
+      "tree": {
+        "sha": "ce49254f7b7548a3d9f7bddb9311c89f8a100a78",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/ce49254f7b7548a3d9f7bddb9311c89f8a100a78"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/01ca4d31bc1f523161b4bff37a534f046d7ec649",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrL0hICRC1aQ7uu5UhlAAAQZUQABevmUe5fEnlUq5KM2+mVzd3\nBwogTmHAX/ED1C053YsR910rvDIK73fjVUC0ctrXuuLZZwfSL3cFSXonUWCnd0Lf\n70v/HAwDHHlceC9YNSVKrAwq+nY76YsPXBRNsmGn+wTbXnsi098Fir5EdyqInOoa\nC0xW2FhMc2/0GLQ2uvBRszW5p3AipCiJqUomNbBzhAyBNCT/V4ju7cfJAEe+UnSN\naD9HoI0joXO8ouhv361ZSNfMiznFGIWelrYBFcMQQ/nd7rVZa/CMQ+fDBOB50k5x\nveNFo5KN1H/wj97GUX4CQdbt2x5RM24H1tSZc5MvbKLxq1Z4qN8AkjqzDn5RzBrc\njs/1aEja25Rq65UGLKYQujFePaU8HyDI8ao0eVHVs9XtD8hIjWXLqFfGQvRZZxgD\n6FfoG/hxPs08VUATqcfXBAIFSsJaLtcLY46NwWlfupU33DjWEKxIiGu1btGQjW6x\nfTXfMaV8hM7P1krJJFUJ/crczXOoNYT7wlTagM720dFR2PKPYu+YOcCL566Q8ORv\nQHH+ujbgx1q7nJC9dqqTEUK9F7eM23WwMsHRonmqEPFkCRjov5aZv5eQVVZ7OFig\nVyor43yjcDkCxi7rjBIqctbaEDQD7X4VXFDM6cEVs/3uUGnG9AISu6+0/9ijZ56I\ngK9rC4EzFny7cVgkAINP\n=x0OI\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree ce49254f7b7548a3d9f7bddb9311c89f8a100a78\nparent 6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1798260808 -0300\ncommitter GitHub <noreply@github.com> 1798260808 -0300\n\nAdd AG-UI agent profile catalog validation workflow",
+        "verified_at": "2026-12-26T04:53:28Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/01ca4d31bc1f523161b4bff37a534f046d7ec649",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/01ca4d31bc1f523161b4bff37a534f046d7ec649",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/01ca4d31bc1f523161b4bff37a534f046d7ec649/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a"
+      }
+    ]
+  },
+  {
+    "sha": "6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a",
+    "node_id": "C_kwDOU9aOINoAKDZmMmFlZjEzZTVkMWM5YTU3M2RiZjYyYjZmYjRjYWNmZTYxZTY1OWE",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T03:54:31Z"
+      },
+      "committer": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T03:54:31Z"
+      },
+      "message": "Add reusable contract validation workflow",
+      "tree": {
+        "sha": "f38e5361c64f16b2c8bdaba073fe09d5c132b65b",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/f38e5361c64f16b2c8bdaba073fe09d5c132b65b"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "acb3ad98f1a85bbefb12353fc09e2a6d77022a8f",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/acb3ad98f1a85bbefb12353fc09e2a6d77022a8f",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/acb3ad98f1a85bbefb12353fc09e2a6d77022a8f"
+      }
+    ]
+  },
+  {
+    "sha": "acb3ad98f1a85bbefb12353fc09e2a6d77022a8f",
+    "node_id": "C_kwDOU9aOINoAKGFjYjNhZDk4ZjFhODViYmVmYjEyMzUzZmMwOWUyYTZkNzcwMjJhOGY",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T03:54:21Z"
+      },
+      "committer": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T03:54:21Z"
+      },
+      "message": "Run benchmarks through the AGI Mesh CLI",
+      "tree": {
+        "sha": "efcb4c6f0ef09b0ded33d8d064af68bbf9d0a927",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/efcb4c6f0ef09b0ded33d8d064af68bbf9d0a927"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/acb3ad98f1a85bbefb12353fc09e2a6d77022a8f",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/acb3ad98f1a85bbefb12353fc09e2a6d77022a8f",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/acb3ad98f1a85bbefb12353fc09e2a6d77022a8f",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/acb3ad98f1a85bbefb12353fc09e2a6d77022a8f/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "595c78cfbce664decc78ca9f817a92cf2d5b3cf8",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/595c78cfbce664decc78ca9f817a92cf2d5b3cf8",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/595c78cfbce664decc78ca9f817a92cf2d5b3cf8"
+      }
+    ]
+  },
+  {
+    "sha": "595c78cfbce664decc78ca9f817a92cf2d5b3cf8",
+    "node_id": "C_kwDOU9aOINoAKDU5NWM3OGNmYmNlNjY0ZGVjYzc4Y2E5ZjgxN2E5MmNmMmQ1YjNjZjg",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T03:37:58Z"
+      },
+      "committer": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-26T03:37:58Z"
+      },
+      "message": "Add reusable AGI Mesh benchmark workflow",
+      "tree": {
+        "sha": "085a39216e99bdc91b39711247fc360ec8e6fbac",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/085a39216e99bdc91b39711247fc360ec8e6fbac"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/595c78cfbce664decc78ca9f817a92cf2d5b3cf8",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/595c78cfbce664decc78ca9f817a92cf2d5b3cf8",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/595c78cfbce664decc78ca9f817a92cf2d5b3cf8",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/595c78cfbce664decc78ca9f817a92cf2d5b3cf8/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "55db6b3bfd9d15036334ad5c2c2a2f8620ad377e",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/55db6b3bfd9d15036334ad5c2c2a2f8620ad377e",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/55db6b3bfd9d15036334ad5c2c2a2f8620ad377e"
+      }
+    ]
+  },
+  {
+    "sha": "55db6b3bfd9d15036334ad5c2c2a2f8620ad377e",
+    "node_id": "C_kwDOU9aOINoAKDU1ZGI2YjNiZmQ5ZDE1MDM2MzM0YWQ1YzJjMmEyZjg2MjBhZDM3N2U",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-22T22:32:51Z"
+      },
+      "committer": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-22T22:33:54Z"
+      },
+      "message": "Update and rename mr-link.md to mr-link.ps1  Co-authored-by: Microsoft <opensource@microsoft.com>  Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+      "tree": {
+        "sha": "fa3fd8255836f870849eab667224a102feeb86cd",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/fa3fd8255836f870849eab667224a102feeb86cd"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/55db6b3bfd9d15036334ad5c2c2a2f8620ad377e",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/55db6b3bfd9d15036334ad5c2c2a2f8620ad377e",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/55db6b3bfd9d15036334ad5c2c2a2f8620ad377e",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/55db6b3bfd9d15036334ad5c2c2a2f8620ad377e/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "7097300b39669c1bf725334f97edea797c25a25b",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/7097300b39669c1bf725334f97edea797c25a25b",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/7097300b39669c1bf725334f97edea797c25a25b"
+      }
+    ]
+  },
+  {
+    "sha": "7097300b39669c1bf725334f97edea797c25a25b",
+    "node_id": "C_kwDOU9aOINoAKDcwOTczMDBiMzk2NjljMWJmNzI1MzM0Zjk3ZWRlYTc5N2MyNWEyNWI",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-22T22:30:36Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-22T22:30:36Z"
+      },
+      "message": "Rename TODO.md to mr-link.md Co-authored-by: Microsoft <opensource@microsoft.com>  Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+      "tree": {
+        "sha": "7bb0af04fbe66e4375dc4e36de25519e76becde3",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/7bb0af04fbe66e4375dc4e36de25519e76becde3"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/7097300b39669c1bf725334f97edea797c25a25b",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrKvoMCRC1aQ7uu5UhlAAA4/AQAD5E46OHg3krqz0pfH2NojD7\nKQuIZJvdMLeDF8oDhieQ10K1lHUdxYThiOR3oVhiMQQ3EFLx3qfCeVtb/fwrGwrw\nlF5MGU3XRSbMOvuOZ6BFdUxMKtvXXgFEjZGmyc4VW/XgGuJOS0YzpGufPRhbj4oD\nX7SOjxiNplD8lOvI8npeq+Edd5bSvlCNZgjxftOq9qSX2sSpBgYCrmpFsKHgNbXO\nz2pW/dTi8oi7xaOfPA2X2MBKbXpo71nwySzRI3+P8oMDduj/jU56yGqcN63mMe9L\n6ACRpmK3Zd6HwIVp2//ENUGs89o8RIaZudMHH1Pcah463iY7yIlmPvF7NTHC+4jw\nAQUBRRz/HUnRK+Oetj2rTuv+wfQIBgqOxMOQnYh3gnIXZh6Ts5uJ/XXXGdgAPoA7\nAYJCnFx9AzTrotkZqIakKq52eIDXygspGV1lcnmicAwJL7QH31TTWKeVDkOXXy/D\nq3KxStMYmJcfsS4CsVsc2HxvTfn3N9oqkmrd0h6QLgiHXdHmi+qxcNsnIBigkQoa\nzZx4oEEvp6d8tCfsfyNVk1MKETerA/EdvzBsfZiEl3hWtTtMBzeXr+AukwvBRbZH\n/aa2URvOVJLWAiQH9fm4la5cgtPR88MPMyLSzZFVzUcWpPQgcQpbQd3+xn8EF2LH\njnJlakJ96TNTh8t2orDo\n=/5IO\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 7bb0af04fbe66e4375dc4e36de25519e76becde3\nparent c39672a3d507b5f10d375caa75d18c738b5da8ab\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797978636 -0300\ncommitter GitHub <noreply@github.com> 1797978636 -0300\n\nRename TODO.md to mr-link.md Co-authored-by: Microsoft <opensource@microsoft.com>  Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+        "verified_at": "2026-12-22T22:30:37Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/7097300b39669c1bf725334f97edea797c25a25b",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/7097300b39669c1bf725334f97edea797c25a25b",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/7097300b39669c1bf725334f97edea797c25a25b/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "c39672a3d507b5f10d375caa75d18c738b5da8ab",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/c39672a3d507b5f10d375caa75d18c738b5da8ab",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/c39672a3d507b5f10d375caa75d18c738b5da8ab"
+      }
+    ]
+  },
+  {
+    "sha": "c39672a3d507b5f10d375caa75d18c738b5da8ab",
+    "node_id": "C_kwDOU9aOINoAKGMzOTY3MmEzZDUwN2I1ZjEwZDM3NWNhYTc1ZDE4YzczOGI1ZGE4YWI",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-22T22:29:04Z"
+      },
+      "committer": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-22T22:29:29Z"
+      },
+      "message": "Create README.md Co-authored-by: Microsoft <opensource@microsoft.com>  Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+      "tree": {
+        "sha": "65d5bca4e5895137dea1f4c7a6d508fb27427f8b",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/65d5bca4e5895137dea1f4c7a6d508fb27427f8b"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/c39672a3d507b5f10d375caa75d18c738b5da8ab",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/c39672a3d507b5f10d375caa75d18c738b5da8ab",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/c39672a3d507b5f10d375caa75d18c738b5da8ab",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/c39672a3d507b5f10d375caa75d18c738b5da8ab/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "14c1ad56a89410248dbe649b0e309e12622b7539",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/14c1ad56a89410248dbe649b0e309e12622b7539",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/14c1ad56a89410248dbe649b0e309e12622b7539"
+      }
+    ]
+  },
+  {
+    "sha": "14c1ad56a89410248dbe649b0e309e12622b7539",
+    "node_id": "C_kwDOU9aOINoAKDE0YzFhZDU2YTg5NDEwMjQ4ZGJlNjQ5YjBlMzA5ZTEyNjIyYjc1Mzk",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-22T22:27:52Z"
+      },
+      "committer": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-22T22:28:15Z"
+      },
+      "message": "Create TODO.md\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+      "tree": {
+        "sha": "2576ecc913277a92a632549ba40c336e76faed78",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/2576ecc913277a92a632549ba40c336e76faed78"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/14c1ad56a89410248dbe649b0e309e12622b7539",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/14c1ad56a89410248dbe649b0e309e12622b7539",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/14c1ad56a89410248dbe649b0e309e12622b7539",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/14c1ad56a89410248dbe649b0e309e12622b7539/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b49d61a0645a6c10d5aa665e2387d960a19123bd",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/b49d61a0645a6c10d5aa665e2387d960a19123bd",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/b49d61a0645a6c10d5aa665e2387d960a19123bd"
+      }
+    ]
+  },
+  {
+    "sha": "b49d61a0645a6c10d5aa665e2387d960a19123bd",
+    "node_id": "C_kwDOU9aOINoAKGI0OWQ2MWEwNjQ1YTZjMTBkNWFhNjY1ZTIzODdkOTYwYTE5MTIzYmQ",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-22T00:12:48Z"
+      },
+      "committer": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-22T00:13:06Z"
+      },
+      "message": "Create TODO.md ! bash alexandrepedrosaai/Windows-AGI-Mesh@cf3ae34 Co-authored-by: Microsoft <opensource@microsoft.com>  Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com> alexandrepedrosaai/Windows-AGI-Mesh@48518b9\n\nUpdated the title and added a brief description of the benchmark corpus.\r\nCreate TODO.md ! bash alexandrepedrosaai/Windows-AGI-Mesh@cf3ae34 Co-authored-by: Microsoft <opensource@microsoft.com>  Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com> alexandrepedrosaai/Windows-AGI-Mesh@48518b9",
+      "tree": {
+        "sha": "8c72f11a0e3df061bae426a7aedc26028760a194",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/8c72f11a0e3df061bae426a7aedc26028760a194"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/b49d61a0645a6c10d5aa665e2387d960a19123bd",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/b49d61a0645a6c10d5aa665e2387d960a19123bd",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/b49d61a0645a6c10d5aa665e2387d960a19123bd",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/b49d61a0645a6c10d5aa665e2387d960a19123bd/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "80a929c6151c0a28bff6844922a447c34d2db898",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/80a929c6151c0a28bff6844922a447c34d2db898",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/80a929c6151c0a28bff6844922a447c34d2db898"
+      }
+    ]
+  },
+  {
+    "sha": "80a929c6151c0a28bff6844922a447c34d2db898",
+    "node_id": "C_kwDOU9aOINoAKDgwYTkyOWM2MTUxYzBhMjhiZmY2ODQ0OTIyYTQ0N2MzNGQyZGI4OTg",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-20T09:22:19Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-20T09:22:19Z"
+      },
+      "message": "Add files via upload",
+      "tree": {
+        "sha": "a8862682e698438383657c6820868951f8e568f8",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/a8862682e698438383657c6820868951f8e568f8"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/80a929c6151c0a28bff6844922a447c34d2db898",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJ55LCRC1aQ7uu5UhlAAAnccQAG7QTzj73Z59K7r2th45oARF\nIHp6dq4tt6VpNWuDYUzWx6OtNo76xQJCn1SfHt9IoL7JTToriWEe7kzrA8ICKstT\nt6Gw/fGGZ8txMXhpkDAk+0pS5+/GynxpI/l7rUsf6gF7vnEHFYLj4vhTjrgFfVEm\nOh30S/WJC0S+yV3itdxB2ccXgx3KBvKZh2PBtyzB6iSF/M31zKbT5mB22eA+VnsM\nAKPW/GNGlau6z1iTH/PJsdMdOXQb8hM7QSo2MxN6qaIlHA4FYiQ267Xle9IzJkxv\nsUzlvIKbmDdt20CaIMURa/SZoqMyr6Ec+vnGy3lHmI7oqpolRRHz3IjohXo01Q/j\nKs8bG/Ll6n3KuoViKSAWYZsEYzlRhGrMv1wE/J8r0P/x8sRsnjdp5hcEoTafv0Ia\n7hT0/ASE5TlNpO/UZkZ6qI9P76J/T/PGK1Ap1zaOqiV34fuq+OjEBA/A/oIx6Uzf\noM2wuWp3Q0/N2Uf7ws8wwtPx8w0sTCvhDvgmcZ8GO0EE9ANBaoR91UadqOgWuZjk\niMmpsB8NxVAQsmu9WL86siMRFMGNGyl81pahLm9xUlWukvqzCOGT3diABQN0ZwD6\nRRrq4FYAGRGg0XvGTMvRTC814yolmLmFWRCfW3AGVN/jP4dcLirmQ2HMN6pS4UZk\nX7v/tluLuFSfDog9AiEv\n=WFRp\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree a8862682e698438383657c6820868951f8e568f8\nparent ea16fde0e2fc67527447b5aef3d4a768763cf813\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797758539 -0300\ncommitter GitHub <noreply@github.com> 1797758539 -0300\n\nAdd files via upload",
+        "verified_at": "2026-12-20T09:22:20Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/80a929c6151c0a28bff6844922a447c34d2db898",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/80a929c6151c0a28bff6844922a447c34d2db898",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/80a929c6151c0a28bff6844922a447c34d2db898/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "ea16fde0e2fc67527447b5aef3d4a768763cf813",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/ea16fde0e2fc67527447b5aef3d4a768763cf813",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/ea16fde0e2fc67527447b5aef3d4a768763cf813"
+      }
+    ]
+  },
+  {
+    "sha": "ea16fde0e2fc67527447b5aef3d4a768763cf813",
+    "node_id": "C_kwDOU9aOINoAKGVhMTZmZGUwZTJmYzY3NTI3NDQ3YjVhZWYzZDRhNzY4NzYzY2Y4MTM",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-20T09:19:19Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-20T09:19:19Z"
+      },
+      "message": "Add files via upload\n\nhttps://sl.bing.net/YpBUvsvWwu",
+      "tree": {
+        "sha": "b92e53875f04edd3889bc579cfe13f8c66242d04",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/b92e53875f04edd3889bc579cfe13f8c66242d04"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/ea16fde0e2fc67527447b5aef3d4a768763cf813",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJ52cCRC1aQ7uu5UhlAAAE88QAK8dNKPDdh8GiEz8u32+RSb5\naHywaHVgL5mBiX2YQXV+PsGwMT6+c9RPdY0LuWkCvbb3pFKVJ1cLNjSu6c+1X/wm\nq+/4shsAc/7AGzsT3Rs7Zv8de3s3mwnhNfb6YNz/iLWIs31JvK6C+1eMXdXzgjfK\nrl1PRIzVV3EcfT6QBi0owiH7eDdeFARLdMfqTeKoJhqfTj1s8hPJ9e7x34F/LSUN\n7UysGzOE5MRt4xX3h3ROkw5pJdGIM99F7JrtSoRWOOnkbvApN6ltnJG04gkPMN2z\n5lSeZfWVo+3lgLsv4HFxukGh300XfLZUD4NryS4FkGruq5MTnG7YegfOiRvcH/76\nRBAbkcGZvJ/dGbCGkkSfkiVEChrTk0YVP1mS2YFv/LW8qeajoL1DfVZuzsrJvd9Z\n8c/KM2rw+I92m9jkL4ZS7vNtXVQwB6GbmlW4+PLiCgOqmNRW3DuqI+CXF/xxcb5N\nBDFeKXbGcHhr/OrLaC3xJH0d82M/ehbmOHi6VIJlBxm2d+KzdBGc1vpP9DzEIakh\nGyar7NYJ5PjIvj1SdIxBvZoV6U6CZRouM+ku7galcCOm9/4qxmpyWOyzymWzZqh3\nptF9ub/L5E1eUWLLyaYKj0vld86zj9Fkvce0wIl8InzODiYH/rtWCsc1OwIKqB5i\nOHsyWgSc+UHGL9tyDAtr\n=McsI\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree b92e53875f04edd3889bc579cfe13f8c66242d04\nparent 5f57465e4a54ce704578449373db034af14ca50a\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797758359 -0300\ncommitter GitHub <noreply@github.com> 1797758359 -0300\n\nAdd files via upload\n\nhttps://sl.bing.net/YpBUvsvWwu",
+        "verified_at": "2026-12-20T09:19:30Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/ea16fde0e2fc67527447b5aef3d4a768763cf813",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/ea16fde0e2fc67527447b5aef3d4a768763cf813",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/ea16fde0e2fc67527447b5aef3d4a768763cf813/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "5f57465e4a54ce704578449373db034af14ca50a",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/5f57465e4a54ce704578449373db034af14ca50a",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/5f57465e4a54ce704578449373db034af14ca50a"
+      }
+    ]
+  },
+  {
+    "sha": "5f57465e4a54ce704578449373db034af14ca50a",
+    "node_id": "C_kwDOU9aOINoAKDVmNTc0NjVlNGE1NGNlNzA0NTc4NDQ5MzczZGIwMzRhZjE0Y2E1MGE",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-20T09:17:23Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-20T09:17:23Z"
+      },
+      "message": "Create TODO.md",
+      "tree": {
+        "sha": "b938b7c440fdcf145a04f73c8060e14d54f965ee",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/b938b7c440fdcf145a04f73c8060e14d54f965ee"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/5f57465e4a54ce704578449373db034af14ca50a",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJ50jCRC1aQ7uu5UhlAAAClUQACSunftC+mDJbnRtLNlLTS7Z\nzVRxONZDUnFBv5kwFzR9uGz4Zx0VomQJwIp+c4DdDS7HEnMtGHCUMCUbwsh5poDi\ni9wfhwuMXw6tOoDzFZw95+AsrfYyKzNL6mcEAQBh21+11a+p9HT2WValw40MW78S\nBxkKB07k5IYqy/1RjiwfyWiA0lIFq3ifb1z12obWfJBeFnwaRoumkoo5rZNWjjy2\nyZqLnWTdedl6RsaaWK/4CtdKYvo0NzR7aqYDuMAk8WT9k0i3gw/0o0AE1JN0Df4+\nH0UGcaQlpb2EJjAU3ijvi4dHm2IEm9DT4dE3FHucAhNE52usd9pkrTrdNFmPQeZZ\n10InLAAKrbEertnCOqR3CtMjWitoOEb3qOcih0YHsuj4JO+1IL8JuKERjOZWI2lB\nqKll2rzBcd82FGwAE16+mvFWafi1iK+7PU6oJO/xY34uvEopua2euIfnNX7/SSBc\nDAaANbi6UVndzmIJTfDY5TBmuc/83SBGwU0dRaAAa1Dl9+5ZxYf9frjJ+LSuy+Pt\nW/gPA+uyIPocFZsGQCYbjHXUyL66w71RZ70n3wHiN7SJnUs+rooaB5ltQ8buCVvS\n4OKC1vy4ZWs+iCxZvKTjCewim2PBG0wwljYONMKC2jznKwiPEK4ouDg1Hs1twoCm\nCM4mzccb9+4R3YedhvPC\n=FWpd\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree b938b7c440fdcf145a04f73c8060e14d54f965ee\nparent 2d680c9ada0d8b810dc63f77e889478843bd03ec\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797758243 -0300\ncommitter GitHub <noreply@github.com> 1797758243 -0300\n\nCreate TODO.md",
+        "verified_at": "2026-12-20T09:17:24Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/5f57465e4a54ce704578449373db034af14ca50a",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/5f57465e4a54ce704578449373db034af14ca50a",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/5f57465e4a54ce704578449373db034af14ca50a/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2d680c9ada0d8b810dc63f77e889478843bd03ec",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/2d680c9ada0d8b810dc63f77e889478843bd03ec",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/2d680c9ada0d8b810dc63f77e889478843bd03ec"
+      }
+    ]
+  },
+  {
+    "sha": "2d680c9ada0d8b810dc63f77e889478843bd03ec",
+    "node_id": "C_kwDOU9aOINoAKDJkNjgwYzlhZGEwZDhiODEwZGM2M2Y3N2U4ODk0Nzg4NDNiZDAzZWM",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-20T07:49:56Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-20T07:49:56Z"
+      },
+      "message": "Create TODO.md",
+      "tree": {
+        "sha": "f23cef10000a2489eff1211221d566697e013c2a",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/f23cef10000a2489eff1211221d566697e013c2a"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/2d680c9ada0d8b810dc63f77e889478843bd03ec",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJ4ikCRC1aQ7uu5UhlAAAyTgQAC5OKWCvihYmMQd+9DMq8RMU\nUTN2OAM8zJIGdCVuU7vJu4ZVBYJh54PIeS0Z83SfrQ7ElwxKiXFNrqODWSFcgbJS\nX297VkmR/B7///TUioSe+LqtntN2Wmkg9nejl/yUTJWRh06poleoE8PhcZz16bFa\nSbMLeiCsfZmIGCrLzC19sH0H70vbVo0ziex6jGjpDPblTCdo9VStLMrYBEZuzCrq\nl7sucKdQY5Ah/hHYepUvNP6qFwfV9kqHOk/VxSy2JYeRe3iJ6ZATrP+mCdSAEyg8\n83V4NjPL1O9JI75vhkIfQk/5gC2F7u+OuW7hcS6Bu1pjwFicpmMtsS92NjdTNp54\naH923hAO9ELD+Gc+73bUbeSPhFYav2O30YTOBS4mopD+Ah8ZPAbLNODDo/jhDuYz\ncJ851zRhA+CT7Aa7X8UH+2N7o+3YfmJnbdqa/0NrGC97YlOR4BdQaDgvQQEE3IH1\nzwSR2er+Lp6w6nQjRCFmaGqZmi2v64qL4U7i7nzOQP3C9DhZgcl+QQOSfdZC/0A+\nZYLm2OozZv26nu3qWgNYfT+FpbuaUDvYGEfJpoBjrWNMki9O6d3RevYI68UNXBf0\ncTu+S/Hilkl4WZTJqyKnXsHpHtRYP2s272NqADbwZSt3qhqkT8/xghHkdsvJOyNx\niLVmxMo44BqMRT55C8j8\n=TUL3\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree f23cef10000a2489eff1211221d566697e013c2a\nparent 2b167099f1e73fd6e5f2047c7d02b5a68b850e4a\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797752996 -0300\ncommitter GitHub <noreply@github.com> 1797752996 -0300\n\nCreate TODO.md",
+        "verified_at": "2026-12-20T07:49:57Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/2d680c9ada0d8b810dc63f77e889478843bd03ec",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/2d680c9ada0d8b810dc63f77e889478843bd03ec",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/2d680c9ada0d8b810dc63f77e889478843bd03ec/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2b167099f1e73fd6e5f2047c7d02b5a68b850e4a",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/2b167099f1e73fd6e5f2047c7d02b5a68b850e4a",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/2b167099f1e73fd6e5f2047c7d02b5a68b850e4a"
+      }
+    ]
+  },
+  {
+    "sha": "2b167099f1e73fd6e5f2047c7d02b5a68b850e4a",
+    "node_id": "C_kwDOU9aOINoAKDJiMTY3MDk5ZjFlNzNmZDZlNWYyMDQ3YzdkMDJiNWE2OGI4NTBlNGE",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-11-01T04:36:17Z"
+      },
+      "committer": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-19T20:00:11Z"
+      },
+      "message": "Co-authored by: Microsoft <microsoftopensource@microsoft.com>\n\nCo-authored by: Microsoft <microsoftopensource@microsoft.com>",
+      "tree": {
+        "sha": "6b5f048a7308065a2ed2935d6b603a6c47898e1c",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/6b5f048a7308065a2ed2935d6b603a6c47898e1c"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/2b167099f1e73fd6e5f2047c7d02b5a68b850e4a",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/2b167099f1e73fd6e5f2047c7d02b5a68b850e4a",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/2b167099f1e73fd6e5f2047c7d02b5a68b850e4a",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/2b167099f1e73fd6e5f2047c7d02b5a68b850e4a/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2ee7a1309c41cea76429e60631f60a38e9d61e6d",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/2ee7a1309c41cea76429e60631f60a38e9d61e6d",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/2ee7a1309c41cea76429e60631f60a38e9d61e6d"
+      }
+    ]
+  },
+  {
+    "sha": "2ee7a1309c41cea76429e60631f60a38e9d61e6d",
+    "node_id": "C_kwDOU9aOINoAKDJlZTdhMTMwOWM0MWNlYTc2NDI5ZTYwNjMxZjYwYTM4ZTlkNjFlNmQ",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-18T23:32:36Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-18T23:32:36Z"
+      },
+      "message": "Add files via upload",
+      "tree": {
+        "sha": "25c60459f5a7f17d228492ba29f179b28cf67b5d",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/25c60459f5a7f17d228492ba29f179b28cf67b5d"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/2ee7a1309c41cea76429e60631f60a38e9d61e6d",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJcKVCRC1aQ7uu5UhlAAAoTAQAHEpglP/krzh9t3rNjUlySMR\nYy8E5chItv5qbTKPq6UL6aiYVWU6rOPM5SWweRgjXNn7Owwh2TNkQF2zID40vjh0\n+hOHjRLvKBY4vVs3ZMx59mE0aWAQ6fv5OV/BeRo/jAhqEVY3JBJVYHPh41dvsqxx\nJPx/9VsEZW3oaMrGsBptYifeni3GWXqoeZPfQaLfPBq9eJmbWf8oUifz/a+XkG24\nkhsWnNy3EuKpwuChNT3mjFDW/ERpeBZ7tBSCeoRpIIioX3sl9qq+E9tKScXVWUnb\nyEcxSOnTsQ074gYmKQ7AZh/LiyCSu9EI4A3Ewp6TeDVOeuXwKG3b8A7Gr9e6TWgT\nrQF72PvfPV9PYosyKVAP626WTnfzdL/3zMXK1StqQOAfst1xnvXjGOBUqY9IwRPK\nZnrWsLzDGILHzzQG/ikrU0pkIjoNtK0sfRGdNkgc+ZgJFRKvlP1ko03VAqMVtfI+\n8XDajZDqG3RPg1fg4P2yNkXOOHiaLqDklanGgKJrPqyAViqi3J2Y5uc8/Hipz3SW\ns7MYJx0cd7Qu0DZCghfuQIE/BTDizCbjDkVUws+QIhUDiUX+Uqy/REbw26GcgcZN\nzTh6mEvmXFLE0QzdHZvGYVER9x8/2EF6DkVQi6Nuekl/Oz0+AGM8DJARjLSBAOzm\nc1h0J6qvGGAP6Qm5Qhbj\n=vBQT\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 25c60459f5a7f17d228492ba29f179b28cf67b5d\nparent 7d4464ea5a2bc7b5f1a0d28e8efe011d5fc10a31\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797636756 -0300\ncommitter GitHub <noreply@github.com> 1797636756 -0300\n\nAdd files via upload",
+        "verified_at": "2026-12-18T23:32:38Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/2ee7a1309c41cea76429e60631f60a38e9d61e6d",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/2ee7a1309c41cea76429e60631f60a38e9d61e6d",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/2ee7a1309c41cea76429e60631f60a38e9d61e6d/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "7d4464ea5a2bc7b5f1a0d28e8efe011d5fc10a31",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/7d4464ea5a2bc7b5f1a0d28e8efe011d5fc10a31",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/7d4464ea5a2bc7b5f1a0d28e8efe011d5fc10a31"
+      }
+    ]
+  },
+  {
+    "sha": "7d4464ea5a2bc7b5f1a0d28e8efe011d5fc10a31",
+    "node_id": "C_kwDOU9aOINoAKDdkNDQ2NGVhNWEyYmM3YjVmMWEwZDI4ZThlZmUwMTFkNWZjMTBhMzE",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-18T23:32:11Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-18T23:32:11Z"
+      },
+      "message": "Create TODO.md",
+      "tree": {
+        "sha": "a04d57ef95852055beacdbaef6665dde97be2136",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/a04d57ef95852055beacdbaef6665dde97be2136"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/7d4464ea5a2bc7b5f1a0d28e8efe011d5fc10a31",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJcJ7CRC1aQ7uu5UhlAAAHtIQAH+fnrDjrIIYQVgSWvBhauhG\navcewEz3GuUq14Qh//YqUoko3ewa65vYgofYZ1bNOSDA/J7xlFC1m2EECSt+6alT\nDSAmjxO3t6slu+xAfeI/aQg2pxuS553xL/JpO+PaHGg3zjo4Hf+Qn22d0/slSp35\nU+gfmcy3rdfVoOwsn0NgTnmxBirZXIwLauZnTuijYbLKERTgegVV+/AWx7el8ppf\nbUlOwo/RyRahvAHPU6pMOCHoZYdtimWW5Mj9mWERNirDwrGCbVKf5MMVVqoFyA98\nFrfsrFJp7vA2h6AfU0X4TC53PQTNZrNj5W+4U+x0uZwGu8otNgAUylg845hE/8y3\nH0Pn38AW8OkDcVyDBYxVJ6m+yyf+63anlSydWoSuv2ULojhwSE6rHQfQWvhO50Bm\n69x+iwvrdaM/6XsffQoqS1bd/YdI0jckjyhmZQh/CvJLQV3kqiuIcDk5JLQkjVLn\nHXaU71AG11R0UAoAvWGbbsPq4Di2R0pQoOjFK8G8BtY+q8t7QoQwjbZfFvQlUOw1\nk/4vkuENnY2YZlL9UuGd3Mg7a2o46NeS48/7I9evNPyCjnJtBszZSmJKxNjb1N/n\nz+v3672rYvUnanbTf+gA17b6jry14ZPFhKcMrgEq6tpcueDcOGPQl+teS4dZSf+r\n16NjIgdP96HlwZPQzVli\n=EQsu\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree a04d57ef95852055beacdbaef6665dde97be2136\nparent cf3ae349cc0878986d780ef15367469f3aed6fc2\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797636731 -0300\ncommitter GitHub <noreply@github.com> 1797636731 -0300\n\nCreate TODO.md",
+        "verified_at": "2026-12-18T23:32:12Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/7d4464ea5a2bc7b5f1a0d28e8efe011d5fc10a31",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/7d4464ea5a2bc7b5f1a0d28e8efe011d5fc10a31",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/7d4464ea5a2bc7b5f1a0d28e8efe011d5fc10a31/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "cf3ae349cc0878986d780ef15367469f3aed6fc2",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/cf3ae349cc0878986d780ef15367469f3aed6fc2",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/cf3ae349cc0878986d780ef15367469f3aed6fc2"
+      }
+    ]
+  },
+  {
+    "sha": "cf3ae349cc0878986d780ef15367469f3aed6fc2",
+    "node_id": "C_kwDOU9aOINoAKGNmM2FlMzQ5Y2MwODc4OTg2ZDc4MGVmMTUzNjc0NjlmM2FlZDZmYzI",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-16T13:30:00Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-16T13:30:00Z"
+      },
+      "message": "Add files via upload\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+      "tree": {
+        "sha": "ccca1ccbcd1ed78ab4601d92f37389446c97874a",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/ccca1ccbcd1ed78ab4601d92f37389446c97874a"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/cf3ae349cc0878986d780ef15367469f3aed6fc2",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIpJaCRC1aQ7uu5UhlAAAAh0QAFsVkQgEHs3xjAm3WB5vitP9\n0T8CB0k+QcfzHTUkA+fs5wa2FRNFqhmseF1o1AXSb9fx7swULSb65x9cpC/DxLp6\nj/9x2W4+UEYcjS14GS/uiWwCtwcgIiEqbWorgJsG/vOLatYRHBpfME3RXlSsKtQh\nmwDpQE6a8wCDwLTCahly/G6Oe5GCNhEOtU2GqtGa9JwM3cRnDmSTy+fkWF0lIUKr\nvpmWvKXN30aXzdtJFkocqq3qVZxvRL2nAVsGT1mGleqVdnnRNhg93GNRmnywpfNC\nYCgcEne/o8nS6CusxKTgB8PuCVdHtvrWNevtTB5VbQ97WgbWwViH6I1O9u/lU0ub\nbyXLNmGKlJ5eENJYo+GgA9MqsP8a5E9sgSRSFWAP7b/XSwiVhtux8P5E9lXAfNYA\nHbrw4brD4MI2HNkb3blkYjUKwb9JLUa4UyrcOGBvnI0N+2Ur8m48W7dhBPh0Sd3L\n69VzD+aJSXnVPNmewvUsRGp5qHSLL5pKVB46XitLR2HLj7T7yyYwENPln4N3sr2l\ngsHNy0QMuINR18zOJ2ZmoK007Fwgyo922UIAC4BGXWN6bW0uFByscNDUDJ/Vs/lF\nTOl2P7f44JQcJYer34IRJjSkOO1Nwe0i9M37pwk7ba7u84Aetkj4h/Y4UoV6VDLe\niMeMTKnZ+Oef0NLahTuQ\n=DL9T\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree ccca1ccbcd1ed78ab4601d92f37389446c97874a\nparent d168004443190a1dd50feeb819f13ede2f366739\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797427800 -0300\ncommitter GitHub <noreply@github.com> 1797427800 -0300\n\nAdd files via upload\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+        "verified_at": "2026-12-16T13:30:03Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/cf3ae349cc0878986d780ef15367469f3aed6fc2",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/cf3ae349cc0878986d780ef15367469f3aed6fc2",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/cf3ae349cc0878986d780ef15367469f3aed6fc2/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d168004443190a1dd50feeb819f13ede2f366739",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/d168004443190a1dd50feeb819f13ede2f366739",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/d168004443190a1dd50feeb819f13ede2f366739"
+      }
+    ]
+  },
+  {
+    "sha": "d168004443190a1dd50feeb819f13ede2f366739",
+    "node_id": "C_kwDOU9aOINoAKGQxNjgwMDQ0NDMxOTBhMWRkNTBmZWViODE5ZjEzZWRlMmYzNjY3Mzk",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-16T13:29:27Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-16T13:29:27Z"
+      },
+      "message": "Add files via upload\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+      "tree": {
+        "sha": "6445e8ea4134653a08a4d0cf0dd7d9302f8264a7",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/6445e8ea4134653a08a4d0cf0dd7d9302f8264a7"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/d168004443190a1dd50feeb819f13ede2f366739",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIpI3CRC1aQ7uu5UhlAAA5a0QADUliR/e8LsNSoQFuSzv9Rxx\nMnZ9kSS5b+iYwU5ort7Up7vdntrlXdS3+IQwGT2YrCN5LgA90jVl83484FYkJlwh\n/LVBgaUJ4Uq3vsIfiw1BET9+xLS6z5DamVO5zEfxXHoPM0NfYisGUzMR+8tpZ/by\nRv98LSGIdnNruZRkrd+0to5KxkSdOpP8o8SD0B0kk5FrAW5D3vfb1WUzIJdS3rw8\nzmYB5TO6Thkg++TB55K5IeLkIdAG3uf6YPDSntqkE+Y0SdqQGXh3L+fmUO3sxr1F\nXr9PwitRSYMNzIlJj1eN4+dd/mA7R0swVr5nm9UGH/XfH/TEmdXS8l5pzU74ZG2j\nmx18OHl+uho8pRvFZwVtSPU19W4s/5/e4CR206i+A/mpX7Dn9t02bqfDXluqo2vT\ni2DNPuRRzRaQcSDLt1Iw1ukXb2h7+ZH25ljGo76Cm0/55JigkW3BaLeMZbFpcFTt\nvoK1Y4jQQxDmNL2kWhzIQmmnQnm2gohQw4cySt840GB2X0yxq79f/S4bsMC6fqpb\nkT19WcY73ODB3T2U+A3+lQDga46UyTZSLc6frLfMrhbu9J+wus+D5AUAFTUV3T7I\nOkVWyGjSz8vOvvnMhvaAlbJDhFzDK08Ze3g+wWeVo5gN8yYZCAiX5j55Y7JfSuwp\nyr3SZ1IAmHvauLAygAr/\n=to3s\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 6445e8ea4134653a08a4d0cf0dd7d9302f8264a7\nparent e9c2b75b764989930f2ed175f0d251fc719e9fe0\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797427767 -0300\ncommitter GitHub <noreply@github.com> 1797427767 -0300\n\nAdd files via upload\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+        "verified_at": "2026-12-16T13:29:28Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/d168004443190a1dd50feeb819f13ede2f366739",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/d168004443190a1dd50feeb819f13ede2f366739",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/d168004443190a1dd50feeb819f13ede2f366739/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e9c2b75b764989930f2ed175f0d251fc719e9fe0",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/e9c2b75b764989930f2ed175f0d251fc719e9fe0",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/e9c2b75b764989930f2ed175f0d251fc719e9fe0"
+      }
+    ]
+  },
+  {
+    "sha": "e9c2b75b764989930f2ed175f0d251fc719e9fe0",
+    "node_id": "C_kwDOU9aOINoAKGU5YzJiNzViNzY0OTg5OTMwZjJlZDE3NWYwZDI1MWZjNzE5ZTlmZTA",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-16T13:29:11Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-16T13:29:11Z"
+      },
+      "message": "Create TODO.md Co-authored-by: Microsoft <opensource@microsoft.com>  Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+      "tree": {
+        "sha": "d0cd939dc87193de8bd972b604c69a7c2cacde60",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/d0cd939dc87193de8bd972b604c69a7c2cacde60"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/e9c2b75b764989930f2ed175f0d251fc719e9fe0",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIpInCRC1aQ7uu5UhlAAA6WMQAJ156Bnau435MAbqjyiZwlSn\nj/XKJb8OmtiktFcESZTHC76S2inbHel7r5B11LJnKnGeTc8KUSy8DrWzd25zMYwM\nXMRSLQEZ/zojvP41gol2vZRa6MNR8DesVf53lLi5UFFPtCBfNiR27ME+agSdHosY\npoDAficR/eL9P3AQOt1xZ2B1SEjO5Ypezz2POgrV181cf0X7FjhpcrxW9TwRiTMz\n2uhWuTbvf4bCedSHBc6T+kQo/Z1rDS/ccd41LaximU5prFFtIsG7DcqtWAmTGxZ0\nXPQSOG54mrhX917skJql7BAYUQuer4y0wpMMSRY/VsfJzpAiK5BLkgcyYISy1Y9v\n93hZdUW11F0e6qSYJu+1BYjvJdicQYUUGFxEiTm8r9xD5Scf05EUkbv6g+0Nhc96\nWp+IPoaWRRyCvWwtdlnM+pP9FQBtFMBjwtueFi0ycM/zV3cXFAK56pTfV180di6o\n2Y7GeBRHJhIqjzC5vcTLeIbrYlRYiCk3+XmE/KaGb8cPRvlRssWOUxWHMOWHlAu6\nvn09Bpj/Sa2nX/PwxXWPNbHBqXTsbQ/BnmQF1EqIpylUDKSaYeXz8rjwHK9Z6tIR\nZlR7g5L1ZfCiyQe4hL1xINf+VQDrKd9blYlWKFIjJ3CVhr9/yEIe6ZMw82UPl0eh\nGOU8svUcSidST4AYiCGQ\n=ww/x\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree d0cd939dc87193de8bd972b604c69a7c2cacde60\nparent 3f50a3714029db50da9be12ce9ea0c00cee682a8\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797427751 -0300\ncommitter GitHub <noreply@github.com> 1797427751 -0300\n\nCreate TODO.md Co-authored-by: Microsoft <opensource@microsoft.com>  Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+        "verified_at": "2026-12-16T13:29:11Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/e9c2b75b764989930f2ed175f0d251fc719e9fe0",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/e9c2b75b764989930f2ed175f0d251fc719e9fe0",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/e9c2b75b764989930f2ed175f0d251fc719e9fe0/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "3f50a3714029db50da9be12ce9ea0c00cee682a8",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/3f50a3714029db50da9be12ce9ea0c00cee682a8",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/3f50a3714029db50da9be12ce9ea0c00cee682a8"
+      }
+    ]
+  },
+  {
+    "sha": "3f50a3714029db50da9be12ce9ea0c00cee682a8",
+    "node_id": "C_kwDOU9aOINoAKDNmNTBhMzcxNDAyOWRiNTBkYTliZTEyY2U5ZWEwYzAwY2VlNjgyYTg",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-16T13:28:11Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-16T13:28:11Z"
+      },
+      "message": "Add files via upload\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+      "tree": {
+        "sha": "2a6ba05f9b1756beb037bf38d19923d22fa1c37f",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/2a6ba05f9b1756beb037bf38d19923d22fa1c37f"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/3f50a3714029db50da9be12ce9ea0c00cee682a8",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIpHuCRC1aQ7uu5UhlAAABMQQAIuPkFOr6smMG3cPUNPjocBt\ntwWqr9AeCBZl7udN9tnLTw2VNZwjCncAvKfS3dt15uEiq1q+AlsEkDzrqUElHW9l\ns4efCAVfiVhypHFTsi7vC1zSVNyEBb1lEqXF9bbdmZFvSndQKfkKcJYE8TD0D0c3\n1k0sbw340VqaE6yHhjv1FNFCUUL5AmPgvYfGl92SfIn9RuQPxA6ybdVc2vDYxGIU\nsBQIKqVGhU9WwThz0Pg3DjWA/3HXjU9AVFVIg0QtopMmojAR3XLThoMtnW97/XJU\nv1oPpBFr7gex5BYiSqh1di4bn7lqqt0LF2VZo+0mXXM4kz5ZL3pgKrkqpfWQuQBj\n/drRN7TBVVlzKDHVECURgiV7ju2r1bj0Gjt0K+dS7SRq2XEBzJAcIF7Df8yB8/EY\n/FaXDkvU1W2p/qTje6ArYAR1Hsosd+qfXkJ5b0lRPorrVs5zmAdpOng153fyzLrF\nZMKMxq0teRXmeor8baI1EPSNH3k5Wv3e5W17ynprOuCS+oULl7RJHjKCYEMPypqp\nblfjg17rKqbfFTMTUsZLyECRnutE1SYh0c7JbYYDSthOV07XeHhtZuBkAvgWme0H\nbYE2e1/Lb/N2wmDkPd0XwzNOHs6aptCjajoV9zSJyWHZbMH4yv4RV9aOYXijjWTR\nmGJHNJ+ZhMTgKe/V9QG6\n=kwXL\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 2a6ba05f9b1756beb037bf38d19923d22fa1c37f\nparent f87762f28f3731d89b6bb4d49d3f22cb26778355\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797427691 -0300\ncommitter GitHub <noreply@github.com> 1797427691 -0300\n\nAdd files via upload\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+        "verified_at": "2026-12-16T13:28:16Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/3f50a3714029db50da9be12ce9ea0c00cee682a8",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/3f50a3714029db50da9be12ce9ea0c00cee682a8",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/3f50a3714029db50da9be12ce9ea0c00cee682a8/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f87762f28f3731d89b6bb4d49d3f22cb26778355",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/f87762f28f3731d89b6bb4d49d3f22cb26778355",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/f87762f28f3731d89b6bb4d49d3f22cb26778355"
+      }
+    ]
+  },
+  {
+    "sha": "f87762f28f3731d89b6bb4d49d3f22cb26778355",
+    "node_id": "C_kwDOU9aOINoAKGY4Nzc2MmYyOGYzNzMxZDg5YjZiYjRkNDlkM2YyMmNiMjY3NzgzNTU",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-16T13:27:47Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-16T13:27:47Z"
+      },
+      "message": "Create TODO.md Co-authored-by: Microsoft <opensource@microsoft.com>  Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+      "tree": {
+        "sha": "a6f925ea644a3d86f34db99ad297e8444b8efd7f",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/a6f925ea644a3d86f34db99ad297e8444b8efd7f"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/f87762f28f3731d89b6bb4d49d3f22cb26778355",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIpHTCRC1aQ7uu5UhlAAA8kcQABLF24xIMI4lt6t/8hlSJJ5V\nRGBj2sa+40n8wylU4Pp8y6vaUmHilOZ5yfrBUL5jI/uah5p03/BP3/qjQhCmAgIR\n2yIVI1VUmP65y80Uu52u71pivtOvRNOV06PJiULGqPFMqT7auNB71P8/LFrKUal8\nTXtOpiXcmt30tLMXD9MQ1yCckzaAhnC5PA1kV4x9SOA6+nXISUVQz19201KX9CWi\nJXLQ89yn8Qduas3Mb3s4xycWrN60KZ2IJqov4Cgr2qxSGqnezOl6djb3tu9Q0N3u\nI09JMONzC5tEO3H+ED/OA/5QuiSytQJKPHbJJhP+1Myz2ATUbgmQCdOcrxyCtk/S\n7zfkOm/6L2e0wt31BdnQy67R+7n69PazwD3cHTTo9ucsQCsQaJKvzJyzJ2J/9qAJ\n7K6dlIdJ6IKRQefK1lFpQwuOg+O7Rg1C468fAjU5FRtzlaJBJz01k/Inh4D+FCMH\n2wH+090XfsLaN2/UziA9bAjmt8Dw4Z+6izi41grMCInMq6T4aIggw9bINPA3v3ew\ndX4XmqTJD6HvcrKvzX49x3f4NIaYRfOXjaBYvJ2gQfI3YSwMoOYe2gQaw7ep/U3y\nM1TcGfnD+Jq0Ii12v532JIa25yHLfZTwy3NejbaKCpJMpn2OYc71kr9C/JVHZYeb\n6j2lMPkXecPOSIa0avx9\n=OOiK\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree a6f925ea644a3d86f34db99ad297e8444b8efd7f\nparent d0c84c2fd9a8fd46d9249c118fa344c5735ec628\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797427667 -0300\ncommitter GitHub <noreply@github.com> 1797427667 -0300\n\nCreate TODO.md Co-authored-by: Microsoft <opensource@microsoft.com>  Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+        "verified_at": "2026-12-16T13:27:48Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/f87762f28f3731d89b6bb4d49d3f22cb26778355",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/f87762f28f3731d89b6bb4d49d3f22cb26778355",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/f87762f28f3731d89b6bb4d49d3f22cb26778355/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d0c84c2fd9a8fd46d9249c118fa344c5735ec628",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/d0c84c2fd9a8fd46d9249c118fa344c5735ec628",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/d0c84c2fd9a8fd46d9249c118fa344c5735ec628"
+      }
+    ]
+  },
+  {
+    "sha": "d0c84c2fd9a8fd46d9249c118fa344c5735ec628",
+    "node_id": "C_kwDOU9aOINoAKGQwYzg0YzJmZDlhOGZkNDZkOTI0OWMxMThmYTM0NGM1NzM1ZWM2Mjg",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-16T13:26:50Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-16T13:26:50Z"
+      },
+      "message": "Add files via upload\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+      "tree": {
+        "sha": "649159b4a654c4b79838a7201ac32b5444afdde0",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/649159b4a654c4b79838a7201ac32b5444afdde0"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/d0c84c2fd9a8fd46d9249c118fa344c5735ec628",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIpGbCRC1aQ7uu5UhlAAA5BwQAHb0u9kANQGAISAyvpko8Kgy\nLoJ1EQutzc3oEGN/b5LZvWFJXkbQ2/YqBeYTcsa2SnMshmvnScuD+N2sMIkytTC+\nfhYPAxRC2nyWUgG7P29sjCG72ugimUTDZ6cPNT9WEtjUaSMvWE2aH6AA/f521jF9\nu3hlskzOjEq30+Q1+qOnj/fV+0Q1ZpAq1HtBTz0KmKzeJFZyyMo7xJLiZ8eFdlhP\ntReSxSTH611Bb2VOWQ7pfufRCeBAqxFeb2/6/+7p2MczDbpxPu/9WPt6mkc4xbel\nkcSxUkulkaMRyKV5WUfzKl/DDdZ7TriIZuVyKCWBOLex/CcqVKV10V1VLIbqJslk\ncy8GX5hxFHML94W2kiwol6+b88OM5N+mBlaUtInsV/h/dZvNph+Yxdp28vrA+rc2\nxnP88qCf1UTDW+g5a+5m0/BnAgmuZeppeKzr4gKeMHAcGJ2GNu+cLUprbx28NPPb\nYa/k8iaUPTDVrUhj38r6qjCj7A3fBXpctZU1brC6w/QfMWt47XRFYjtSI9Yq/T8s\n/ZEG2xacitsRcrRln7dLy8bikgIUu7iITW6pAwsFM45w4sWuuRBnzMbL/PaVpzsd\nBzqBOkV0nSnGr0Zg+oi+SL7TpceQ2MNehDNb1RU1d4tzGv2V3tjoyPJF2tHs94j3\no7csDxWfYZIDiKsZB62n\n=k5rM\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 649159b4a654c4b79838a7201ac32b5444afdde0\nparent adb7241cd6784386ab8f1320bd3b2a3b9aaa9f6f\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797427610 -0300\ncommitter GitHub <noreply@github.com> 1797427610 -0300\n\nAdd files via upload\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+        "verified_at": "2026-12-16T13:26:52Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/d0c84c2fd9a8fd46d9249c118fa344c5735ec628",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/d0c84c2fd9a8fd46d9249c118fa344c5735ec628",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/d0c84c2fd9a8fd46d9249c118fa344c5735ec628/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "adb7241cd6784386ab8f1320bd3b2a3b9aaa9f6f",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/adb7241cd6784386ab8f1320bd3b2a3b9aaa9f6f",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/adb7241cd6784386ab8f1320bd3b2a3b9aaa9f6f"
+      }
+    ]
+  },
+  {
+    "sha": "adb7241cd6784386ab8f1320bd3b2a3b9aaa9f6f",
+    "node_id": "C_kwDOU9aOINoAKGFkYjcyNDFjZDY3ODQzODZhYjhmMTMyMGJkM2IyYTNiOWFhYTlmNmY",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-16T13:26:29Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-16T13:26:29Z"
+      },
+      "message": "Create TODO.md Co-authored-by: Microsoft <opensource@microsoft.com>  Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+      "tree": {
+        "sha": "19cf34eb6b5970fe368d7a1f5dd803c8cd0adbf7",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/19cf34eb6b5970fe368d7a1f5dd803c8cd0adbf7"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/adb7241cd6784386ab8f1320bd3b2a3b9aaa9f6f",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIpGFCRC1aQ7uu5UhlAAAGHQQAKyHlgmq4IXqefa6J9mm9adO\nq4voRd9kPlYREVvbr7Y3ZhGG6ZMW959GqdVyLZAzYUuIfWfjw6tTHYa7QXqoJmFt\nvuAH3OkH7+8ig6jshKBDuQEIsNYR7aJ6Nt7hbMq+vl/g798QFWXcoWMva+FEJlYV\noPwKSnbf8Iv6B4CGNfvMfDM+SzgRyQq+TlJPwnTexpD3ozP9/uOJCa8vsYml6dAJ\nO6lK3G4g3D/P1JrMFsG95jWNoQjDK+veH8XeK7Tb07Fka6GZmJdBM5C+gyUMhNEZ\njlGdVyXIJtnzhL1GTq7wX1KFZWTIB5B6BTqDzTJZRvGaRDC75uA686XEPlPgI+xE\nDc0KZBU+G6BJF4FFrnlUw80lOHR2GjB213kaDU0mD5eEgKxzzvrimF5drvpRWzmg\nahRPxxZJ2GjWBk7adQPR541eD9itlclXRu/VSqS1A5sd1/SBy9al469Qsz1fb4aD\neJULnXYk882Az0LKVobuAmEyrYsG7TD4ftW7nWy+S58xvqbSUYNptqK7XvsZFqo5\n6uIeoLrYZ7AccBuRoZfAyxjwwRFENhvks0WiU/uyTnw+ELOdXTA/kJ0gcEmueidc\nV+R5CnVFiooBS2IBwXvORtOKW21PfszPetGmUnomX3vZOeUYpzui96XbkU25UDCp\nwtawHK3+YC/3MWJ2APsU\n=fMTO\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 19cf34eb6b5970fe368d7a1f5dd803c8cd0adbf7\nparent f00ec552e3afe1142acd8dd44d830686372124ad\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797427589 -0300\ncommitter GitHub <noreply@github.com> 1797427589 -0300\n\nCreate TODO.md Co-authored-by: Microsoft <opensource@microsoft.com>  Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+        "verified_at": "2026-12-16T13:26:30Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/adb7241cd6784386ab8f1320bd3b2a3b9aaa9f6f",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/adb7241cd6784386ab8f1320bd3b2a3b9aaa9f6f",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/adb7241cd6784386ab8f1320bd3b2a3b9aaa9f6f/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f00ec552e3afe1142acd8dd44d830686372124ad",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/f00ec552e3afe1142acd8dd44d830686372124ad",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/f00ec552e3afe1142acd8dd44d830686372124ad"
+      }
+    ]
+  },
+  {
+    "sha": "f00ec552e3afe1142acd8dd44d830686372124ad",
+    "node_id": "C_kwDOU9aOINoAKGYwMGVjNTUyZTNhZmUxMTQyYWNkOGRkNDRkODMwNjg2MzcyMTI0YWQ",
+    "commit": {
+      "author": {
+        "name": "Alexandre Pedrosa",
+        "email": "232003965+alexandrepedrosaai@users.noreply.github.com",
+        "date": "2026-12-16T12:55:55Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-16T12:55:55Z"
+      },
+      "message": "Add files via upload\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+      "tree": {
+        "sha": "646723c4973d86b19a80aeb2c82638c59436e35e",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/trees/646723c4973d86b19a80aeb2c82638c59436e35e"
+      },
+      "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/git/commits/f00ec552e3afe1142acd8dd44d830686372124ad",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIopcCRC1aQ7uu5UhlAAAVAcQAFWVyP/gyKrT59Qm5ue6IKXb\nfaVY9gI9IVWbOdeg06yKnFwnSDmCvPQPVz+3Fx6uV1jq7pNi46ZXMcs4x7q1LHAg\nanvgS5nWD1EajeOylcsMNCW2yki0YQ85hT9cadItH8YDJqauNcQ5/q2QfaQwo2ga\nQUisAy1DTGY6z2pFqucZqns3AXrBUEyQ4LjljAuK2wVX8Xux/QYH4kNe3WQaG8U8\nTnRvbLfNhNUY2Xxrhr9X6u79wGl7I14SPNW4iIHT7Xl6IfZP3eQjRWF/+1aV0w2t\njg57N4M9y1Dfvy3p5j4zpLTWlQkjiQHI63LBT+AMTCjMrvL/qnyjv9QFire15Zgw\nGJS5fPqdaNHFSUsPv/9HjXto61rTITnyjzY5HV0UjD/yGMFk5cNwF5YvtbP/i9A9\n4ODHgSKBLod3/noZsToEHiGzy46pdH1YzJbLuVSV9IWg1HnFKQMVHDT++7R+hR1n\nrqmw4xSLyGyf0iiFE6W6mAprCJ0cMO2ijU2BZKQ7GSxCBVYp2dMFFyBr/stbuBZO\nSw8SCGcBal4m2uQu0lKksJNhX+0Xw/eQJ8VtVJ+NlzaZfOBqncXZll9m+0+35WLa\njaOeQyZkN1t1a782TsnJfBn3z78m3VJO3mSOWRLyMWBt+iwAn1j8pcBqqkUiCv6e\nQNrFVotUenPgIiY96LmG\n=UX27\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 646723c4973d86b19a80aeb2c82638c59436e35e\nparent 7eb7c2ce2f40f19667a50e0c4052822918e086f2\nauthor Alexandre Pedrosa <232003965+alexandrepedrosaai@users.noreply.github.com> 1797425755 -0300\ncommitter GitHub <noreply@github.com> 1797425755 -0300\n\nAdd files via upload\n\nCo-authored-by: Microsoft <opensource@microsoft.com> \r\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+        "verified_at": "2026-12-16T12:55:57Z"
+      }
+    },
+    "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/f00ec552e3afe1142acd8dd44d830686372124ad",
+    "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/f00ec552e3afe1142acd8dd44d830686372124ad",
+    "comments_url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/f00ec552e3afe1142acd8dd44d830686372124ad/comments",
+    "author": {
+      "login": "alexandrepedrosaai",
+      "id": 232003965,
+      "node_id": "U_kgDODdQZfQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/232003965?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alexandrepedrosaai",
+      "html_url": "https://github.com/alexandrepedrosaai",
+      "followers_url": "https://api.github.com/users/alexandrepedrosaai/followers",
+      "following_url": "https://api.github.com/users/alexandrepedrosaai/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alexandrepedrosaai/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alexandrepedrosaai/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alexandrepedrosaai/subscriptions",
+      "organizations_url": "https://api.github.com/users/alexandrepedrosaai/orgs",
+      "repos_url": "https://api.github.com/users/alexandrepedrosaai/repos",
+      "events_url": "https://api.github.com/users/alexandrepedrosaai/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alexandrepedrosaai/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "7eb7c2ce2f40f19667a50e0c4052822918e086f2",
+        "url": "https://api.github.com/repos/alexandrepedrosaai/Windows-AGI-Mesh/commits/7eb7c2ce2f40f19667a50e0c4052822918e086f2",
+        "html_url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh/commit/7eb7c2ce2f40f19667a50e0c4052822918e086f2"
+      }
+    ]
+  }
+]
