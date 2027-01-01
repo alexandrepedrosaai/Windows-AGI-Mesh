@@ -4,7 +4,7 @@ on:
   workflow_call:
     inputs:
       consumer_id:
-        description: Lowercase skill/repository slug for one of the 66 approved consumers
+        description: Lowercase skill/repository slug for one of the 81 approved consumers
         required: true
         type: string
 
@@ -21,7 +21,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Validate consumer identity and skill frontmatter
+      - name: Validate consumer identity, skill frontmatter, and training/inference context
         env:
           CONSUMER_ID: ${{ inputs.consumer_id }}
           CALLER_REPOSITORY: ${{ github.repository }}
@@ -38,6 +38,9 @@ jobs:
           agi-mesh-benchmark-agent
           agi-mesh-contract-gate
           agimesh-qsharp-agents
+          brainwave-fpga-compatibility
+          brainwave-inference-integration
+          brainwave-inference-observability
           copilotfusion-cascade
           copilotfusion-coordination
           copilotfusion-critique
@@ -100,22 +103,31 @@ jobs:
           windows-agi-mesh
           windows-ai-quantum-agents
           wsl-benchmark-agents
+          zenith-checkpoint-recovery
+          zenith-data-curation
+          zenith-dataset-validation
+          zenith-distributed-training
+          zenith-experiment-tracking
+          zenith-feature-engineering
+          zenith-hyperparameter-search
+          zenith-model-evaluation
+          zenith-model-packaging
+          zenith-pytorch-training
+          zenith-tensorflow-training
+          zenith-training-orchestrator
           """.split())
 
           consumer_id = os.environ["CONSUMER_ID"]
           caller_repository = os.environ["CALLER_REPOSITORY"]
           repository_slug = caller_repository.rsplit("/", 1)[-1].lower()
 
-          if len(allowed) != 66:
-              raise SystemExit(
-                  f"Internal allowlist error: expected 66 IDs, found {len(allowed)}"
-              )
+          if len(allowed) != 81:
+              raise SystemExit(f"Internal allowlist error: expected 81 IDs, found {len(allowed)}")
           if consumer_id not in allowed:
               raise SystemExit(f"Unsupported consumer_id: {consumer_id}")
           if consumer_id != repository_slug:
               raise SystemExit(
-                  f"consumer_id {consumer_id!r} does not match "
-                  f"caller repository {caller_repository!r}"
+                  f"consumer_id {consumer_id!r} does not match caller repository {caller_repository!r}"
               )
           if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", consumer_id):
               raise SystemExit(f"Invalid consumer_id syntax: {consumer_id}")
@@ -124,39 +136,34 @@ jobs:
           if not skill_path.is_file():
               raise SystemExit(f"Missing consumer-specific skill: {skill_path}")
 
-          lines = skill_path.read_text(encoding="utf-8").splitlines()
+          content = skill_path.read_text(encoding="utf-8")
+          lines = content.splitlines()
           if not lines or lines[0].strip() != "---":
               raise SystemExit(f"Missing YAML frontmatter: {skill_path}")
           try:
               end = lines.index("---", 1)
           except ValueError:
               raise SystemExit(f"Unterminated YAML frontmatter: {skill_path}")
-
           frontmatter = "\n".join(lines[1:end])
-          name_match = re.search(
-              r"^name:\s*['\"]?([a-z0-9-]+)['\"]?\s*$",
-              frontmatter,
-              re.M,
-          )
-          description_match = re.search(
-              r"^description:\s*(\S.*)$",
-              frontmatter,
-              re.M,
-          )
-
+          name_match = re.search(r"^name:\s*['\"]?([a-z0-9-]+)['\"]?\s*$", frontmatter, re.M)
+          description_match = re.search(r"^description:\s*(\S.*)$", frontmatter, re.M)
           if not name_match or name_match.group(1) != consumer_id:
-              raise SystemExit(
-                  f"Frontmatter name must equal {consumer_id!r}: {skill_path}"
-              )
+              raise SystemExit(f"Frontmatter name must equal {consumer_id!r}: {skill_path}")
           if not description_match:
-              raise SystemExit(
-                  f"Frontmatter description is missing or empty: {skill_path}"
-              )
-          if len(skill_path.read_text(encoding="utf-8").strip()) < 100:
+              raise SystemExit(f"Frontmatter description is missing or empty: {skill_path}")
+          if len(content.strip()) < 100:
               raise SystemExit(f"Skill content is unexpectedly short: {skill_path}")
 
+          lowered = content.casefold()
+          required_context = ("zenith", "brainwave", "training", "inference")
+          missing = [term for term in required_context if term not in lowered]
+          if missing:
+              raise SystemExit(
+                  f"Skill is missing required Zenith/training/Brainwave/inference context terms: {missing}"
+              )
+
           print(
-              f"PASS: {caller_repository} provides its matching Copilot skill "
-              f"at {skill_path}"
+              f"PASS: {caller_repository} provides its matching Copilot skill at {skill_path} "
+              "with Zenith training and Brainwave inference context"
           )
           PY
