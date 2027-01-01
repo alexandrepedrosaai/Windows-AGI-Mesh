@@ -1,0 +1,162 @@
+name: Consumer-specific Copilot Agent Skill validation
+
+on:
+  workflow_call:
+    inputs:
+      consumer_id:
+        description: Lowercase skill/repository slug for one of the 66 approved consumers
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  validate-consumer-skill:
+    name: Validate caller's repository-specific skill
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the calling consumer repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Validate consumer identity and skill frontmatter
+        env:
+          CONSUMER_ID: ${{ inputs.consumer_id }}
+          CALLER_REPOSITORY: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          allowed = set("""
+          ag-ui-agents
+          agi-mesh-benchmark-agent
+          agi-mesh-contract-gate
+          agimesh-qsharp-agents
+          copilotfusion-cascade
+          copilotfusion-coordination
+          copilotfusion-critique
+          copilotfusion-federation
+          copilotfusion-fusion-routing
+          copilotfusion-identity
+          copilotfusion-policy
+          copilotfusion-replay
+          copilotfusion-single-pass
+          copilotfusion-topology
+          ideal-enigma
+          mixed-reality-link-local-job-simulation
+          ms-pc-cpu-inference-determinism
+          ms-pc-generation-metrics-calculation
+          ms-pc-generation-metrics-zero-duration
+          ms-pc-jsonl-metric-record
+          ms-pc-kv-options-invalid-limits
+          ms-pc-onnx-cancellation
+          ms-pc-onnx-streaming-metrics
+          ms-pc-ps-build-wrapper-syntax
+          ms-pc-ps-deploy-script-syntax
+          ms-pc-ps-inference-wrapper-syntax
+          ms-pc-ps-quantization-wrapper-syntax
+          ms-pc-ps-ryzen-benchmark-wrapper-syntax
+          ms-pc-ps-ryzen-performance-script-syntax
+          ms-pc-ps-token-benchmark-wrapper-syntax
+          ms-pc-ryzen-halo-isa-strict
+          ms-pc-shard-cancellation
+          ms-pc-shard-corruption-repair
+          ms-pc-token-pipeline-cancellation
+          ms-pc-token-pipeline-eos
+          ms-pc-topk-sampler-throughput
+          msft-photonics
+          mzm-runtime-agents
+          photonic-acceleration-agents
+          quantum-agent-orchestrator-syntax
+          quantum-algorithms-core-syntax
+          quantum-bonsai-agent-mesh-syntax
+          quantum-cryptography-syntax
+          quantum-error-correction-syntax
+          quantum-error-mitigation-syntax
+          quantum-hybrid-workflows-syntax
+          quantum-hyperparameter-optimization-syntax
+          quantum-meta-learning-syntax
+          quantum-nas-syntax
+          quantum-neural-convolution-syntax
+          quantum-optimization-syntax
+          quantum-photonic-core-syntax
+          quantum-pipeline-simulation-demo
+          quantum-qpu-calibration-syntax
+          quantum-sensors-syntax
+          tl-autodl-architecture-registry
+          tl-autodl-architecture-search
+          tl-autodl-candidate-evaluator
+          tl-autodl-cnn-search
+          tl-autodl-embedding-search
+          tl-autodl-evolutionary-search
+          tl-autodl-maia-benchmark
+          tl-federated-nas
+          windows-agi-mesh
+          windows-ai-quantum-agents
+          wsl-benchmark-agents
+          """.split())
+
+          consumer_id = os.environ["CONSUMER_ID"]
+          caller_repository = os.environ["CALLER_REPOSITORY"]
+          repository_slug = caller_repository.rsplit("/", 1)[-1].lower()
+
+          if len(allowed) != 66:
+              raise SystemExit(
+                  f"Internal allowlist error: expected 66 IDs, found {len(allowed)}"
+              )
+          if consumer_id not in allowed:
+              raise SystemExit(f"Unsupported consumer_id: {consumer_id}")
+          if consumer_id != repository_slug:
+              raise SystemExit(
+                  f"consumer_id {consumer_id!r} does not match "
+                  f"caller repository {caller_repository!r}"
+              )
+          if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", consumer_id):
+              raise SystemExit(f"Invalid consumer_id syntax: {consumer_id}")
+
+          skill_path = Path(".github/skills") / consumer_id / "SKILL.md"
+          if not skill_path.is_file():
+              raise SystemExit(f"Missing consumer-specific skill: {skill_path}")
+
+          lines = skill_path.read_text(encoding="utf-8").splitlines()
+          if not lines or lines[0].strip() != "---":
+              raise SystemExit(f"Missing YAML frontmatter: {skill_path}")
+          try:
+              end = lines.index("---", 1)
+          except ValueError:
+              raise SystemExit(f"Unterminated YAML frontmatter: {skill_path}")
+
+          frontmatter = "\n".join(lines[1:end])
+          name_match = re.search(
+              r"^name:\s*['\"]?([a-z0-9-]+)['\"]?\s*$",
+              frontmatter,
+              re.M,
+          )
+          description_match = re.search(
+              r"^description:\s*(\S.*)$",
+              frontmatter,
+              re.M,
+          )
+
+          if not name_match or name_match.group(1) != consumer_id:
+              raise SystemExit(
+                  f"Frontmatter name must equal {consumer_id!r}: {skill_path}"
+              )
+          if not description_match:
+              raise SystemExit(
+                  f"Frontmatter description is missing or empty: {skill_path}"
+              )
+          if len(skill_path.read_text(encoding="utf-8").strip()) < 100:
+              raise SystemExit(f"Skill content is unexpectedly short: {skill_path}")
+
+          print(
+              f"PASS: {caller_repository} provides its matching Copilot skill "
+              f"at {skill_path}"
+          )
+          PY
