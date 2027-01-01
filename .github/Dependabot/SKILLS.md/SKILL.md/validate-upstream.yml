@@ -1,0 +1,18 @@
+name: Validate Sintaxe do utilitário de deploy Zenith
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-upstream:
+    uses: alexandrepedrosaai/Windows-AGI-Mesh/.github/workflows/microsoft-pc-management-validation-suite.yml@026a6e51653306d51acb56b33235405dfd7f7460
+    with:
+      source_ref: 797d19f43d102209b4a4409535e5d1bc229c5aec
+      validator_id: ps-deploy-script-syntax
